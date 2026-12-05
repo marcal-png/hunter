@@ -1,0 +1,9 @@
+{
+  "itens_total": 1000,
+  "itens_contados": 1000,
+  "acuracia_pct": 61.5,
+  "divergencias_abertas": 385,
+  "impacto_estimado_usd": 391080.48,
+  "falta_usd": 205296.74,
+  "sobra_usd": 185783.74
+}

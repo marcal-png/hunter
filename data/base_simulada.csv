@@ -1,0 +1,1001 @@
+cad_tratativa,tipo_tratativa,warehouse,item_id,sku,titulo,categoria,criticidade,valor_unitario,endereco,flag_movimentacao,cobertura,dia_ultima_contagem,saldo_esperado,saldo_contado,divergencia,impacto_usd,score_prioridade,status
+CAD02,Interno,WH03,bd10f69f,SKT4TZBHR,Caixa de Som Plus,Eletrônicos,5,332.14,R3-014-147-11,Movimentado,Cobre parcial,2026-11-08,80,160,80,26571.2,132856.0,aberta
+CAD02,Interno,WH01,7bfdec74,SK07RMJCE,SSD 480GB Max,Informática,5,487.65,R2-060-127-08,Movimentado,Cobre integral,2026-09-23,40,80,40,19506.0,97530.0,aberta
+CAD02,Interno,WH04,930951a6,SKNAGR39Y,Teclado Mecânico Plus,Informática,5,454.3,R2-015-113-01,Movimentado,Cobre integral,2026-10-06,80,120,40,18172.0,90860.0,aberta
+CAD01,Interno,WH01,dab6c73d,SKFBJWNZ2,Teclado Mecânico Lite,Informática,5,328.24,R1-054-094-06,Movimentado,Cobre parcial,2026-10-22,80,120,40,13129.6,65648.0,aberta
+CAD04,Interno,WH03,03c3c30d,SKAS64Y5V,Carregador Turbo Lite,Eletrônicos,5,326.72,R3-027-152-09,Movimentado,Cobre parcial,2026-10-21,80,40,-40,13068.8,65344.0,aberta
+CAD05,Parceiro,WH03,f78dd77a,SKR787YJK,Mouse Sem Fio Pro,Informática,5,324.73,R2-060-085-04,Movimentado,Cobre integral,2026-09-15,40,0,-40,12989.2,64946.0,aberta
+CAD08,Parceiro,WH04,e8dccba9,SKGWU77L4,Mouse Sem Fio Lite,Informática,5,592.75,R0-055-132-09,Movimentado,Cobre parcial,2026-11-08,40,20,-20,11855.0,59275.0,aberta
+CAD02,Parceiro,WH03,fa3d5527,SKTSWRB7T,Pen Drive 64GB Lite,Informática,5,516.94,R3-030-079-05,Movimentado,Cobre integral,2026-11-07,20,40,20,10338.8,51694.0,aberta
+CAD07,Parceiro,WH01,5d88aece,SKHZL77VL,SSD 480GB Pro,Informática,5,231.47,R2-055-184-07,Movimentado,Cobre integral,2026-08-13,80,120,40,9258.8,46294.0,aberta
+CAD06,Interno,WH04,a8624894,SKEF5HWV7,Mouse Sem Fio Plus,Informática,5,450.36,R0-012-142-05,Movimentado,Cobre parcial,2026-08-08,80,100,20,9007.2,45036.0,aberta
+CAD03,Parceiro,WH02,09a61674,SKCNPCKD4,Mouse Sem Fio Pro,Informática,5,206.83,R1-053-108-08,Movimentado,Cobre parcial,2026-10-08,40,80,40,8273.2,41366.0,aberta
+CAD06,Parceiro,WH04,90e0f4a0,SK2MQNTM4,SSD 480GB Pro,Informática,5,364.24,R1-028-046-12,Não Movimentado,Cobre integral,2026-08-23,40,20,-20,7284.8,36424.0,aberta
+CAD05,Parceiro,WH01,f4be28b4,SKXXEYKG6,Caixa de Som Pro,Eletrônicos,5,319.62,R0-039-191-06,Movimentado,Cobre integral,2026-11-01,80,100,20,6392.4,31962.0,aberta
+CAD03,Interno,WH03,df4924f2,SK7GLB82M,SSD 480GB Lite,Informática,5,286.8,R3-016-161-04,Movimentado,Cobre parcial,2026-08-25,20,40,20,5736.0,28680.0,aberta
+CAD01,Interno,WH01,0c201760,SK2K22UEL,SSD 480GB Lite,Informática,5,566.61,R1-047-198-01,Não Movimentado,Cobre integral,2026-11-11,20,30,10,5666.1,28330.5,aberta
+CAD02,Parceiro,WH01,8f9ff3d6,SKQZC5ZRP,Mouse Sem Fio Plus,Informática,5,278.69,R1-037-174-01,Movimentado,Cobre parcial,2026-09-21,20,0,-20,5573.8,27869.0,aberta
+CAD02,Interno,WH04,68ab80ea,SKGEX08N6,Smartwatch Max,Eletrônicos,5,394.66,R2-008-046-09,Movimentado,Cobre integral,2026-11-06,12,0,-12,4735.92,23679.6,aberta
+CAD01,Parceiro,WH03,88bbc5bb,SKCS1VHW2,Teclado Mecânico Lite,Informática,5,440.92,R0-042-059-03,Movimentado,Cobre integral,2026-10-10,20,10,-10,4409.2,22046.0,aberta
+CAD01,Parceiro,WH03,209186d6,SKRF1G5FV,SSD 480GB Plus,Informática,5,366.14,R3-004-033-07,Movimentado,Cobre integral,2026-08-21,12,24,12,4393.68,21968.4,aberta
+CAD01,Parceiro,WH04,688c7015,SKMZUGYN1,Mouse Sem Fio Lite,Informática,5,541.03,R2-014-111-10,Não Movimentado,Cobre integral,2026-10-09,80,72,-8,4328.24,21641.2,aberta
+CAD02,Interno,WH02,fdfd984e,SKP5N2URD,Teclado Mecânico Max,Informática,5,216.09,R0-037-036-06,Movimentado,Cobre integral,2026-09-19,80,60,-20,4321.8,21609.0,aberta
+CAD04,Parceiro,WH02,65d8350a,SK6D5AFRL,Caixa de Som Pro,Eletrônicos,5,215.3,R2-023-014-07,Movimentado,Cobre integral,2026-11-21,40,20,-20,4306.0,21530.0,aberta
+CAD06,Parceiro,WH02,d5b5b7b0,SKKNQ6J47,Carregador Turbo Max,Eletrônicos,5,391.73,R1-036-169-11,Movimentado,Cobre integral,2026-11-05,20,30,10,3917.3,19586.5,aberta
+CAD04,Interno,WH04,1382e9e6,SK2W2X9Z5,Carregador Turbo Pro,Eletrônicos,5,281.35,R2-006-069-06,Movimentado,Cobre integral,2026-09-18,12,0,-12,3376.2,16881.0,aberta
+CAD05,Parceiro,WH04,f2f9e5fa,SKL9E1W2H,SSD 480GB Max,Informática,5,41.63,R2-037-159-01,Não Movimentado,Cobre integral,2026-08-29,80,0,-80,3330.4,16652.0,aberta
+CAD07,Interno,WH03,96bd5e9f,SK3STZ5UW,Fone Bluetooth Plus,Eletrônicos,5,82.66,R2-052-190-11,Movimentado,Cobre parcial,2026-10-14,40,80,40,3306.4,16532.0,aberta
+CAD03,Interno,WH02,4d620050,SKGMZ4HRZ,Pen Drive 64GB Pro,Informática,5,544.19,R0-029-128-06,Movimentado,Cobre integral,2026-09-07,12,6,-6,3265.14,16325.7,aberta
+CAD06,Interno,WH02,0abd99fd,SKUH899A4,Teclado Mecânico Pro,Informática,5,308.96,R0-033-114-02,Movimentado,Cobre integral,2026-09-22,40,30,-10,3089.6,15448.0,aberta
+CAD08,Interno,WH04,680ac07a,SKSHPBN9K,Smartwatch Lite,Eletrônicos,5,371.65,R1-019-056-01,Não Movimentado,Cobre integral,2026-10-25,80,88,8,2973.2,14866.0,aberta
+CAD05,Interno,WH02,9defc281,SK088LYHB,Teclado Mecânico Pro,Informática,5,285.18,R0-014-133-10,Movimentado,Cobre parcial,2026-08-19,20,30,10,2851.8,14259.0,aberta
+CAD03,Interno,WH01,a8aa454e,SK4MQZP2U,Mamadeira 260ml Pro,Bebê,3,56.88,R2-037-162-10,Movimentado,Cobre integral,2026-10-17,80,160,80,4550.4,13651.2,aberta
+CAD02,Interno,WH04,3054366b,SK5637NAY,Chave Elétrica Max,Ferramentas,3,53.62,R1-026-103-12,Não Movimentado,Cobre integral,2026-08-12,80,0,-80,4289.6,12868.8,aberta
+CAD06,Interno,WH04,a46a07c2,SK356Z7XR,Organizador Max,Casa,2,78.1,R1-028-155-01,Movimentado,Cobre integral,2026-09-04,80,0,-80,6248.0,12496.0,aberta
+CAD05,Interno,WH03,b7403274,SKPPH4ZSF,Caixa de Som Lite,Eletrônicos,5,121.05,R0-012-129-12,Movimentado,Cobre integral,2026-08-10,80,60,-20,2421.0,12105.0,aberta
+CAD08,Interno,WH04,f66c7331,SKBKPL4RQ,Fone Bluetooth Plus,Eletrônicos,5,229.71,R0-012-200-10,Movimentado,Cobre integral,2026-10-08,40,30,-10,2297.1,11485.5,aberta
+CAD08,Parceiro,WH04,2dd4450c,SK50L37FA,SSD 480GB Lite,Informática,5,444.08,R3-026-019-09,Movimentado,Cobre parcial,2026-09-06,5,10,5,2220.4,11102.0,aberta
+CAD02,Parceiro,WH02,ba92992e,SKQXGH411,Teclado Mecânico Pro,Informática,5,271.44,R3-009-200-09,Movimentado,Cobre integral,2026-08-20,80,72,-8,2171.52,10857.6,aberta
+CAD08,Interno,WH04,7bc6e121,SK7B1HJHY,Teclado Mecânico Max,Informática,5,524.6,R0-042-083-02,Movimentado,Cobre integral,2026-09-01,40,36,-4,2098.4,10492.0,aberta
+CAD03,Parceiro,WH02,493a55d2,SKCJ9L4BH,Teclado Mecânico Pro,Informática,5,400.97,R3-026-087-03,Não Movimentado,Cobre integral,2026-08-30,20,15,-5,2004.85,10024.25,aberta
+CAD01,Parceiro,WH02,0fbd6062,SKC4T0CRK,Mouse Sem Fio Max,Informática,5,247.87,R2-036-090-02,Movimentado,Cobre parcial,2026-11-23,8,0,-8,1982.96,9914.8,aberta
+CAD06,Interno,WH04,296df91f,SKE1A60DK,Caixa de Som Max,Eletrônicos,5,395.91,R1-043-051-08,Movimentado,Cobre integral,2026-10-02,5,0,-5,1979.55,9897.75,aberta
+CAD03,Interno,WH03,bf9bd810,SK8AFNND7,Trena 5m Lite,Ferramentas,3,80.53,R1-039-172-10,Movimentado,Cobre integral,2026-08-10,40,0,-40,3221.2,9663.6,aberta
+CAD04,Parceiro,WH03,5ac2a176,SKAQGT6P7,Fone Bluetooth Plus,Eletrônicos,5,149.64,R3-024-077-06,Não Movimentado,Cobre integral,2026-10-31,12,0,-12,1795.68,8978.4,aberta
+CAD03,Interno,WH01,18d09c29,SKASSXC9M,Filtro de Água Max,Casa,2,54.2,R1-045-086-10,Movimentado,Cobre integral,2026-11-09,80,0,-80,4336.0,8672.0,aberta
+CAD07,Interno,WH03,2ebbfe0a,SK7PWGN3L,Mouse Sem Fio Plus,Informática,5,212.15,R1-035-147-02,Movimentado,Cobre integral,2026-09-08,8,0,-8,1697.2,8486.0,aberta
+CAD01,Interno,WH01,cd4f8b2b,SKYHJ15CR,Teclado Mecânico Pro,Informática,5,334.05,R1-011-084-09,Movimentado,Cobre integral,2026-09-21,20,15,-5,1670.25,8351.25,aberta
+CAD04,Interno,WH02,b8855367,SKGBANMWM,Chave Elétrica Max,Ferramentas,3,63.48,R2-044-169-12,Movimentado,Cobre integral,2026-09-28,40,80,40,2539.2,7617.6,aberta
+CAD08,Interno,WH04,d796efbc,SK8UKXPFC,Caixa de Som Pro,Eletrônicos,5,378.48,R0-024-104-09,Não Movimentado,Cobre integral,2026-08-10,8,4,-4,1513.92,7569.6,aberta
+CAD03,Parceiro,WH04,f34d4b13,SK9ZFBNS8,Pen Drive 64GB Lite,Informática,5,473.44,R1-003-031-04,Movimentado,Cobre integral,2026-11-12,12,15,3,1420.32,7101.6,aberta
+CAD01,Interno,WH04,8c573243,SK52NLPRU,SSD 480GB Lite,Informática,5,472.63,R1-022-142-03,Não Movimentado,Cobre integral,2026-10-09,12,9,-3,1417.89,7089.45,aberta
+CAD03,Parceiro,WH02,cf2df4a6,SKQUEZNQM,Tapete Higiênico Pro,Casa,2,43.81,R2-017-018-09,Movimentado,Cobre parcial,2026-12-04,80,160,80,3504.8,7009.6,aberta
+CAD01,Parceiro,WH01,55d596af,SK2EK4ZEZ,Banheira Dobrável Pro,Bebê,3,56.2,R1-054-039-09,Movimentado,Cobre integral,2026-10-29,80,40,-40,2248.0,6744.0,aberta
+CAD07,Parceiro,WH02,5c91f845,SKWJUJSWN,SSD 480GB Max,Informática,5,134.34,R2-055-103-05,Movimentado,Cobre integral,2026-09-22,20,10,-10,1343.4,6717.0,aberta
+CAD01,Parceiro,WH01,c1d48a10,SKQ74W2RY,Café Torrado Max,Alimentos,4,19.97,R3-060-131-03,Movimentado,Cobre parcial,2026-11-21,80,160,80,1597.6,6390.4,aberta
+CAD05,Interno,WH03,366fbddd,SKRBFV7E4,Pen Drive 64GB Pro,Informática,5,312.78,R1-008-096-05,Movimentado,Cobre integral,2026-08-25,8,12,4,1251.12,6255.6,aberta
+CAD05,Parceiro,WH01,a87319fe,SKA8Y8M00,Filtro de Água Plus,Casa,2,38.51,R0-048-019-09,Movimentado,Cobre integral,2026-11-12,80,0,-80,3080.8,6161.6,aberta
+CAD02,Interno,WH02,0cca0c05,SK63DW4C3,Pen Drive 64GB Max,Informática,5,392.78,R3-022-189-11,Movimentado,Cobre parcial,2026-09-22,12,15,3,1178.34,5891.7,aberta
+CAD06,Parceiro,WH01,a7a31d25,SK7PH1RET,Caixa de Som Pro,Eletrônicos,5,55.01,R3-030-139-05,Movimentado,Cobre parcial,2026-09-06,40,20,-20,1100.2,5501.0,aberta
+CAD04,Interno,WH02,f5b78cc7,SK3FCTXM3,Mouse Sem Fio Lite,Informática,5,136.08,R0-003-063-08,Não Movimentado,Cobre integral,2026-10-12,80,72,-8,1088.64,5443.2,aberta
+CAD07,Interno,WH01,cdd3214c,SKKJCWMRE,Furadeira Compacta Pro,Ferramentas,3,43.67,R0-028-101-03,Não Movimentado,Cobre integral,2026-09-07,80,40,-40,1746.8,5240.4,aberta
+CAD06,Parceiro,WH03,e200c157,SKD2UTYUW,Mamadeira 260ml Lite,Bebê,3,42.1,R3-053-186-06,Movimentado,Cobre integral,2026-10-17,80,40,-40,1684.0,5052.0,aberta
+CAD08,Interno,WH04,054f92ff,SK9YKB1RY,Teclado Mecânico Plus,Informática,5,503.22,R3-023-105-06,Não Movimentado,Cobre parcial,2026-10-23,8,6,-2,1006.44,5032.2,aberta
+CAD05,Parceiro,WH04,455ac762,SKLH0L18Z,Mouse Sem Fio Plus,Informática,5,334.73,R0-054-050-05,Movimentado,Cobre integral,2026-09-05,3,6,3,1004.19,5020.95,aberta
+CAD06,Interno,WH01,cde918b3,SKTBP552L,Chave Elétrica Max,Ferramentas,3,83.41,R2-037-078-12,Movimentado,Cobre integral,2026-10-02,80,60,-20,1668.2,5004.6,aberta
+CAD08,Interno,WH03,0a88e6ca,SK9VQNG0Y,Teclado Mecânico Plus,Informática,5,478.73,R2-008-007-07,Não Movimentado,Cobre parcial,2026-08-08,20,18,-2,957.46,4787.3,aberta
+CAD05,Interno,WH03,a76afde6,SKTYU7D5J,Pen Drive 64GB Plus,Informática,5,188.49,R2-014-176-11,Movimentado,Cobre integral,2026-08-10,5,0,-5,942.45,4712.25,aberta
+CAD05,Parceiro,WH01,1529e6f5,SKV3HBHK2,Organizador Pro,Casa,2,57.97,R0-049-185-08,Movimentado,Cobre integral,2026-09-01,40,0,-40,2318.8,4637.6,aberta
+CAD01,Parceiro,WH03,c50bd5b9,SK83R0UU1,Chave Elétrica Lite,Ferramentas,3,76.6,R0-031-107-08,Movimentado,Cobre parcial,2026-08-20,80,60,-20,1532.0,4596.0,aberta
+CAD05,Parceiro,WH03,9752800f,SK5P861AU,Filtro de Água Plus,Casa,2,55.61,R3-057-005-05,Não Movimentado,Cobre integral,2026-09-19,40,0,-40,2224.4,4448.8,aberta
+CAD02,Parceiro,WH02,2a0b83f4,SKT4AQFC9,Teclado Mecânico Plus,Informática,5,434.88,R2-007-016-10,Movimentado,Cobre integral,2026-09-14,20,18,-2,869.76,4348.8,aberta
+CAD06,Parceiro,WH02,28ffa490,SKGUMU2P0,Smartwatch Plus,Eletrônicos,5,215.04,R3-021-067-12,Movimentado,Cobre integral,2026-11-17,8,4,-4,860.16,4300.8,aberta
+CAD05,Interno,WH02,e8f2c584,SKWZKYUKG,Luva Térmica Plus,Casa,2,51.52,R3-040-116-05,Movimentado,Cobre integral,2026-11-15,80,40,-40,2060.8,4121.6,aberta
+CAD06,Parceiro,WH03,56688530,SKVBKKJY2,Fone Bluetooth Pro,Eletrônicos,5,399.54,R1-029-119-01,Movimentado,Cobre integral,2026-10-20,20,22,2,799.08,3995.4,aberta
+CAD01,Interno,WH03,0a7f9c87,SKZY4PKJQ,Smartwatch Pro,Eletrônicos,5,19.27,R1-029-069-07,Movimentado,Cobre integral,2026-10-15,80,120,40,770.8,3854.0,aberta
+CAD03,Parceiro,WH04,9d9e4da2,SKMN7CBFQ,Carregador Turbo Plus,Eletrônicos,5,383.24,R2-023-027-05,Não Movimentado,Cobre parcial,2026-08-23,20,18,-2,766.48,3832.4,aberta
+CAD08,Interno,WH01,87a8cadf,SK7X9A8MZ,Furadeira Compacta Lite,Ferramentas,3,103.86,R1-007-188-05,Movimentado,Cobre parcial,2026-09-20,12,24,12,1246.32,3738.96,aberta
+CAD08,Interno,WH04,e227d70e,SKTX2NTG1,Mouse Sem Fio Lite,Informática,5,181.0,R3-051-045-01,Movimentado,Cobre integral,2026-09-11,40,36,-4,724.0,3620.0,aberta
+CAD04,Interno,WH01,5a9b841d,SK2V4PJ7F,Furadeira Compacta Plus,Ferramentas,3,60.26,R2-054-077-02,Não Movimentado,Cobre integral,2026-10-27,80,60,-20,1205.2,3615.6,aberta
+CAD02,Interno,WH04,6f46a41f,SKJW6RDBU,Caixa de Som Pro,Eletrônicos,5,35.8,R1-047-114-10,Movimentado,Cobre integral,2026-09-09,80,60,-20,716.0,3580.0,aberta
+CAD03,Interno,WH02,9ef1a74f,SKJFSCHZQ,Furadeira Compacta Lite,Ferramentas,3,59.63,R3-008-152-10,Movimentado,Cobre integral,2026-10-09,20,0,-20,1192.6,3577.8,aberta
+CAD03,Interno,WH03,2d9238a4,SKANRY0HV,Caixa de Som Max,Eletrônicos,5,229.79,R1-029-093-09,Movimentado,Cobre integral,2026-11-22,3,0,-3,689.37,3446.85,aberta
+CAD06,Parceiro,WH03,ba370623,SKCEHMYTL,Kit Chaves Max,Ferramentas,3,111.1,R3-013-064-05,Movimentado,Cobre parcial,2026-10-27,40,30,-10,1111.0,3333.0,aberta
+CAD06,Parceiro,WH01,eb9060cb,SK5B4L6GF,Caixa de Som Lite,Eletrônicos,5,317.98,R3-031-087-12,Movimentado,Cobre integral,2026-09-24,2,4,2,635.96,3179.8,aberta
+CAD07,Interno,WH03,84c62e4b,SKHU94P0K,Café Torrado Lite,Alimentos,4,19.62,R1-001-010-01,Movimentado,Cobre integral,2026-10-03,40,0,-40,784.8,3139.2,aberta
+CAD01,Interno,WH03,a452b559,SKQKAWN96,Mamadeira 260ml Max,Bebê,3,50.6,R2-003-075-03,Movimentado,Cobre integral,2026-08-23,80,60,-20,1012.0,3036.0,aberta
+CAD05,Parceiro,WH04,31de54f6,SKWX19JPK,Caixa de Som Lite,Eletrônicos,5,292.19,R2-056-137-04,Movimentado,Cobre integral,2026-10-26,8,6,-2,584.38,2921.9,aberta
+CAD07,Interno,WH01,0e1e5ebd,SKD9PGCGW,Luva Térmica Pro,Casa,2,72.96,R2-006-076-11,Movimentado,Cobre integral,2026-11-28,80,100,20,1459.2,2918.4,aberta
+CAD07,Parceiro,WH03,15b4066e,SKMP2QPB7,Caixa de Som Pro,Eletrônicos,5,291.29,R2-047-191-06,Movimentado,Cobre integral,2026-09-28,8,6,-2,582.58,2912.9,aberta
+CAD07,Parceiro,WH02,980f6560,SK8CPE313,Mouse Sem Fio Max,Informática,5,193.85,R1-016-090-02,Não Movimentado,Cobre integral,2026-08-12,3,0,-3,581.55,2907.75,aberta
+CAD05,Parceiro,WH03,e53e5f4c,SKNMJRZ4P,Pen Drive 64GB Pro,Informática,5,580.54,R0-031-017-06,Movimentado,Cobre parcial,2026-11-01,5,4,-1,580.54,2902.7,aberta
+CAD04,Interno,WH01,9c787640,SKBYREKKA,Perfume 50ml Lite,Beleza,2,34.91,R2-024-200-04,Movimentado,Cobre integral,2026-10-04,40,0,-40,1396.4,2792.8,aberta
+CAD05,Interno,WH03,d82d6078,SKFBGCN4L,Mouse Sem Fio Pro,Informática,5,554.2,R1-012-041-06,Movimentado,Cobre integral,2026-11-13,3,4,1,554.2,2771.0,aberta
+CAD08,Parceiro,WH03,0cf173f9,SK7ZK3TXE,Shampoo 300ml Plus,Beleza,2,33.97,R1-056-122-10,Movimentado,Cobre integral,2026-08-12,40,0,-40,1358.8,2717.6,aberta
+CAD07,Parceiro,WH01,0be08870,SKNA1U7TJ,Mouse Sem Fio Pro,Informática,5,538.07,R3-015-035-10,Movimentado,Cobre integral,2026-08-08,1,0,-1,538.07,2690.35,aberta
+CAD01,Parceiro,WH03,add71599,SKJU2ELKH,Perfume 50ml Plus,Beleza,2,16.81,R3-004-092-01,Movimentado,Cobre integral,2026-11-21,80,0,-80,1344.8,2689.6,aberta
+CAD02,Parceiro,WH01,56ebd83a,SK0QN524K,Mouse Sem Fio Lite,Informática,5,536.97,R2-002-035-01,Movimentado,Cobre parcial,2026-10-18,1,0,-1,536.97,2684.85,aberta
+CAD02,Parceiro,WH02,54d1332a,SKNVREBXV,Pen Drive 64GB Max,Informática,5,524.15,R2-027-014-03,Não Movimentado,Cobre integral,2026-09-23,2,1,-1,524.15,2620.75,aberta
+CAD01,Interno,WH04,893e2de8,SKP14X2MS,SSD 480GB Max,Informática,5,515.79,R0-048-033-07,Não Movimentado,Cobre parcial,2026-08-15,1,0,-1,515.79,2578.95,aberta
+CAD03,Parceiro,WH03,031eef96,SKKM95C0R,SSD 480GB Max,Informática,5,513.74,R3-009-151-10,Movimentado,Cobre integral,2026-08-15,1,0,-1,513.74,2568.7,aberta
+CAD06,Interno,WH03,02bda3a7,SKQQ2WM3J,Luva Térmica Plus,Casa,2,63.53,R0-006-045-04,Movimentado,Cobre integral,2026-10-03,80,60,-20,1270.6,2541.2,aberta
+CAD02,Parceiro,WH04,1480eabd,SKYVUFEFZ,Hidratante Facial Plus,Beleza,2,31.37,R0-035-109-05,Movimentado,Cobre integral,2026-10-28,80,120,40,1254.8,2509.6,aberta
+CAD01,Interno,WH04,9f8cc29f,SKZE9P3M7,Filtro de Água Plus,Casa,2,62.09,R0-009-183-06,Movimentado,Cobre integral,2026-08-12,20,0,-20,1241.8,2483.6,aberta
+CAD06,Parceiro,WH03,cc8cc291,SK955CE73,Lenço Umedecido Max,Bebê,3,41.35,R1-059-012-10,Movimentado,Cobre integral,2026-08-25,80,60,-20,827.0,2481.0,aberta
+CAD04,Parceiro,WH02,87638104,SKWJKVCDX,Pen Drive 64GB Pro,Informática,5,487.92,R0-005-140-10,Movimentado,Cobre integral,2026-08-29,8,7,-1,487.92,2439.6,aberta
+CAD03,Parceiro,WH03,e5dd98f1,SK2JPJXC6,Pen Drive 64GB Lite,Informática,5,241.13,R3-024-140-11,Não Movimentado,Cobre parcial,2026-08-28,2,0,-2,482.26,2411.3,aberta
+CAD01,Parceiro,WH02,c74d8df0,SKAR6VMM9,Mamadeira 260ml Lite,Bebê,3,38.72,R2-004-162-08,Movimentado,Cobre integral,2026-10-28,80,60,-20,774.4,2323.2,aberta
+CAD06,Parceiro,WH01,ab9737ef,SK7SXKWHE,Pen Drive 64GB Max,Informática,5,453.77,R0-032-142-11,Movimentado,Cobre integral,2026-08-12,3,4,1,453.77,2268.85,aberta
+CAD02,Interno,WH01,cb9a6ed5,SKYDR3NXR,Pen Drive 64GB Pro,Informática,5,449.67,R3-042-172-09,Movimentado,Cobre integral,2026-09-22,3,2,-1,449.67,2248.35,aberta
+CAD08,Interno,WH01,45cb86d6,SKNKSZ25Z,Filtro de Água Plus,Casa,2,55.54,R2-025-191-02,Movimentado,Cobre integral,2026-09-22,80,60,-20,1110.8,2221.6,aberta
+CAD05,Parceiro,WH04,30385dd7,SKF2633WY,Mouse Sem Fio Pro,Informática,5,429.55,R3-026-100-12,Movimentado,Cobre parcial,2026-08-22,1,0,-1,429.55,2147.75,aberta
+CAD07,Interno,WH03,d057ab85,SKT2CA8DB,Lenço Umedecido Pro,Bebê,3,17.4,R2-012-175-12,Movimentado,Cobre parcial,2026-09-22,40,0,-40,696.0,2088.0,aberta
+CAD05,Interno,WH01,94a53fde,SKFY0W4V4,Fone Bluetooth Pro,Eletrônicos,5,208.49,R3-040-164-01,Não Movimentado,Cobre integral,2026-09-13,20,18,-2,416.98,2084.9,aberta
+CAD02,Parceiro,WH04,ec8c93eb,SKE4JC1FE,Banheira Dobrável Pro,Bebê,3,34.68,R1-031-060-09,Movimentado,Cobre integral,2026-09-16,20,0,-20,693.6,2080.8,aberta
+CAD03,Parceiro,WH03,9c12e3c9,SKPS2KZB4,Caixa de Som Pro,Eletrônicos,5,204.13,R0-035-008-01,Movimentado,Cobre integral,2026-09-27,5,7,2,408.26,2041.3,aberta
+CAD02,Interno,WH02,73a524c1,SKGJDRDER,Organizador Plus,Casa,2,24.93,R1-041-024-08,Movimentado,Cobre integral,2026-09-15,80,40,-40,997.2,1994.4,aberta
+CAD06,Parceiro,WH04,1a2e9864,SKKEQADAH,Smartwatch Lite,Eletrônicos,5,388.34,R0-022-021-03,Movimentado,Cobre integral,2026-09-26,1,0,-1,388.34,1941.7,aberta
+CAD08,Parceiro,WH01,a9572b45,SKT34876L,Kit Chaves Plus,Ferramentas,3,78.11,R1-037-113-09,Movimentado,Cobre integral,2026-11-12,8,0,-8,624.88,1874.64,aberta
+CAD03,Parceiro,WH04,34fadee1,SKFKC4LPS,Teclado Mecânico Pro,Informática,5,364.13,R3-024-048-08,Movimentado,Cobre integral,2026-11-06,1,0,-1,364.13,1820.65,aberta
+CAD06,Parceiro,WH04,9d5130ae,SK0RBKESN,Teclado Mecânico Lite,Informática,5,358.19,R0-035-069-03,Movimentado,Cobre integral,2026-10-24,5,4,-1,358.19,1790.95,aberta
+CAD07,Interno,WH02,2d264022,SKBMNJA2Z,Kit Chaves Max,Ferramentas,3,119.29,R2-039-116-07,Não Movimentado,Cobre integral,2026-09-08,5,0,-5,596.45,1789.35,aberta
+CAD07,Parceiro,WH01,010e622b,SKTVQC2Z6,Pen Drive 64GB Lite,Informática,5,355.55,R0-054-083-03,Movimentado,Cobre parcial,2026-09-11,1,0,-1,355.55,1777.75,aberta
+CAD05,Interno,WH01,e3164f25,SK173C7R2,Carregador Turbo Pro,Eletrônicos,5,349.32,R1-012-106-08,Movimentado,Cobre integral,2026-09-22,2,1,-1,349.32,1746.6,aberta
+CAD04,Interno,WH04,b4ecfe8d,SKY6Q32ZH,Carregador Turbo Max,Eletrônicos,5,17.44,R0-039-047-12,Movimentado,Cobre integral,2026-08-21,20,40,20,348.8,1744.0,aberta
+CAD06,Interno,WH01,4af1ff74,SKGPYAHRV,Smartwatch Pro,Eletrônicos,5,345.32,R2-025-193-10,Movimentado,Cobre parcial,2026-11-23,1,0,-1,345.32,1726.6,aberta
+CAD08,Parceiro,WH01,e552d0a8,SKGRJZ630,Fone Bluetooth Pro,Eletrônicos,5,83.87,R0-034-182-07,Movimentado,Cobre integral,2026-09-25,40,36,-4,335.48,1677.4,aberta
+CAD06,Interno,WH01,a15b2e18,SK7CV7C9G,Perfume 50ml Plus,Beleza,2,10.33,R0-030-013-03,Movimentado,Cobre integral,2026-10-02,80,0,-80,826.4,1652.8,aberta
+CAD01,Parceiro,WH02,bf32dbc5,SKZGTBPGK,Luva Térmica Max,Casa,2,20.36,R1-018-069-08,Não Movimentado,Cobre integral,2026-11-22,80,120,40,814.4,1628.8,aberta
+CAD06,Interno,WH04,8d0653e2,SKHRMGX5P,SSD 480GB Plus,Informática,5,161.83,R3-006-127-03,Movimentado,Cobre parcial,2026-11-10,20,18,-2,323.66,1618.3,aberta
+CAD04,Parceiro,WH04,6f850440,SKPQQ9MNL,Smartwatch Max,Eletrônicos,5,313.36,R3-055-061-05,Movimentado,Cobre integral,2026-11-14,3,2,-1,313.36,1566.8,aberta
+CAD08,Interno,WH02,67e56f19,SKS69XVTT,SSD 480GB Max,Informática,5,310.07,R3-058-098-01,Movimentado,Cobre integral,2026-11-06,1,0,-1,310.07,1550.35,aberta
+CAD04,Parceiro,WH02,6a40e733,SKDH3KTUZ,Carregador Turbo Max,Eletrônicos,5,309.3,R3-012-157-08,Movimentado,Cobre integral,2026-08-08,5,4,-1,309.3,1546.5,aberta
+CAD03,Interno,WH02,b1ac040d,SKECP0DL5,Lenço Umedecido Max,Bebê,3,49.94,R0-040-167-03,Movimentado,Cobre integral,2026-08-31,20,30,10,499.4,1498.2,aberta
+CAD02,Interno,WH02,7bd7b4bf,SKJLMZ15Y,Kit Chaves Max,Ferramentas,3,62.04,R3-051-087-09,Não Movimentado,Cobre integral,2026-11-14,80,88,8,496.32,1488.96,aberta
+CAD07,Parceiro,WH01,6f79029e,SKUU9LA1D,Carregador Turbo Lite,Eletrônicos,5,288.82,R2-049-035-11,Movimentado,Cobre integral,2026-09-23,1,2,1,288.82,1444.1,aberta
+CAD07,Interno,WH04,1e2d22f6,SK00N114Q,Pen Drive 64GB Plus,Informática,5,275.19,R1-024-009-09,Não Movimentado,Cobre parcial,2026-11-21,2,1,-1,275.19,1375.95,aberta
+CAD03,Parceiro,WH03,6038e284,SK5Y4X11Y,SSD 480GB Pro,Informática,5,258.24,R3-041-146-04,Movimentado,Cobre integral,2026-12-02,2,1,-1,258.24,1291.2,aberta
+CAD03,Parceiro,WH03,3d884938,SKVQLWREY,Kit Chaves Plus,Ferramentas,3,105.74,R1-042-145-03,Movimentado,Cobre integral,2026-09-03,8,12,4,422.96,1268.88,aberta
+CAD07,Parceiro,WH03,3ff180d2,SKHGYM9YT,Teclado Mecânico Plus,Informática,5,248.26,R1-038-189-01,Movimentado,Cobre parcial,2026-11-11,12,11,-1,248.26,1241.3,aberta
+CAD01,Parceiro,WH03,18c30aa9,SKAQA374J,Perfume 50ml Plus,Beleza,2,15.18,R1-005-199-10,Movimentado,Cobre integral,2026-10-08,80,40,-40,607.2,1214.4,aberta
+CAD01,Interno,WH02,cd4a3c8e,SKKE024XQ,Filtro de Água Pro,Casa,2,74.74,R2-015-189-08,Movimentado,Cobre integral,2026-09-20,8,16,8,597.92,1195.84,aberta
+CAD02,Parceiro,WH02,f43dd740,SKN1LWGPQ,Carregador Turbo Plus,Eletrônicos,5,235.54,R0-035-118-06,Não Movimentado,Cobre integral,2026-11-06,2,1,-1,235.54,1177.7,aberta
+CAD06,Interno,WH03,65c1efd6,SKWCLHPVV,SSD 480GB Max,Informática,5,233.55,R0-045-010-02,Movimentado,Cobre integral,2026-10-04,1,0,-1,233.55,1167.75,aberta
+CAD03,Parceiro,WH02,9f516516,SKCUHB0PK,Filtro de Água Plus,Casa,2,28.59,R1-059-033-08,Movimentado,Cobre integral,2026-11-25,20,0,-20,571.8,1143.6,aberta
+CAD07,Interno,WH02,08a5251c,SK8PLS7RH,Tapete Higiênico Pro,Casa,2,71.39,R2-040-081-03,Movimentado,Cobre integral,2026-09-15,80,88,8,571.12,1142.24,aberta
+CAD02,Interno,WH04,48340d51,SKAFGPWCC,Kit Chaves Max,Ferramentas,3,62.94,R0-039-026-07,Movimentado,Cobre parcial,2026-08-29,12,6,-6,377.64,1132.92,aberta
+CAD07,Parceiro,WH02,c44ba50d,SKXLWB9HY,Carregador Turbo Pro,Eletrônicos,5,208.17,R1-035-168-04,Não Movimentado,Cobre integral,2026-09-13,1,0,-1,208.17,1040.85,aberta
+CAD01,Parceiro,WH01,6202f35d,SKJAA2VAR,Caixa de Som Max,Eletrônicos,5,189.32,R0-005-121-02,Não Movimentado,Cobre integral,2026-08-30,12,11,-1,189.32,946.6,aberta
+CAD05,Parceiro,WH04,233e84ac,SK3CLQ81L,Filtro de Água Plus,Casa,2,59.07,R2-024-003-09,Não Movimentado,Cobre integral,2026-11-04,80,72,-8,472.56,945.12,aberta
+CAD04,Interno,WH03,6553867d,SKKVZ1BWS,Teclado Mecânico Plus,Informática,5,184.19,R2-044-194-12,Movimentado,Cobre parcial,2026-09-13,2,3,1,184.19,920.95,aberta
+CAD03,Parceiro,WH01,be1a070f,SKBTVZUAV,Mamadeira 260ml Lite,Bebê,3,30.44,R0-022-097-11,Não Movimentado,Cobre integral,2026-10-16,40,30,-10,304.4,913.2,aberta
+CAD07,Parceiro,WH04,9c09f0fe,SKHYMGPFF,Kit Chaves Lite,Ferramentas,3,60.85,R1-060-068-08,Movimentado,Cobre integral,2026-09-02,5,0,-5,304.25,912.75,aberta
+CAD01,Interno,WH04,28960c25,SKEC42SN9,Banheira Dobrável Lite,Bebê,3,14.99,R0-009-108-09,Movimentado,Cobre integral,2026-09-10,20,40,20,299.8,899.4,aberta
+CAD04,Interno,WH03,c1f31143,SKBVGS6E7,Caixa de Som Pro,Eletrônicos,5,89.08,R3-006-137-10,Movimentado,Cobre integral,2026-08-16,8,6,-2,178.16,890.8,aberta
+CAD02,Parceiro,WH02,a9fe494e,SKSSDPXU3,Hidratante Facial Plus,Beleza,2,34.84,R0-037-043-04,Não Movimentado,Cobre integral,2026-11-06,12,0,-12,418.08,836.16,aberta
+CAD01,Interno,WH01,cf3eb0d7,SKSD4HRFF,Kit Chaves Lite,Ferramentas,3,90.93,R2-028-149-10,Movimentado,Cobre integral,2026-08-18,12,9,-3,272.79,818.37,aberta
+CAD06,Interno,WH02,f4e35f7b,SKEF3MXV4,Fone Bluetooth Pro,Eletrônicos,5,161.71,R2-021-168-05,Movimentado,Cobre integral,2026-08-13,5,4,-1,161.71,808.55,aberta
+CAD06,Interno,WH03,bfa1bbd9,SKVUK92J7,Furadeira Compacta Pro,Ferramentas,3,86.29,R2-039-180-11,Movimentado,Cobre integral,2026-08-15,3,0,-3,258.87,776.61,aberta
+CAD01,Parceiro,WH03,6021a15b,SK86BJWJT,Banheira Dobrável Pro,Bebê,3,12.84,R3-036-105-02,Movimentado,Cobre integral,2026-08-10,20,0,-20,256.8,770.4,aberta
+CAD05,Interno,WH03,218acc31,SKE9899EF,Luva Térmica Pro,Casa,2,19.22,R2-036-172-12,Movimentado,Cobre parcial,2026-09-08,80,60,-20,384.4,768.8,aberta
+CAD07,Parceiro,WH04,ec0dfc3a,SKS1L23W3,Mamadeira 260ml Plus,Bebê,3,20.77,R1-011-184-12,Não Movimentado,Cobre integral,2026-11-24,12,0,-12,249.24,747.72,aberta
+CAD08,Parceiro,WH02,4cb7310c,SKEGDM6K7,Lenço Umedecido Max,Bebê,3,20.57,R3-034-093-08,Não Movimentado,Cobre parcial,2026-10-11,12,24,12,246.84,740.52,aberta
+CAD04,Interno,WH01,4d074581,SKX073XGC,Hidratante Facial Pro,Beleza,2,36.12,R0-031-007-09,Movimentado,Cobre parcial,2026-10-27,20,10,-10,361.2,722.4,aberta
+CAD01,Interno,WH02,57d714f1,SKQBHWH16,Chave Elétrica Pro,Ferramentas,3,118.04,R0-009-113-03,Movimentado,Cobre integral,2026-09-12,5,3,-2,236.08,708.24,aberta
+CAD08,Parceiro,WH02,c930c9f3,SKZ18N21H,Carregador Turbo Max,Eletrônicos,5,69.08,R2-013-174-12,Movimentado,Cobre integral,2026-12-02,5,3,-2,138.16,690.8,aberta
+CAD01,Interno,WH02,da4bd9ca,SKUBT4CC5,Smartwatch Pro,Eletrônicos,5,34.3,R3-043-150-10,Movimentado,Cobre integral,2026-09-10,40,36,-4,137.2,686.0,aberta
+CAD01,Parceiro,WH02,b8ee0ec6,SK1FBUWUX,Mouse Sem Fio Plus,Informática,5,66.62,R0-018-072-08,Não Movimentado,Cobre integral,2026-08-08,5,7,2,133.24,666.2,aberta
+CAD02,Parceiro,WH01,df2ff029,SKFH065AF,Lenço Umedecido Lite,Bebê,3,11.02,R1-031-071-11,Movimentado,Cobre integral,2026-11-09,40,20,-20,220.4,661.2,aberta
+CAD01,Interno,WH03,f611c0ec,SKFBHGQ5C,Smartwatch Pro,Eletrônicos,5,131.83,R2-010-068-08,Movimentado,Cobre integral,2026-09-08,3,2,-1,131.83,659.15,aberta
+CAD03,Interno,WH04,afe9be90,SKHR3BAJD,Tapete Higiênico Plus,Casa,2,63.94,R0-022-153-10,Não Movimentado,Cobre integral,2026-09-12,20,15,-5,319.7,639.4,aberta
+CAD08,Interno,WH02,80d54f85,SK4ZYPFFJ,Organizador Max,Casa,2,26.53,R2-003-115-07,Movimentado,Cobre integral,2026-09-12,12,0,-12,318.36,636.72,aberta
+CAD05,Parceiro,WH01,f981f289,SKJM6GH3H,Trena 5m Lite,Ferramentas,3,103.38,R0-058-104-01,Não Movimentado,Cobre integral,2026-09-11,5,3,-2,206.76,620.28,aberta
+CAD05,Parceiro,WH02,298604bc,SKLJ7WE3A,Hidratante Facial Pro,Beleza,2,30.94,R0-011-149-01,Não Movimentado,Cobre parcial,2026-10-15,20,10,-10,309.4,618.8,aberta
+CAD01,Interno,WH03,d2c0dec2,SKE7QCHCB,Organizador Max,Casa,2,77.31,R3-029-003-04,Movimentado,Cobre integral,2026-09-19,40,36,-4,309.24,618.48,aberta
+CAD05,Interno,WH01,41458abc,SKJYFR8Z7,Hidratante Facial Plus,Beleza,2,29.98,R2-037-169-11,Movimentado,Cobre integral,2026-11-15,40,30,-10,299.8,599.6,aberta
+CAD07,Interno,WH03,e8e7f030,SK877L71L,Café Torrado Max,Alimentos,4,7.44,R2-056-021-08,Não Movimentado,Cobre parcial,2026-10-23,20,0,-20,148.8,595.2,aberta
+CAD03,Interno,WH03,19fc8579,SKJU2LPCX,Caixa de Som Plus,Eletrônicos,5,118.63,R3-059-143-08,Movimentado,Cobre integral,2026-08-20,1,0,-1,118.63,593.15,aberta
+CAD04,Interno,WH01,b8adad87,SKBST02N3,Café Torrado Pro,Alimentos,4,24.36,R3-021-108-03,Não Movimentado,Cobre integral,2026-08-27,12,6,-6,146.16,584.64,aberta
+CAD01,Parceiro,WH03,7ecfbfc6,SKAPRHNYU,Carregador Turbo Pro,Eletrônicos,5,37.99,R2-052-193-10,Não Movimentado,Cobre integral,2026-08-20,3,0,-3,113.97,569.85,aberta
+CAD07,Parceiro,WH03,b40b7288,SKSPC5YU6,SSD 480GB Pro,Informática,5,112.39,R3-012-197-12,Movimentado,Cobre integral,2026-11-10,1,0,-1,112.39,561.95,aberta
+CAD04,Interno,WH02,f31fbee0,SK8T3FU31,Mouse Sem Fio Pro,Informática,5,108.95,R0-041-079-10,Movimentado,Cobre integral,2026-08-13,1,0,-1,108.95,544.75,aberta
+CAD02,Interno,WH03,3151bb94,SKPF7MRAC,Shampoo 300ml Plus,Beleza,2,32.22,R3-005-161-03,Movimentado,Cobre integral,2026-09-10,8,16,8,257.76,515.52,aberta
+CAD03,Interno,WH02,14588063,SKZSTW0N4,Furadeira Compacta Max,Ferramentas,3,34.0,R1-003-105-01,Não Movimentado,Cobre integral,2026-09-10,5,10,5,170.0,510.0,aberta
+CAD01,Interno,WH04,4f9dd529,SKG1C0JA0,Shampoo 300ml Lite,Beleza,2,6.37,R3-010-026-12,Movimentado,Cobre parcial,2026-11-09,40,0,-40,254.8,509.6,aberta
+CAD07,Interno,WH03,d9563604,SK2P1UEYD,Furadeira Compacta Max,Ferramentas,3,56.62,R1-001-144-08,Movimentado,Cobre parcial,2026-08-14,12,9,-3,169.86,509.58,aberta
+CAD03,Parceiro,WH01,2bef4363,SKVM42ZQ1,Hidratante Facial Plus,Beleza,2,12.66,R3-002-087-04,Não Movimentado,Cobre parcial,2026-12-02,80,60,-20,253.2,506.4,aberta
+CAD04,Interno,WH02,9def57b4,SKKBCL88D,Café Torrado Max,Alimentos,4,10.49,R1-036-192-09,Não Movimentado,Cobre parcial,2026-09-22,12,0,-12,125.88,503.52,aberta
+CAD02,Parceiro,WH03,905c3fd9,SKQ53E2JQ,Lenço Umedecido Lite,Bebê,3,55.61,R3-035-047-07,Movimentado,Cobre integral,2026-09-07,12,9,-3,166.83,500.49,aberta
+CAD01,Parceiro,WH01,f777c816,SKKUFSCLR,Mouse Sem Fio Lite,Informática,5,96.81,R2-001-111-06,Movimentado,Cobre integral,2026-08-14,1,0,-1,96.81,484.05,aberta
+CAD02,Parceiro,WH01,2cfc142d,SK748AV3G,Filtro de Água Max,Casa,2,47.86,R1-044-102-05,Não Movimentado,Cobre integral,2026-09-26,20,25,5,239.3,478.6,aberta
+CAD04,Interno,WH02,780b8dc0,SK8JU63MY,Lenço Umedecido Lite,Bebê,3,38.92,R3-031-070-06,Movimentado,Cobre parcial,2026-10-14,40,36,-4,155.68,467.04,aberta
+CAD02,Interno,WH02,12e1725b,SK1NRPR4K,Furadeira Compacta Plus,Ferramentas,3,77.06,R0-038-152-06,Movimentado,Cobre integral,2026-09-30,20,18,-2,154.12,462.36,aberta
+CAD01,Interno,WH02,fe77d9f9,SKF2AAMVD,Café Torrado Pro,Alimentos,4,5.67,R1-017-105-08,Movimentado,Cobre integral,2026-09-10,20,0,-20,113.4,453.6,aberta
+CAD03,Parceiro,WH02,83735f49,SKWR6BLAD,Fone Bluetooth Plus,Eletrônicos,5,90.6,R0-006-038-12,Não Movimentado,Cobre integral,2026-11-14,5,4,-1,90.6,453.0,aberta
+CAD08,Parceiro,WH04,4258828b,SKYRTVW37,Azeite 500ml Pro,Alimentos,4,13.71,R2-045-194-11,Movimentado,Cobre integral,2026-12-04,80,72,-8,109.68,438.72,aberta
+CAD06,Interno,WH01,6e4ffcf3,SKHKCMNU6,Barra Proteica Lite,Alimentos,4,13.56,R3-039-037-06,Movimentado,Cobre integral,2026-08-18,8,16,8,108.48,433.92,aberta
+CAD02,Parceiro,WH01,f23e9b0b,SKP29V59B,Mamadeira 260ml Pro,Bebê,3,17.79,R1-047-050-04,Não Movimentado,Cobre parcial,2026-08-20,80,88,8,142.32,426.96,aberta
+CAD08,Parceiro,WH04,132a5e58,SK1LMKTUN,Café Torrado Pro,Alimentos,4,12.79,R0-055-128-08,Movimentado,Cobre integral,2026-09-12,8,0,-8,102.32,409.28,aberta
+CAD08,Parceiro,WH02,2babba12,SK4WGE1FY,Shampoo 300ml Lite,Beleza,2,20.42,R1-014-183-01,Movimentado,Cobre integral,2026-08-19,40,30,-10,204.2,408.4,aberta
+CAD04,Interno,WH02,d77b03b3,SK4JWQYEE,Luva Térmica Plus,Casa,2,40.76,R1-031-123-05,Não Movimentado,Cobre parcial,2026-10-02,5,0,-5,203.8,407.6,aberta
+CAD07,Interno,WH01,4c7f03bb,SKG65HDXM,Kit Chaves Lite,Ferramentas,3,66.34,R0-003-149-12,Não Movimentado,Cobre integral,2026-08-28,20,18,-2,132.68,398.04,aberta
+CAD07,Interno,WH02,a6ed0e6b,SK43YVPAH,Kit Chaves Max,Ferramentas,3,32.96,R3-004-020-05,Não Movimentado,Cobre integral,2026-10-12,40,44,4,131.84,395.52,aberta
+CAD06,Parceiro,WH02,91b6d376,SKVG6N968,Filtro de Água Plus,Casa,2,9.52,R3-036-132-08,Movimentado,Cobre integral,2026-08-09,20,0,-20,190.4,380.8,aberta
+CAD07,Interno,WH02,392456de,SKED1UWBD,Mouse Sem Fio Pro,Informática,5,75.69,R3-038-072-01,Não Movimentado,Cobre integral,2026-11-15,2,3,1,75.69,378.45,aberta
+CAD02,Interno,WH03,dc268108,SKH6EE0MQ,Hidratante Facial Plus,Beleza,2,37.04,R2-050-177-01,Movimentado,Cobre integral,2026-11-10,5,0,-5,185.2,370.4,aberta
+CAD01,Parceiro,WH04,263a484e,SK0KMLJSP,Carregador Turbo Plus,Eletrônicos,5,71.86,R1-026-050-06,Movimentado,Cobre parcial,2026-08-24,1,0,-1,71.86,359.3,aberta
+CAD01,Parceiro,WH01,24bb8796,SK6ZAABPV,Hidratante Facial Pro,Beleza,2,29.79,R3-019-176-10,Movimentado,Cobre integral,2026-09-08,12,18,6,178.74,357.48,aberta
+CAD01,Interno,WH03,3c52d68a,SKG99X59T,Azeite 500ml Plus,Alimentos,4,8.93,R0-051-039-11,Movimentado,Cobre integral,2026-08-08,20,30,10,89.3,357.2,aberta
+CAD08,Parceiro,WH02,623d45f4,SK4322BLH,Chave Elétrica Max,Ferramentas,3,118.33,R2-033-057-12,Movimentado,Cobre integral,2026-10-05,3,2,-1,118.33,354.99,aberta
+CAD05,Parceiro,WH03,3c19ef42,SK95W7XVV,Tapete Higiênico Max,Casa,2,35.43,R3-016-077-06,Não Movimentado,Cobre parcial,2026-10-28,5,0,-5,177.15,354.3,aberta
+CAD07,Parceiro,WH03,0ecc8af9,SKMU4CTPC,Filtro de Água Lite,Casa,2,43.97,R3-048-148-10,Não Movimentado,Cobre parcial,2026-10-15,40,36,-4,175.88,351.76,aberta
+CAD01,Interno,WH04,98b8e4cc,SKQ0LWTPV,Trena 5m Pro,Ferramentas,3,115.8,R2-028-018-11,Movimentado,Cobre integral,2026-11-19,8,9,1,115.8,347.4,aberta
+CAD03,Interno,WH02,37850b5c,SKWSPCWJU,Café Torrado Pro,Alimentos,4,2.13,R2-003-038-01,Não Movimentado,Cobre integral,2026-08-09,80,120,40,85.2,340.8,aberta
+CAD04,Parceiro,WH01,172f0d9b,SKGCLXAFA,Trena 5m Max,Ferramentas,3,112.19,R1-048-194-12,Movimentado,Cobre integral,2026-10-29,2,1,-1,112.19,336.57,aberta
+CAD01,Interno,WH03,21e219ce,SKRU9NGR6,Escova Elétrica Lite,Beleza,2,33.53,R2-004-037-07,Movimentado,Cobre parcial,2026-11-22,5,10,5,167.65,335.3,aberta
+CAD08,Parceiro,WH04,0553c66b,SK3ANZ2ZC,Trena 5m Plus,Ferramentas,3,111.31,R1-026-110-11,Movimentado,Cobre parcial,2026-09-01,3,2,-1,111.31,333.93,aberta
+CAD07,Interno,WH01,86403806,SKS4T28XK,Furadeira Compacta Lite,Ferramentas,3,110.54,R1-019-169-03,Movimentado,Cobre integral,2026-10-10,1,0,-1,110.54,331.62,aberta
+CAD06,Interno,WH04,2aa93b43,SKZMB5M9K,Fralda Tam G Pro,Bebê,3,21.86,R0-010-156-11,Movimentado,Cobre integral,2026-08-27,20,25,5,109.3,327.9,aberta
+CAD03,Interno,WH03,54905f79,SK26RBSMR,Lenço Umedecido Lite,Bebê,3,26.56,R3-053-183-02,Movimentado,Cobre integral,2026-10-27,8,12,4,106.24,318.72,aberta
+CAD08,Interno,WH02,cf536189,SK7QJQP3C,Castanhas 200g Plus,Alimentos,4,6.61,R0-004-069-07,Movimentado,Cobre integral,2026-10-23,12,0,-12,79.32,317.28,aberta
+CAD08,Parceiro,WH02,b2d2570a,SKVP8J5KX,Tapete Higiênico Pro,Casa,2,38.79,R0-024-020-02,Não Movimentado,Cobre integral,2026-10-08,40,36,-4,155.16,310.32,aberta
+CAD05,Parceiro,WH03,6c0c32f9,SKM9XGCGS,Furadeira Compacta Lite,Ferramentas,3,99.75,R2-011-027-08,Movimentado,Cobre parcial,2026-09-14,1,2,1,99.75,299.25,aberta
+CAD08,Parceiro,WH03,721b7707,SKCP3T65R,Luva Térmica Pro,Casa,2,24.93,R2-026-157-03,Movimentado,Cobre parcial,2026-09-02,12,18,6,149.58,299.16,aberta
+CAD04,Interno,WH03,005f6552,SKMUC1D6R,Barra Proteica Max,Alimentos,4,3.69,R3-004-166-08,Movimentado,Cobre integral,2026-09-20,20,40,20,73.8,295.2,aberta
+CAD06,Interno,WH01,cef516c8,SKU9KVAKA,Lenço Umedecido Max,Bebê,3,16.34,R0-054-009-03,Movimentado,Cobre integral,2026-10-15,12,6,-6,98.04,294.12,aberta
+CAD04,Interno,WH03,f62ecf88,SKR8ABKAE,Barra Proteica Pro,Alimentos,4,14.66,R2-002-198-12,Não Movimentado,Cobre integral,2026-09-22,5,10,5,73.3,293.2,aberta
+CAD07,Interno,WH03,7f13387a,SKV2RQ2XN,Trena 5m Lite,Ferramentas,3,48.68,R1-017-123-02,Não Movimentado,Cobre integral,2026-10-10,2,4,2,97.36,292.08,aberta
+CAD08,Parceiro,WH01,bb2488a3,SKWLJ7KR1,Furadeira Compacta Lite,Ferramentas,3,94.76,R1-032-055-06,Movimentado,Cobre parcial,2026-09-06,5,6,1,94.76,284.28,aberta
+CAD07,Parceiro,WH02,451a9ec7,SKZ0A95YE,Azeite 500ml Pro,Alimentos,4,22.75,R1-048-023-04,Movimentado,Cobre parcial,2026-08-14,12,9,-3,68.25,273.0,aberta
+CAD01,Parceiro,WH04,2e0e6673,SK6HKGER3,Kit Chaves Max,Ferramentas,3,89.67,R2-036-164-04,Movimentado,Cobre integral,2026-11-02,1,0,-1,89.67,269.01,aberta
+CAD08,Parceiro,WH02,ac1cfcfc,SKFRY1ADL,Luva Térmica Max,Casa,2,13.38,R0-035-191-10,Movimentado,Cobre parcial,2026-08-30,20,30,10,133.8,267.6,aberta
+CAD06,Parceiro,WH04,93c6267d,SKYF51J6G,Luva Térmica Max,Casa,2,16.48,R0-060-141-02,Movimentado,Cobre integral,2026-10-01,8,0,-8,131.84,263.68,aberta
+CAD03,Parceiro,WH03,205b9db8,SK54AFCTT,Furadeira Compacta Max,Ferramentas,3,87.67,R1-046-076-02,Não Movimentado,Cobre parcial,2026-09-20,8,7,-1,87.67,263.01,aberta
+CAD06,Parceiro,WH04,a4bfa846,SKGXJBKB6,Trena 5m Max,Ferramentas,3,43.64,R0-002-173-02,Movimentado,Cobre integral,2026-08-27,2,4,2,87.28,261.84,aberta
+CAD08,Parceiro,WH03,04a0c599,SK4GUJT2A,Filtro de Água Pro,Casa,2,26.03,R1-040-153-12,Movimentado,Cobre parcial,2026-11-21,20,15,-5,130.15,260.3,aberta
+CAD01,Parceiro,WH04,ccc34f70,SKDQQARVA,Mamadeira 260ml Pro,Bebê,3,41.72,R1-030-186-08,Movimentado,Cobre integral,2026-10-01,5,7,2,83.44,250.32,aberta
+CAD01,Interno,WH03,e20e22b8,SKXV16BN4,Lenço Umedecido Pro,Bebê,3,41.48,R3-050-012-02,Movimentado,Cobre integral,2026-11-15,20,18,-2,82.96,248.88,aberta
+CAD03,Parceiro,WH01,af82e70c,SKMRWHPDG,Furadeira Compacta Plus,Ferramentas,3,81.88,R0-057-137-09,Movimentado,Cobre integral,2026-08-11,1,0,-1,81.88,245.64,aberta
+CAD07,Interno,WH02,3aa74acf,SK582YMAY,Café Torrado Max,Alimentos,4,7.44,R2-043-103-04,Não Movimentado,Cobre integral,2026-10-19,80,72,-8,59.52,238.08,aberta
+CAD01,Interno,WH01,a800d519,SKGQVHFEZ,Chave Elétrica Lite,Ferramentas,3,37.46,R2-038-136-01,Não Movimentado,Cobre integral,2026-08-09,5,7,2,74.92,224.76,aberta
+CAD01,Interno,WH03,78dbcde3,SKYFP6W5E,Chave Elétrica Max,Ferramentas,3,37.19,R1-049-132-03,Movimentado,Cobre integral,2026-09-23,20,18,-2,74.38,223.14,aberta
+CAD07,Interno,WH04,ce3036f3,SKQ59Z036,Trena 5m Max,Ferramentas,3,73.12,R1-030-098-01,Movimentado,Cobre integral,2026-10-07,1,0,-1,73.12,219.36,aberta
+CAD04,Parceiro,WH03,b3ef29d7,SK1G41HP4,Trena 5m Max,Ferramentas,3,72.45,R2-053-089-12,Movimentado,Cobre integral,2026-09-08,3,2,-1,72.45,217.35,aberta
+CAD08,Parceiro,WH03,2c46e25e,SKGQ0CA8W,Kit Chaves Lite,Ferramentas,3,71.6,R1-006-101-12,Movimentado,Cobre parcial,2026-09-18,5,4,-1,71.6,214.8,aberta
+CAD02,Interno,WH01,721e8b1f,SKNRZZF9S,Trena 5m Max,Ferramentas,3,70.5,R2-020-088-08,Movimentado,Cobre integral,2026-11-22,3,2,-1,70.5,211.5,aberta
+CAD07,Parceiro,WH04,15d1e2f8,SKK0QXJ1U,Café Torrado Plus,Alimentos,4,12.89,R3-055-133-11,Não Movimentado,Cobre integral,2026-08-28,8,12,4,51.56,206.24,aberta
+CAD02,Parceiro,WH03,c65de86e,SKZQQ5ZQ7,Furadeira Compacta Max,Ferramentas,3,68.4,R1-017-123-04,Movimentado,Cobre parcial,2026-10-13,1,0,-1,68.4,205.2,aberta
+CAD03,Interno,WH02,fed747be,SKE9S1F63,Chave Elétrica Plus,Ferramentas,3,66.7,R0-038-130-03,Movimentado,Cobre integral,2026-11-30,1,0,-1,66.7,200.1,aberta
+CAD02,Parceiro,WH01,b8edffe8,SKWG429J7,Pen Drive 64GB Lite,Informática,5,39.09,R0-028-175-12,Movimentado,Cobre integral,2026-08-30,1,0,-1,39.09,195.45,aberta
+CAD08,Interno,WH04,a5868874,SK437PW9X,Chave Elétrica Plus,Ferramentas,3,64.21,R3-025-155-09,Movimentado,Cobre parcial,2026-11-22,5,6,1,64.21,192.63,aberta
+CAD07,Interno,WH03,67f5ae02,SKLCCQSGW,Mamadeira 260ml Lite,Bebê,3,31.56,R2-033-144-02,Movimentado,Cobre integral,2026-10-08,8,6,-2,63.12,189.36,aberta
+CAD03,Interno,WH02,929ecc92,SKK59ZD82,Shampoo 300ml Lite,Beleza,2,14.98,R1-046-083-04,Movimentado,Cobre integral,2026-10-31,12,6,-6,89.88,179.76,aberta
+CAD03,Interno,WH03,f6c9dd38,SKWCEDUCX,Mamadeira 260ml Lite,Bebê,3,59.58,R2-001-026-07,Movimentado,Cobre integral,2026-08-08,3,4,1,59.58,178.74,aberta
+CAD06,Interno,WH01,707df251,SKTWN7P2Z,Shampoo 300ml Lite,Beleza,2,4.45,R3-019-065-12,Não Movimentado,Cobre integral,2026-09-21,80,100,20,89.0,178.0,aberta
+CAD02,Parceiro,WH02,66ba9945,SKB7BJPJ4,Tapete Higiênico Pro,Casa,2,4.45,R2-054-003-10,Movimentado,Cobre integral,2026-11-07,40,60,20,89.0,178.0,aberta
+CAD08,Interno,WH01,f2c84743,SKG95SLSD,Lenço Umedecido Plus,Bebê,3,57.12,R2-059-158-04,Movimentado,Cobre integral,2026-08-24,2,1,-1,57.12,171.36,aberta
+CAD05,Parceiro,WH01,294d43ed,SKYWZW2GR,Carregador Turbo Pro,Eletrônicos,5,33.88,R2-058-098-02,Não Movimentado,Cobre integral,2026-10-05,12,11,-1,33.88,169.4,aberta
+CAD03,Parceiro,WH04,69175c82,SKHFL1ZPQ,Banheira Dobrável Plus,Bebê,3,55.82,R1-003-111-07,Movimentado,Cobre integral,2026-09-30,1,0,-1,55.82,167.46,aberta
+CAD05,Interno,WH02,866b329a,SKJ4LKEHU,Barra Proteica Pro,Alimentos,4,13.79,R2-056-014-11,Não Movimentado,Cobre integral,2026-11-20,3,0,-3,41.37,165.48,aberta
+CAD02,Interno,WH02,224717f9,SK8EJSGSL,Mamadeira 260ml Lite,Bebê,3,54.92,R3-012-153-05,Movimentado,Cobre parcial,2026-10-22,1,2,1,54.92,164.76,aberta
+CAD02,Interno,WH04,9ee08a70,SK9B2ZVFD,Banheira Dobrável Plus,Bebê,3,53.26,R3-056-119-11,Movimentado,Cobre integral,2026-09-27,1,0,-1,53.26,159.78,aberta
+CAD08,Interno,WH04,70bf1783,SKEWXLR6E,Tapete Higiênico Pro,Casa,2,78.74,R1-015-132-03,Movimentado,Cobre integral,2026-11-22,2,3,1,78.74,157.48,aberta
+CAD04,Interno,WH03,33eadf2f,SKZ5V9JSE,Filtro de Água Max,Casa,2,78.17,R3-057-108-09,Não Movimentado,Cobre integral,2026-08-24,1,0,-1,78.17,156.34,aberta
+CAD04,Interno,WH03,d2b78286,SK2D4LT11,Organizador Pro,Casa,2,74.27,R3-002-192-12,Movimentado,Cobre integral,2026-09-21,1,2,1,74.27,148.54,aberta
+CAD02,Parceiro,WH02,676cf539,SKHLPJKHW,Azeite 500ml Pro,Alimentos,4,18.08,R0-025-147-06,Movimentado,Cobre integral,2026-09-03,8,6,-2,36.16,144.64,aberta
+CAD05,Parceiro,WH03,3fa5e99f,SKBJUDM4A,Filtro de Água Lite,Casa,2,71.98,R1-017-032-10,Movimentado,Cobre integral,2026-08-15,1,2,1,71.98,143.96,aberta
+CAD02,Interno,WH04,d13757e1,SKNA90P9J,Luva Térmica Plus,Casa,2,17.8,R3-025-175-05,Movimentado,Cobre integral,2026-08-31,8,4,-4,71.2,142.4,aberta
+CAD08,Interno,WH03,9f85c2dd,SKB9YYAZQ,Organizador Pro,Casa,2,70.62,R1-045-176-11,Movimentado,Cobre integral,2026-09-11,1,0,-1,70.62,141.24,aberta
+CAD05,Parceiro,WH01,33173470,SK3RL3HAG,Tapete Higiênico Lite,Casa,2,70.28,R3-044-138-06,Movimentado,Cobre parcial,2026-11-12,1,0,-1,70.28,140.56,aberta
+CAD02,Parceiro,WH03,15149d1a,SK9W3GFP9,Fralda Tam G Lite,Bebê,3,23.16,R1-005-119-10,Movimentado,Cobre parcial,2026-09-30,5,3,-2,46.32,138.96,aberta
+CAD01,Parceiro,WH01,0706fec2,SKPFV85YZ,Mamadeira 260ml Max,Bebê,3,46.19,R1-042-045-10,Movimentado,Cobre integral,2026-10-26,1,0,-1,46.19,138.57,aberta
+CAD03,Interno,WH03,697437ea,SKMYJYW6C,Tapete Higiênico Pro,Casa,2,11.4,R2-003-118-11,Movimentado,Cobre parcial,2026-10-31,12,6,-6,68.4,136.8,aberta
+CAD08,Parceiro,WH01,65a61c40,SKFV0AB76,Trena 5m Pro,Ferramentas,3,45.58,R0-043-154-02,Movimentado,Cobre integral,2026-11-22,3,4,1,45.58,136.74,aberta
+CAD03,Interno,WH03,1e595d1f,SKKSHF7JW,Chave Elétrica Plus,Ferramentas,3,43.21,R1-036-131-03,Movimentado,Cobre integral,2026-08-12,1,2,1,43.21,129.63,aberta
+CAD01,Interno,WH01,6001e75d,SKUXXPM4B,Tapete Higiênico Lite,Casa,2,32.03,R3-005-018-03,Movimentado,Cobre integral,2026-09-04,2,0,-2,64.06,128.12,aberta
+CAD08,Parceiro,WH03,c788e847,SK2P30CNP,Shampoo 300ml Pro,Beleza,2,31.82,R2-002-016-02,Movimentado,Cobre integral,2026-08-24,20,22,2,63.64,127.28,aberta
+CAD06,Parceiro,WH02,666d7739,SK4K5TEM0,Banheira Dobrável Max,Bebê,3,42.38,R3-027-039-04,Movimentado,Cobre integral,2026-10-14,2,1,-1,42.38,127.14,aberta
+CAD07,Interno,WH02,96405fcd,SKTRF5EHJ,Luva Térmica Plus,Casa,2,63.35,R0-005-122-09,Movimentado,Cobre integral,2026-08-29,1,0,-1,63.35,126.7,aberta
+CAD04,Parceiro,WH01,c5a24d77,SKUYYMTCN,Shampoo 300ml Plus,Beleza,2,12.45,R0-008-141-12,Movimentado,Cobre integral,2026-10-08,5,10,5,62.25,124.5,aberta
+CAD01,Parceiro,WH02,a455ea22,SKR1L80TH,Tapete Higiênico Plus,Casa,2,62.05,R0-058-089-07,Não Movimentado,Cobre parcial,2026-09-23,1,0,-1,62.05,124.1,aberta
+CAD06,Interno,WH03,b1012b0f,SKSMTXJKK,Barra Proteica Plus,Alimentos,4,15.2,R1-023-079-04,Movimentado,Cobre integral,2026-11-01,8,6,-2,30.4,121.6,aberta
+CAD08,Interno,WH03,bb5e14d6,SKB1JCD0X,Banheira Dobrável Lite,Bebê,3,39.98,R3-003-020-06,Movimentado,Cobre integral,2026-09-03,8,7,-1,39.98,119.94,aberta
+CAD01,Parceiro,WH03,4d2cd22d,SK2D1KDK2,Perfume 50ml Plus,Beleza,2,19.85,R1-010-153-05,Movimentado,Cobre parcial,2026-09-20,12,9,-3,59.55,119.1,aberta
+CAD02,Parceiro,WH02,fd2f1be9,SKV07Y4HL,Filtro de Água Max,Casa,2,29.76,R1-053-200-06,Movimentado,Cobre integral,2026-08-20,20,22,2,59.52,119.04,aberta
+CAD08,Parceiro,WH01,9c939245,SKEEK035N,Banheira Dobrável Pro,Bebê,3,39.68,R3-016-054-06,Não Movimentado,Cobre parcial,2026-09-14,3,2,-1,39.68,119.04,aberta
+CAD06,Parceiro,WH02,4cde1b6b,SKB0AMD37,Filtro de Água Plus,Casa,2,58.87,R3-015-104-11,Movimentado,Cobre integral,2026-10-15,2,1,-1,58.87,117.74,aberta
+CAD07,Interno,WH02,8e75b4bd,SK2ULVGF1,Organizador Lite,Casa,2,29.39,R1-054-062-07,Não Movimentado,Cobre parcial,2026-11-16,2,0,-2,58.78,117.56,aberta
+CAD01,Interno,WH04,5997fbb0,SK04C1Y3H,Escova Elétrica Plus,Beleza,2,28.92,R1-030-031-03,Movimentado,Cobre parcial,2026-09-25,5,7,2,57.84,115.68,aberta
+CAD08,Parceiro,WH02,14150ad9,SKGE9H1HN,Filtro de Água Pro,Casa,2,57.62,R0-002-128-01,Movimentado,Cobre integral,2026-08-21,5,4,-1,57.62,115.24,aberta
+CAD04,Parceiro,WH01,e09397d5,SKX8MBGL2,Mamadeira 260ml Plus,Bebê,3,37.28,R2-010-200-06,Movimentado,Cobre integral,2026-09-04,1,0,-1,37.28,111.84,aberta
+CAD06,Interno,WH03,56fc1a76,SKBK8S2Z4,Furadeira Compacta Pro,Ferramentas,3,37.08,R1-043-193-02,Movimentado,Cobre integral,2026-09-09,1,0,-1,37.08,111.24,aberta
+CAD07,Interno,WH01,6790eee0,SK778NSXW,Azeite 500ml Pro,Alimentos,4,13.52,R1-049-112-05,Movimentado,Cobre integral,2026-09-07,8,6,-2,27.04,108.16,aberta
+CAD02,Parceiro,WH04,6c2b5781,SK3WQQBMR,Lenço Umedecido Plus,Bebê,3,35.97,R3-028-021-08,Movimentado,Cobre integral,2026-08-11,5,4,-1,35.97,107.91,aberta
+CAD07,Interno,WH01,2ad88bca,SK8JZ7PUK,Barra Proteica Pro,Alimentos,4,13.24,R0-036-128-04,Movimentado,Cobre integral,2026-10-04,2,0,-2,26.48,105.92,aberta
+CAD08,Parceiro,WH04,f256aa65,SKXRVRB8S,Chave Elétrica Plus,Ferramentas,3,35.29,R1-006-155-03,Movimentado,Cobre integral,2026-08-29,2,1,-1,35.29,105.87,aberta
+CAD03,Interno,WH04,0eff6a6b,SKVC6U8QJ,Tapete Higiênico Lite,Casa,2,52.47,R1-010-159-11,Movimentado,Cobre integral,2026-11-11,1,0,-1,52.47,104.94,aberta
+CAD04,Interno,WH03,87101172,SKJSSK2SD,Tapete Higiênico Pro,Casa,2,52.4,R0-005-127-01,Movimentado,Cobre integral,2026-08-22,3,4,1,52.4,104.8,aberta
+CAD05,Parceiro,WH02,58c58875,SKRQF0RQT,Tapete Higiênico Max,Casa,2,12.89,R3-054-173-11,Não Movimentado,Cobre parcial,2026-08-18,8,12,4,51.56,103.12,aberta
+CAD02,Parceiro,WH04,1bbcb748,SK772GML9,Azeite 500ml Plus,Alimentos,4,12.69,R3-003-140-03,Movimentado,Cobre integral,2026-09-23,20,22,2,25.38,101.52,aberta
+CAD03,Parceiro,WH03,a2fe9cb4,SKR7FUNEX,Filtro de Água Max,Casa,2,50.56,R0-028-077-03,Movimentado,Cobre integral,2026-09-26,1,2,1,50.56,101.12,aberta
+CAD03,Interno,WH02,c3b5b2bd,SKTF5NDSF,Luva Térmica Lite,Casa,2,50.14,R3-043-162-07,Movimentado,Cobre integral,2026-10-14,5,4,-1,50.14,100.28,aberta
+CAD08,Interno,WH03,cfa85cc8,SK0960N7D,Mamadeira 260ml Lite,Bebê,3,33.17,R2-028-200-09,Movimentado,Cobre integral,2026-11-18,2,1,-1,33.17,99.51,aberta
+CAD04,Interno,WH04,03f5dc20,SKLHFNCSN,Organizador Lite,Casa,2,49.65,R2-015-080-09,Movimentado,Cobre integral,2026-08-22,1,0,-1,49.65,99.3,aberta
+CAD07,Interno,WH01,ac6082a4,SKGRSGSEX,Shampoo 300ml Plus,Beleza,2,24.69,R3-036-157-04,Movimentado,Cobre integral,2026-09-17,2,0,-2,49.38,98.76,aberta
+CAD08,Interno,WH04,837905ed,SK0YEVK7X,Tapete Higiênico Plus,Casa,2,49.02,R3-023-120-09,Movimentado,Cobre integral,2026-09-04,5,6,1,49.02,98.04,aberta
+CAD08,Interno,WH04,8bc135a9,SK9GVBMRR,Banheira Dobrável Max,Bebê,3,32.48,R1-048-193-07,Não Movimentado,Cobre parcial,2026-08-26,12,13,1,32.48,97.44,aberta
+CAD05,Interno,WH01,58c69158,SKZNL99KC,Mamadeira 260ml Max,Bebê,3,31.95,R1-022-101-11,Movimentado,Cobre integral,2026-09-09,2,1,-1,31.95,95.85,aberta
+CAD02,Interno,WH03,202a9ced,SK49LXLE0,Fone Bluetooth Pro,Eletrônicos,5,19.02,R0-019-084-01,Movimentado,Cobre integral,2026-11-08,2,1,-1,19.02,95.1,aberta
+CAD01,Interno,WH03,f1c3020d,SKCZUGZPH,Castanhas 200g Plus,Alimentos,4,3.81,R2-057-047-04,Movimentado,Cobre integral,2026-11-17,12,6,-6,22.86,91.44,aberta
+CAD02,Parceiro,WH02,e45a87e8,SKL4GZXJZ,Trena 5m Lite,Ferramentas,3,30.33,R2-011-017-01,Não Movimentado,Cobre integral,2026-09-29,5,4,-1,30.33,90.99,aberta
+CAD05,Interno,WH01,77b16be3,SKQNSKARK,Luva Térmica Lite,Casa,2,42.93,R2-060-059-02,Movimentado,Cobre integral,2026-11-09,1,2,1,42.93,85.86,aberta
+CAD01,Interno,WH01,5ea9f259,SKDY0QKPW,Organizador Max,Casa,2,42.6,R0-015-030-01,Movimentado,Cobre integral,2026-09-27,1,0,-1,42.6,85.2,aberta
+CAD03,Parceiro,WH04,3eb4a527,SK2PVEJKL,Castanhas 200g Max,Alimentos,4,21.02,R1-058-047-08,Movimentado,Cobre integral,2026-08-29,1,0,-1,21.02,84.08,aberta
+CAD03,Interno,WH01,ebd92165,SKSLF7VAC,Banheira Dobrável Lite,Bebê,3,27.78,R0-042-095-10,Movimentado,Cobre integral,2026-11-25,2,1,-1,27.78,83.34,aberta
+CAD03,Parceiro,WH04,dbb2bf95,SKKWRKL8D,Kit Chaves Lite,Ferramentas,3,27.45,R0-030-069-04,Movimentado,Cobre integral,2026-09-25,1,0,-1,27.45,82.35,aberta
+CAD08,Parceiro,WH04,214bd473,SKSRNTWTP,Tapete Higiênico Max,Casa,2,10.23,R3-053-042-03,Movimentado,Cobre integral,2026-11-18,40,36,-4,40.92,81.84,aberta
+CAD05,Parceiro,WH03,b193c8b8,SKPP5ZBSK,Mamadeira 260ml Pro,Bebê,3,27.16,R2-054-126-12,Não Movimentado,Cobre integral,2026-10-27,1,0,-1,27.16,81.48,aberta
+CAD04,Interno,WH01,7e6ae55c,SKWPZR48E,Mamadeira 260ml Pro,Bebê,3,27.02,R0-009-027-06,Movimentado,Cobre integral,2026-09-03,12,11,-1,27.02,81.06,aberta
+CAD05,Interno,WH03,c48d5650,SK8Q6BEFF,Barra Proteica Plus,Alimentos,4,19.95,R2-013-163-09,Movimentado,Cobre integral,2026-09-27,5,4,-1,19.95,79.8,aberta
+CAD08,Interno,WH02,6591d99b,SKEP4153W,Fralda Tam G Lite,Bebê,3,13.02,R1-036-040-11,Movimentado,Cobre integral,2026-09-07,5,3,-2,26.04,78.12,aberta
+CAD05,Interno,WH03,0a6368f2,SKPZ7CTPN,Tapete Higiênico Lite,Casa,2,39.0,R3-028-101-04,Movimentado,Cobre integral,2026-11-06,5,4,-1,39.0,78.0,aberta
+CAD06,Interno,WH03,6142ea7d,SKD4W30U9,Perfume 50ml Pro,Beleza,2,38.42,R0-003-170-04,Não Movimentado,Cobre parcial,2026-08-16,5,4,-1,38.42,76.84,aberta
+CAD08,Interno,WH02,a9f05ec4,SKTF60FY4,Caixa de Som Lite,Eletrônicos,5,15.32,R3-021-182-12,Movimentado,Cobre parcial,2026-10-02,1,0,-1,15.32,76.6,aberta
+CAD05,Parceiro,WH01,ee5b6379,SK1JYYQ6G,Hidratante Facial Lite,Beleza,2,38.02,R0-005-040-02,Não Movimentado,Cobre integral,2026-08-28,1,0,-1,38.02,76.04,aberta
+CAD06,Interno,WH02,63f18953,SK7VKMRV6,Mamadeira 260ml Lite,Bebê,3,25.34,R3-024-145-08,Movimentado,Cobre parcial,2026-09-19,5,4,-1,25.34,76.02,aberta
+CAD08,Parceiro,WH01,bff15840,SK2K62A3K,Castanhas 200g Lite,Alimentos,4,18.58,R2-004-128-10,Movimentado,Cobre integral,2026-11-21,2,1,-1,18.58,74.32,aberta
+CAD07,Parceiro,WH01,47d5ac92,SKE4RFM6W,Lenço Umedecido Plus,Bebê,3,12.0,R1-038-122-08,Movimentado,Cobre integral,2026-08-15,5,3,-2,24.0,72.0,aberta
+CAD07,Parceiro,WH03,c6a90598,SKXLC83GZ,Hidratante Facial Lite,Beleza,2,35.67,R0-007-134-11,Movimentado,Cobre parcial,2026-11-12,1,0,-1,35.67,71.34,aberta
+CAD07,Parceiro,WH03,a1b970d0,SKGE08BG2,Castanhas 200g Lite,Alimentos,4,17.75,R2-003-193-11,Movimentado,Cobre parcial,2026-11-28,3,2,-1,17.75,71.0,aberta
+CAD06,Parceiro,WH01,2999bbef,SKPW4WTTS,Trena 5m Max,Ferramentas,3,23.66,R0-027-150-05,Movimentado,Cobre integral,2026-09-12,1,0,-1,23.66,70.98,aberta
+CAD01,Interno,WH01,05cf079e,SKK8UEMRX,Escova Elétrica Plus,Beleza,2,35.37,R2-027-149-06,Movimentado,Cobre integral,2026-09-28,8,7,-1,35.37,70.74,aberta
+CAD08,Parceiro,WH04,078d27e5,SKMH07KS8,Escova Elétrica Lite,Beleza,2,35.07,R3-060-050-05,Movimentado,Cobre parcial,2026-09-04,2,1,-1,35.07,70.14,aberta
+CAD07,Parceiro,WH02,bfc77282,SKHHVUR3M,Shampoo 300ml Lite,Beleza,2,35.02,R1-029-116-09,Movimentado,Cobre integral,2026-11-18,1,2,1,35.02,70.04,aberta
+CAD08,Parceiro,WH01,859530c1,SKGVRPE0H,Tapete Higiênico Lite,Casa,2,34.99,R3-039-073-07,Movimentado,Cobre parcial,2026-08-13,2,1,-1,34.99,69.98,aberta
+CAD01,Interno,WH02,c2aec132,SKJGA4FF7,Luva Térmica Lite,Casa,2,17.08,R3-026-044-12,Movimentado,Cobre integral,2026-12-04,20,18,-2,34.16,68.32,aberta
+CAD05,Parceiro,WH01,bfcc8e33,SKDXP717Z,Castanhas 200g Lite,Alimentos,4,17.0,R2-056-094-01,Movimentado,Cobre parcial,2026-10-22,1,0,-1,17.0,68.0,aberta
+CAD06,Interno,WH01,42bd31c4,SK7K0M3LP,Filtro de Água Plus,Casa,2,33.74,R0-047-006-07,Não Movimentado,Cobre integral,2026-10-20,1,2,1,33.74,67.48,aberta
+CAD03,Parceiro,WH02,c5266dc8,SKCEXA88D,Barra Proteica Pro,Alimentos,4,16.82,R3-053-042-05,Movimentado,Cobre integral,2026-09-26,8,7,-1,16.82,67.28,aberta
+CAD05,Interno,WH02,b5578b00,SKH34C43Y,Kit Chaves Lite,Ferramentas,3,11.01,R3-051-097-02,Não Movimentado,Cobre integral,2026-10-14,20,22,2,22.02,66.06,aberta
+CAD08,Parceiro,WH01,df5864d5,SK58CV57T,Azeite 500ml Pro,Alimentos,4,7.78,R0-003-087-07,Movimentado,Cobre parcial,2026-11-27,5,3,-2,15.56,62.24,aberta
+CAD06,Interno,WH01,3e3a0dfc,SK39HL9ZR,Azeite 500ml Lite,Alimentos,4,15.23,R2-042-124-10,Movimentado,Cobre integral,2026-09-23,3,4,1,15.23,60.92,aberta
+CAD05,Interno,WH02,663f730d,SKAD905KL,Tapete Higiênico Plus,Casa,2,14.63,R2-034-155-05,Movimentado,Cobre parcial,2026-08-08,20,22,2,29.26,58.52,aberta
+CAD03,Interno,WH03,c0948932,SK25B7LYV,Azeite 500ml Max,Alimentos,4,14.6,R1-052-192-04,Movimentado,Cobre parcial,2026-11-21,1,2,1,14.6,58.4,aberta
+CAD08,Parceiro,WH02,8141bb37,SKVDVAHGK,Castanhas 200g Pro,Alimentos,4,13.51,R1-029-173-02,Não Movimentado,Cobre parcial,2026-10-11,2,1,-1,13.51,54.04,aberta
+CAD05,Parceiro,WH03,38f14931,SK9JNEFUZ,Luva Térmica Pro,Casa,2,26.54,R1-017-005-01,Movimentado,Cobre integral,2026-09-01,1,0,-1,26.54,53.08,aberta
+CAD07,Parceiro,WH04,d7de7f4d,SK70U8QGB,Perfume 50ml Lite,Beleza,2,26.49,R3-021-035-12,Movimentado,Cobre integral,2026-09-24,5,4,-1,26.49,52.98,aberta
+CAD05,Parceiro,WH04,ee920236,SKYFGFK83,Banheira Dobrável Max,Bebê,3,17.59,R1-049-081-10,Movimentado,Cobre integral,2026-11-12,1,0,-1,17.59,52.77,aberta
+CAD03,Interno,WH02,19e45c6a,SKTU1TY5X,Perfume 50ml Plus,Beleza,2,8.73,R3-003-106-06,Não Movimentado,Cobre integral,2026-08-30,3,0,-3,26.19,52.38,aberta
+CAD01,Interno,WH02,1610ac0a,SKYEGWDQ9,Escova Elétrica Plus,Beleza,2,26.01,R2-057-067-06,Movimentado,Cobre parcial,2026-10-01,2,3,1,26.01,52.02,aberta
+CAD08,Interno,WH01,e65664ac,SKUECQNCC,Barra Proteica Pro,Alimentos,4,12.9,R0-039-139-06,Movimentado,Cobre parcial,2026-08-08,1,0,-1,12.9,51.6,aberta
+CAD06,Interno,WH02,7eddfc17,SKN16HKQR,Luva Térmica Max,Casa,2,24.83,R0-048-058-12,Não Movimentado,Cobre parcial,2026-11-09,12,13,1,24.83,49.66,aberta
+CAD07,Parceiro,WH01,97c6eb3c,SKGSXQVDC,Filtro de Água Max,Casa,2,24.8,R0-034-150-09,Não Movimentado,Cobre integral,2026-09-11,1,0,-1,24.8,49.6,aberta
+CAD08,Parceiro,WH04,6257a4a2,SK5Q86370,Hidratante Facial Plus,Beleza,2,8.21,R2-032-006-02,Movimentado,Cobre parcial,2026-11-07,12,9,-3,24.63,49.26,aberta
+CAD08,Parceiro,WH01,e731207b,SKVWH2ZY9,Castanhas 200g Max,Alimentos,4,12.12,R3-056-156-01,Movimentado,Cobre parcial,2026-11-07,2,1,-1,12.12,48.48,aberta
+CAD05,Parceiro,WH03,bec62bbe,SK3ZKZ991,Mamadeira 260ml Pro,Bebê,3,15.82,R3-026-149-11,Movimentado,Cobre integral,2026-08-29,1,0,-1,15.82,47.46,aberta
+CAD04,Parceiro,WH02,23b8e0d6,SKLQRL5FQ,Azeite 500ml Pro,Alimentos,4,11.39,R0-024-130-06,Movimentado,Cobre parcial,2026-09-08,1,0,-1,11.39,45.56,aberta
+CAD08,Interno,WH04,330f4bae,SK3WQKCF0,Azeite 500ml Pro,Alimentos,4,10.8,R2-039-151-07,Movimentado,Cobre integral,2026-10-30,1,0,-1,10.8,43.2,aberta
+CAD02,Parceiro,WH01,076e2bba,SKPY30479,Shampoo 300ml Max,Beleza,2,21.06,R1-056-119-03,Movimentado,Cobre integral,2026-10-07,1,0,-1,21.06,42.12,aberta
+CAD05,Parceiro,WH04,daf2571c,SKFW9YPMJ,Hidratante Facial Pro,Beleza,2,20.45,R0-053-181-11,Movimentado,Cobre parcial,2026-09-16,12,13,1,20.45,40.9,aberta
+CAD02,Parceiro,WH01,eedaa802,SKVKD1JB6,Filtro de Água Plus,Casa,2,20.26,R2-046-121-02,Movimentado,Cobre integral,2026-08-08,2,3,1,20.26,40.52,aberta
+CAD05,Interno,WH01,a0cbfeca,SK9WSPEGN,Luva Térmica Pro,Casa,2,19.14,R2-009-025-12,Movimentado,Cobre parcial,2026-09-23,12,11,-1,19.14,38.28,aberta
+CAD05,Interno,WH02,5170ca8a,SK0PQHFEU,Escova Elétrica Max,Beleza,2,18.97,R1-001-019-11,Movimentado,Cobre parcial,2026-09-11,1,2,1,18.97,37.94,aberta
+CAD03,Parceiro,WH03,7d2f4e58,SKLM73KEZ,Azeite 500ml Max,Alimentos,4,8.65,R0-019-183-02,Não Movimentado,Cobre integral,2026-08-31,8,7,-1,8.65,34.6,aberta
+CAD02,Parceiro,WH04,64c5ee2d,SK810RVA2,Perfume 50ml Lite,Beleza,2,17.15,R2-010-162-02,Movimentado,Cobre integral,2026-10-03,1,2,1,17.15,34.3,aberta
+CAD04,Interno,WH01,b7a1267e,SK3YQMDYS,Hidratante Facial Max,Beleza,2,8.56,R1-037-152-03,Movimentado,Cobre integral,2026-09-22,2,0,-2,17.12,34.24,aberta
+CAD01,Parceiro,WH02,90d22d54,SKYWFV1E7,Filtro de Água Lite,Casa,2,16.96,R3-001-110-11,Não Movimentado,Cobre integral,2026-08-18,1,0,-1,16.96,33.92,aberta
+CAD04,Parceiro,WH04,b24beb96,SKYCMU9WU,Azeite 500ml Max,Alimentos,4,8.18,R2-006-102-12,Movimentado,Cobre parcial,2026-08-24,1,0,-1,8.18,32.72,aberta
+CAD02,Interno,WH04,c768b07f,SKCM9LBRH,Filtro de Água Plus,Casa,2,14.89,R3-041-110-07,Não Movimentado,Cobre integral,2026-11-30,12,11,-1,14.89,29.78,aberta
+CAD01,Interno,WH04,1a0c0048,SKAG4RN31,Organizador Plus,Casa,2,14.74,R0-032-082-05,Movimentado,Cobre parcial,2026-08-13,3,2,-1,14.74,29.48,aberta
+CAD08,Interno,WH03,f28c635f,SKL24XCJD,Castanhas 200g Pro,Alimentos,4,7.26,R3-044-131-12,Movimentado,Cobre integral,2026-09-09,2,3,1,7.26,29.04,aberta
+CAD03,Interno,WH02,b1f01f04,SKRBWH1KW,Kit Chaves Max,Ferramentas,3,9.04,R1-024-029-03,Movimentado,Cobre integral,2026-09-15,1,2,1,9.04,27.12,aberta
+CAD01,Parceiro,WH03,1e9d8b00,SKYNR7644,Hidratante Facial Plus,Beleza,2,13.3,R0-022-130-02,Movimentado,Cobre integral,2026-09-01,5,4,-1,13.3,26.6,aberta
+CAD06,Interno,WH04,e059a0ee,SK0HS6XEE,Mamadeira 260ml Max,Bebê,3,8.64,R1-033-127-02,Não Movimentado,Cobre integral,2026-11-14,1,0,-1,8.64,25.92,aberta
+CAD08,Parceiro,WH04,d9077c2d,SKHLB7ZXD,Shampoo 300ml Max,Beleza,2,12.87,R0-054-109-06,Movimentado,Cobre integral,2026-09-10,2,3,1,12.87,25.74,aberta
+CAD03,Parceiro,WH01,06d6fba7,SKCZ1N15P,Shampoo 300ml Lite,Beleza,2,12.35,R3-032-119-02,Movimentado,Cobre integral,2026-10-09,1,0,-1,12.35,24.7,aberta
+CAD08,Parceiro,WH02,70000009,SKVUSVUMR,Hidratante Facial Pro,Beleza,2,12.28,R2-035-094-08,Não Movimentado,Cobre integral,2026-09-02,1,0,-1,12.28,24.56,aberta
+CAD06,Interno,WH02,cb8a051a,SK2SNP7CZ,Organizador Plus,Casa,2,9.3,R0-046-002-11,Movimentado,Cobre parcial,2026-08-30,8,7,-1,9.3,18.6,aberta
+CAD02,Parceiro,WH02,7796048f,SKQ97BN0S,Perfume 50ml Pro,Beleza,2,4.33,R0-014-073-03,Não Movimentado,Cobre parcial,2026-09-23,2,0,-2,8.66,17.32,aberta
+CAD01,Interno,WH02,6e89a7a8,SK941WUKS,Banheira Dobrável Max,Bebê,3,5.43,R3-037-081-09,Movimentado,Cobre integral,2026-08-13,1,2,1,5.43,16.29,aberta
+CAD01,Interno,WH01,037146f7,SK1M6CV88,Barra Proteica Pro,Alimentos,4,4.01,R1-059-191-02,Movimentado,Cobre parcial,2026-12-04,2,1,-1,4.01,16.04,aberta
+CAD07,Interno,WH02,ffbb4bcc,SKDSLZ51A,Perfume 50ml Max,Beleza,2,7.91,R2-041-119-12,Não Movimentado,Cobre integral,2026-08-12,1,0,-1,7.91,15.82,aberta
+CAD05,Parceiro,WH04,ce5a4372,SKSBT7TAQ,Shampoo 300ml Lite,Beleza,2,7.41,R0-048-020-10,Não Movimentado,Cobre parcial,2026-09-27,1,2,1,7.41,14.82,aberta
+CAD07,Interno,WH03,6273f164,SKH8T7D0T,Shampoo 300ml Lite,Beleza,2,3.63,R0-037-028-04,Movimentado,Cobre integral,2026-09-10,5,3,-2,7.26,14.52,aberta
+CAD06,Parceiro,WH03,3ca0cbd6,SK7XXRF2U,Café Torrado Lite,Alimentos,4,3.56,R1-012-150-11,Movimentado,Cobre parcial,2026-11-17,5,4,-1,3.56,14.24,aberta
+CAD04,Interno,WH02,2cb15c02,SKACH5VUK,Azeite 500ml Pro,Alimentos,4,2.7,R3-044-097-01,Movimentado,Cobre parcial,2026-10-13,1,2,1,2.7,10.8,aberta
+CAD03,Parceiro,WH02,b7ab7799,SKAA78MTX,Organizador Pro,Casa,2,5.06,R1-023-068-03,Não Movimentado,Cobre integral,2026-08-18,1,0,-1,5.06,10.12,aberta
+CAD07,Parceiro,WH04,5d65a441,SKFNYZZCX,Caixa de Som Plus,Eletrônicos,5,161.35,R1-044-084-01,Não Movimentado,Cobre parcial,2026-10-14,3,3,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,61b1cd22,SKWRJU8ZD,Barra Proteica Lite,Alimentos,4,17.65,R1-030-001-12,Não Movimentado,Cobre parcial,2026-10-01,5,5,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,81f631d4,SKWF1U2UA,Carregador Turbo Max,Eletrônicos,5,350.15,R2-016-015-04,Não Movimentado,Cobre integral,2026-10-03,80,80,0,0.0,0.0,ok
+CAD06,Parceiro,WH04,2031d750,SKESUK5QH,Café Torrado Lite,Alimentos,4,3.59,R3-008-064-04,Movimentado,Cobre integral,2026-11-05,1,1,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,0f1259e0,SKH65CJYH,Kit Chaves Max,Ferramentas,3,32.66,R1-007-025-11,Movimentado,Cobre integral,2026-08-16,12,12,0,0.0,0.0,ok
+CAD04,Interno,WH04,1931e9ee,SKC03DGUE,Mouse Sem Fio Lite,Informática,5,41.96,R3-052-141-02,Não Movimentado,Cobre integral,2026-12-03,1,1,0,0.0,0.0,ok
+CAD05,Interno,WH02,abf3e3fc,SKXR77AXV,Pen Drive 64GB Pro,Informática,5,195.37,R2-057-018-04,Movimentado,Cobre integral,2026-09-26,8,8,0,0.0,0.0,ok
+CAD03,Interno,WH01,46d483f3,SKBME9FRZ,Castanhas 200g Pro,Alimentos,4,3.17,R2-038-142-03,Movimentado,Cobre integral,2026-08-11,12,12,0,0.0,0.0,ok
+CAD07,Interno,WH02,35c7936c,SKZYNV591,Café Torrado Plus,Alimentos,4,24.36,R1-048-086-07,Movimentado,Cobre parcial,2026-11-21,3,3,0,0.0,0.0,ok
+CAD01,Interno,WH04,7e8f8095,SKPFZ6562,Mouse Sem Fio Plus,Informática,5,349.65,R0-030-035-08,Não Movimentado,Cobre integral,2026-08-30,40,40,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,6d3ee1dc,SK4U61SJJ,Tapete Higiênico Max,Casa,2,50.56,R0-046-074-04,Movimentado,Cobre parcial,2026-11-24,5,5,0,0.0,0.0,ok
+CAD01,Parceiro,WH04,b4d7e28e,SKHQMRC4P,Shampoo 300ml Max,Beleza,2,8.58,R2-049-100-07,Não Movimentado,Cobre integral,2026-09-18,40,40,0,0.0,0.0,ok
+CAD01,Interno,WH01,c083b73a,SK8Q4R1B8,Lenço Umedecido Pro,Bebê,3,23.56,R1-054-006-10,Movimentado,Cobre integral,2026-11-20,2,2,0,0.0,0.0,ok
+CAD07,Interno,WH04,c4536f1d,SKNW802FL,Chave Elétrica Lite,Ferramentas,3,114.15,R0-038-177-11,Movimentado,Cobre parcial,2026-08-18,3,3,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,15eabb27,SKJPUJS0R,Fralda Tam G Pro,Bebê,3,35.57,R1-020-170-10,Movimentado,Cobre integral,2026-10-11,8,8,0,0.0,0.0,ok
+CAD03,Interno,WH03,8da8eee4,SKK8X1DAK,Furadeira Compacta Max,Ferramentas,3,22.18,R2-056-123-02,Movimentado,Cobre integral,2026-09-15,1,1,0,0.0,0.0,ok
+CAD02,Interno,WH04,2834e4c0,SKJUFPZRB,Escova Elétrica Lite,Beleza,2,26.14,R2-051-161-10,Movimentado,Cobre integral,2026-09-13,3,3,0,0.0,0.0,ok
+CAD08,Interno,WH04,0f44704f,SKFL1VKEZ,Perfume 50ml Lite,Beleza,2,36.61,R0-057-111-12,Movimentado,Cobre integral,2026-11-05,8,8,0,0.0,0.0,ok
+CAD01,Interno,WH04,668409e3,SK3URLL8P,Luva Térmica Max,Casa,2,56.72,R2-040-194-08,Não Movimentado,Cobre integral,2026-09-25,20,20,0,0.0,0.0,ok
+CAD08,Interno,WH01,7c16128d,SKE9WJFUU,Shampoo 300ml Plus,Beleza,2,37.32,R1-032-184-05,Não Movimentado,Cobre integral,2026-10-04,40,40,0,0.0,0.0,ok
+CAD05,Parceiro,WH03,30cbd755,SK7T55K2Q,Tapete Higiênico Pro,Casa,2,22.52,R1-029-138-08,Movimentado,Cobre parcial,2026-10-17,8,8,0,0.0,0.0,ok
+CAD08,Interno,WH02,b28f41de,SKJP5PLS7,Organizador Max,Casa,2,74.9,R1-033-152-06,Não Movimentado,Cobre integral,2026-09-28,1,1,0,0.0,0.0,ok
+CAD08,Interno,WH03,a79fbfaf,SK8C2KXPC,Tapete Higiênico Max,Casa,2,5.17,R0-016-162-11,Não Movimentado,Cobre integral,2026-10-10,5,5,0,0.0,0.0,ok
+CAD03,Interno,WH02,7194eae2,SKFLAMBNQ,Caixa de Som Max,Eletrônicos,5,307.74,R0-040-098-10,Movimentado,Cobre integral,2026-11-05,3,3,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,0267deb3,SK6RKUC89,Tapete Higiênico Max,Casa,2,52.48,R1-025-124-02,Movimentado,Cobre integral,2026-10-28,3,3,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,5d678bb1,SK0DL1FEU,Carregador Turbo Lite,Eletrônicos,5,133.94,R2-048-087-02,Não Movimentado,Cobre integral,2026-11-06,20,20,0,0.0,0.0,ok
+CAD02,Interno,WH03,f79efd70,SK4UDPJEN,Barra Proteica Max,Alimentos,4,17.56,R3-002-159-09,Não Movimentado,Cobre integral,2026-11-26,8,8,0,0.0,0.0,ok
+CAD06,Parceiro,WH04,a6348e78,SKPE8LSD6,Mouse Sem Fio Max,Informática,5,496.07,R1-057-107-11,Não Movimentado,Cobre integral,2026-10-30,1,1,0,0.0,0.0,ok
+CAD08,Interno,WH01,f3579560,SKJN9N6XC,Carregador Turbo Plus,Eletrônicos,5,280.76,R1-042-164-10,Movimentado,Cobre integral,2026-11-18,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH03,8de08fc2,SKHH5MF6A,Café Torrado Plus,Alimentos,4,14.99,R0-009-004-06,Movimentado,Cobre integral,2026-11-01,3,3,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,bee3eb79,SKCRNWRHW,Carregador Turbo Max,Eletrônicos,5,63.8,R3-028-176-02,Não Movimentado,Cobre integral,2026-08-11,20,20,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,466772ce,SKXV0NWLT,Smartwatch Pro,Eletrônicos,5,139.01,R3-057-059-07,Não Movimentado,Cobre integral,2026-09-02,8,8,0,0.0,0.0,ok
+CAD06,Interno,WH01,5fd23109,SK8ZSDCQ1,Carregador Turbo Plus,Eletrônicos,5,135.33,R3-023-171-07,Não Movimentado,Cobre integral,2026-10-20,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,7b70c3b8,SKHD4N1V3,Fone Bluetooth Lite,Eletrônicos,5,237.5,R2-059-087-06,Movimentado,Cobre integral,2026-09-11,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH02,07d924ce,SKDUNRFLM,Luva Térmica Pro,Casa,2,9.29,R0-018-114-11,Movimentado,Cobre integral,2026-10-31,12,12,0,0.0,0.0,ok
+CAD04,Interno,WH03,1c6345ab,SKKZSYBPW,Shampoo 300ml Plus,Beleza,2,30.93,R2-019-084-02,Movimentado,Cobre integral,2026-11-18,1,1,0,0.0,0.0,ok
+CAD07,Parceiro,WH04,d556b37d,SKYNP1QRC,Tapete Higiênico Max,Casa,2,44.48,R0-026-006-06,Não Movimentado,Cobre integral,2026-08-20,2,2,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,1b19d8b8,SKJWTPLMM,Mouse Sem Fio Pro,Informática,5,552.66,R2-047-166-03,Movimentado,Cobre integral,2026-11-12,3,3,0,0.0,0.0,ok
+CAD08,Interno,WH02,2d5972c6,SK8XRVVZ5,Trena 5m Lite,Ferramentas,3,25.12,R3-029-162-05,Movimentado,Cobre integral,2026-11-25,5,5,0,0.0,0.0,ok
+CAD06,Parceiro,WH02,d4ea120a,SKKX9DWPV,Fralda Tam G Max,Bebê,3,30.4,R1-004-116-02,Não Movimentado,Cobre integral,2026-09-13,8,8,0,0.0,0.0,ok
+CAD06,Interno,WH04,a7f333b3,SKZPW7LN2,Mouse Sem Fio Pro,Informática,5,93.44,R2-020-047-04,Não Movimentado,Cobre integral,2026-11-06,8,8,0,0.0,0.0,ok
+CAD03,Interno,WH04,4f3949a8,SK826GZVQ,Teclado Mecânico Max,Informática,5,472.44,R1-056-065-01,Não Movimentado,Cobre integral,2026-11-21,20,20,0,0.0,0.0,ok
+CAD07,Interno,WH01,1578d709,SK1K6FQ8H,SSD 480GB Lite,Informática,5,509.08,R3-033-096-04,Não Movimentado,Cobre integral,2026-12-01,12,12,0,0.0,0.0,ok
+CAD07,Interno,WH03,a3925731,SK2RD6WAT,Hidratante Facial Plus,Beleza,2,14.14,R2-016-147-07,Não Movimentado,Cobre integral,2026-10-19,2,2,0,0.0,0.0,ok
+CAD04,Interno,WH03,fd034ada,SKTA5BPN1,Carregador Turbo Pro,Eletrônicos,5,382.06,R2-009-012-06,Movimentado,Cobre integral,2026-08-20,40,40,0,0.0,0.0,ok
+CAD07,Interno,WH01,5e368127,SKQPQ8MGZ,Barra Proteica Lite,Alimentos,4,17.08,R3-039-047-09,Movimentado,Cobre integral,2026-09-11,5,5,0,0.0,0.0,ok
+CAD04,Interno,WH03,084a6780,SKWZ8N1VU,SSD 480GB Lite,Informática,5,226.13,R0-048-048-08,Movimentado,Cobre integral,2026-11-01,40,40,0,0.0,0.0,ok
+CAD06,Interno,WH03,9ca3fbb3,SKK7SE4R6,Azeite 500ml Pro,Alimentos,4,7.99,R2-058-077-03,Não Movimentado,Cobre integral,2026-11-19,2,2,0,0.0,0.0,ok
+CAD07,Interno,WH04,06ba8cd3,SKNVR9E6C,Perfume 50ml Max,Beleza,2,32.31,R1-021-165-02,Movimentado,Cobre integral,2026-11-18,20,20,0,0.0,0.0,ok
+CAD01,Parceiro,WH03,98f6fd7f,SK5YRU4Q6,Trena 5m Max,Ferramentas,3,47.52,R0-037-144-04,Movimentado,Cobre integral,2026-10-01,8,8,0,0.0,0.0,ok
+CAD07,Interno,WH02,79c773a0,SKSG8LX6D,Hidratante Facial Pro,Beleza,2,18.06,R0-054-102-08,Não Movimentado,Cobre parcial,2026-08-08,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH02,9a4ffc0c,SKD9K9US7,Banheira Dobrável Lite,Bebê,3,53.22,R1-047-118-11,Não Movimentado,Cobre integral,2026-10-22,5,5,0,0.0,0.0,ok
+CAD04,Interno,WH03,2ced3c0d,SKWXPQMPD,Café Torrado Max,Alimentos,4,8.79,R2-025-061-08,Não Movimentado,Cobre integral,2026-09-03,5,5,0,0.0,0.0,ok
+CAD06,Interno,WH03,3c7e5368,SKCELPT6Z,Trena 5m Pro,Ferramentas,3,9.28,R1-009-123-03,Não Movimentado,Cobre integral,2026-10-12,20,20,0,0.0,0.0,ok
+CAD04,Interno,WH01,0e3e25f2,SKRTRBR30,Organizador Lite,Casa,2,10.91,R0-028-089-12,Movimentado,Cobre integral,2026-08-12,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH04,76876c62,SKYUU3JMK,Castanhas 200g Pro,Alimentos,4,2.08,R1-005-026-10,Movimentado,Cobre integral,2026-08-15,1,1,0,0.0,0.0,ok
+CAD05,Interno,WH02,3bfda8a6,SKU12E9H7,Carregador Turbo Lite,Eletrônicos,5,109.22,R1-027-077-05,Movimentado,Cobre integral,2026-09-01,1,1,0,0.0,0.0,ok
+CAD04,Interno,WH04,0c00988a,SK98Y2LQF,Perfume 50ml Plus,Beleza,2,26.16,R2-055-182-03,Não Movimentado,Cobre integral,2026-10-12,20,20,0,0.0,0.0,ok
+CAD04,Interno,WH01,340de049,SKMCRNU4B,Furadeira Compacta Pro,Ferramentas,3,67.36,R3-014-086-05,Movimentado,Cobre integral,2026-09-01,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,3e1a963e,SKZZPJLKR,Carregador Turbo Lite,Eletrônicos,5,302.55,R3-007-185-08,Não Movimentado,Cobre integral,2026-10-13,8,8,0,0.0,0.0,ok
+CAD05,Parceiro,WH03,0426fcc9,SKJ7VQFMN,Caixa de Som Max,Eletrônicos,5,231.57,R3-030-044-12,Movimentado,Cobre integral,2026-10-03,8,8,0,0.0,0.0,ok
+CAD01,Interno,WH02,f50d7a37,SKBB48Y1Q,Hidratante Facial Pro,Beleza,2,36.93,R3-024-016-10,Não Movimentado,Cobre integral,2026-12-02,80,80,0,0.0,0.0,ok
+CAD03,Interno,WH01,8787ea21,SK0UKTZQ7,Caixa de Som Pro,Eletrônicos,5,219.9,R1-040-135-05,Movimentado,Cobre integral,2026-10-18,8,8,0,0.0,0.0,ok
+CAD01,Interno,WH01,39d1c7ff,SKL4C9YBP,Organizador Max,Casa,2,38.88,R0-032-112-11,Movimentado,Cobre parcial,2026-11-22,8,8,0,0.0,0.0,ok
+CAD01,Interno,WH03,de3ce88b,SKZVK7ZKU,Chave Elétrica Plus,Ferramentas,3,110.95,R1-049-183-07,Movimentado,Cobre integral,2026-09-23,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH02,54ec3f33,SKP12ZC1M,Castanhas 200g Max,Alimentos,4,21.54,R3-050-084-01,Não Movimentado,Cobre integral,2026-11-05,5,5,0,0.0,0.0,ok
+CAD06,Parceiro,WH04,ae007b7e,SKVN2LJCK,Banheira Dobrável Plus,Bebê,3,35.42,R0-006-002-05,Movimentado,Cobre integral,2026-11-18,20,20,0,0.0,0.0,ok
+CAD02,Interno,WH04,832f52c4,SKPANDWMP,Carregador Turbo Max,Eletrônicos,5,87.15,R1-044-098-03,Movimentado,Cobre integral,2026-11-16,2,2,0,0.0,0.0,ok
+CAD07,Parceiro,WH01,7bf69552,SK2N80SWR,Caixa de Som Lite,Eletrônicos,5,79.37,R3-052-085-08,Movimentado,Cobre parcial,2026-09-12,8,8,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,b1fead13,SKGL88KZS,Kit Chaves Lite,Ferramentas,3,23.25,R2-008-145-04,Não Movimentado,Cobre integral,2026-08-28,80,80,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,6b15c11b,SKU2N6UXC,Kit Chaves Lite,Ferramentas,3,64.74,R2-051-111-02,Movimentado,Cobre integral,2026-08-31,1,1,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,979aa051,SKQAHKZ3V,Caixa de Som Lite,Eletrônicos,5,298.89,R0-017-172-08,Não Movimentado,Cobre integral,2026-10-16,40,40,0,0.0,0.0,ok
+CAD05,Interno,WH02,d873dad9,SKRFY37WY,Trena 5m Pro,Ferramentas,3,51.96,R1-024-178-03,Movimentado,Cobre integral,2026-09-22,40,40,0,0.0,0.0,ok
+CAD08,Interno,WH01,b184d1fc,SK77FFKG4,Luva Térmica Lite,Casa,2,36.15,R1-053-099-09,Não Movimentado,Cobre integral,2026-10-03,40,40,0,0.0,0.0,ok
+CAD03,Interno,WH04,ffd2f491,SKBJ5C5D3,Café Torrado Lite,Alimentos,4,17.03,R1-053-053-01,Movimentado,Cobre integral,2026-09-27,80,80,0,0.0,0.0,ok
+CAD08,Parceiro,WH01,cb6ad0c7,SK5DTK7N8,Teclado Mecânico Pro,Informática,5,254.39,R0-051-137-07,Não Movimentado,Cobre parcial,2026-10-02,3,3,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,93f37596,SKE4261BX,Banheira Dobrável Pro,Bebê,3,22.76,R3-001-110-04,Não Movimentado,Cobre integral,2026-08-15,2,2,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,5f31273d,SKYYBX01Q,Fralda Tam G Pro,Bebê,3,10.13,R0-009-152-04,Não Movimentado,Cobre integral,2026-09-06,40,40,0,0.0,0.0,ok
+CAD05,Interno,WH02,373aedf8,SKBC2TXTQ,Smartwatch Pro,Eletrônicos,5,21.43,R2-006-131-04,Movimentado,Cobre integral,2026-09-14,2,2,0,0.0,0.0,ok
+CAD02,Interno,WH02,4f67448e,SKZ04BCQR,Castanhas 200g Lite,Alimentos,4,21.19,R1-045-003-03,Não Movimentado,Cobre integral,2026-08-26,20,20,0,0.0,0.0,ok
+CAD06,Interno,WH02,82425912,SKA5ABN7G,Chave Elétrica Max,Ferramentas,3,83.5,R3-059-185-06,Não Movimentado,Cobre integral,2026-11-19,5,5,0,0.0,0.0,ok
+CAD07,Parceiro,WH01,c2aef674,SK3F7AUXZ,Castanhas 200g Lite,Alimentos,4,19.85,R0-014-136-04,Movimentado,Cobre integral,2026-11-16,12,12,0,0.0,0.0,ok
+CAD07,Interno,WH01,e5b4a1ae,SK4Q6R1VT,SSD 480GB Pro,Informática,5,175.1,R1-019-067-06,Não Movimentado,Cobre integral,2026-10-25,12,12,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,22d839d3,SK2VFFRPU,Filtro de Água Max,Casa,2,24.67,R0-006-041-11,Não Movimentado,Cobre integral,2026-11-29,5,5,0,0.0,0.0,ok
+CAD02,Parceiro,WH02,b60e695c,SKJNTZJ9B,Perfume 50ml Max,Beleza,2,33.93,R0-052-036-02,Movimentado,Cobre parcial,2026-11-06,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH04,36f7a26c,SK6KRFWWY,Smartwatch Max,Eletrônicos,5,162.35,R2-025-036-07,Movimentado,Cobre parcial,2026-11-03,3,3,0,0.0,0.0,ok
+CAD06,Interno,WH01,fd498e20,SKP0S2MVL,Teclado Mecânico Plus,Informática,5,596.51,R0-058-200-05,Não Movimentado,Cobre integral,2026-10-20,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH02,19a2676f,SKJJU2118,Azeite 500ml Lite,Alimentos,4,15.43,R2-052-189-12,Não Movimentado,Cobre integral,2026-09-06,8,8,0,0.0,0.0,ok
+CAD05,Parceiro,WH03,962c04dd,SKZEDTNCZ,Azeite 500ml Pro,Alimentos,4,21.97,R1-011-188-07,Movimentado,Cobre integral,2026-09-24,20,20,0,0.0,0.0,ok
+CAD06,Interno,WH02,392612e9,SKY3N0LGA,SSD 480GB Pro,Informática,5,534.86,R0-060-128-03,Não Movimentado,Cobre integral,2026-10-25,8,8,0,0.0,0.0,ok
+CAD07,Parceiro,WH01,b57ec883,SKY0MAHZM,Shampoo 300ml Pro,Beleza,2,26.54,R3-011-106-08,Movimentado,Cobre integral,2026-08-20,12,12,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,19ec0829,SKM9PU7UY,Escova Elétrica Plus,Beleza,2,25.47,R3-010-014-06,Movimentado,Cobre integral,2026-09-11,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,f3025d16,SK1F993EQ,Furadeira Compacta Plus,Ferramentas,3,83.88,R0-006-100-09,Movimentado,Cobre parcial,2026-09-29,12,12,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,9f80b96b,SKV2DFVV8,Luva Térmica Pro,Casa,2,73.7,R3-017-099-11,Movimentado,Cobre integral,2026-11-12,20,20,0,0.0,0.0,ok
+CAD08,Interno,WH01,88ddd880,SKXS7NLFY,Hidratante Facial Lite,Beleza,2,15.7,R2-047-144-03,Não Movimentado,Cobre integral,2026-11-06,8,8,0,0.0,0.0,ok
+CAD06,Parceiro,WH02,6b382a0a,SK4D0EDDG,Kit Chaves Lite,Ferramentas,3,38.24,R2-011-011-09,Não Movimentado,Cobre integral,2026-10-04,20,20,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,e8294a67,SKDVS82C0,Mamadeira 260ml Plus,Bebê,3,17.9,R3-004-026-03,Não Movimentado,Cobre integral,2026-09-09,1,1,0,0.0,0.0,ok
+CAD06,Interno,WH03,c219a845,SK6AEYM68,Mamadeira 260ml Pro,Bebê,3,28.43,R0-026-103-08,Não Movimentado,Cobre integral,2026-10-04,5,5,0,0.0,0.0,ok
+CAD06,Interno,WH04,1cf14654,SKE094D6S,Azeite 500ml Plus,Alimentos,4,11.7,R1-031-125-02,Movimentado,Cobre integral,2026-09-12,12,12,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,c47cc30b,SK10H85TZ,Fralda Tam G Max,Bebê,3,5.68,R3-010-143-10,Movimentado,Cobre parcial,2026-10-01,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH03,8c91bd13,SKADWXLTH,Smartwatch Lite,Eletrônicos,5,54.52,R3-022-144-10,Movimentado,Cobre integral,2026-09-04,80,80,0,0.0,0.0,ok
+CAD07,Interno,WH02,008ffab9,SKM48KTZB,Filtro de Água Max,Casa,2,12.67,R2-040-051-04,Não Movimentado,Cobre integral,2026-10-07,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,810d5c57,SK5QWZJPM,Tapete Higiênico Max,Casa,2,53.97,R2-054-180-09,Não Movimentado,Cobre parcial,2026-09-15,8,8,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,afc5c20e,SKMY9Y8TZ,Escova Elétrica Pro,Beleza,2,10.43,R2-057-109-01,Movimentado,Cobre integral,2026-11-28,40,40,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,29330fc4,SK9ZEC2GU,Teclado Mecânico Max,Informática,5,43.4,R1-033-179-05,Não Movimentado,Cobre integral,2026-08-26,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,be6127a8,SKJX2546Z,Teclado Mecânico Plus,Informática,5,194.47,R1-044-020-03,Não Movimentado,Cobre integral,2026-11-29,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH03,95801c3a,SK4AR7B7W,Tapete Higiênico Max,Casa,2,25.21,R1-012-134-02,Movimentado,Cobre integral,2026-10-14,40,40,0,0.0,0.0,ok
+CAD08,Interno,WH03,54f6516e,SKMK8XSV1,Fone Bluetooth Pro,Eletrônicos,5,149.52,R1-003-175-06,Não Movimentado,Cobre parcial,2026-10-16,12,12,0,0.0,0.0,ok
+CAD01,Interno,WH02,84517303,SK3N3RB6G,Fralda Tam G Pro,Bebê,3,34.71,R1-043-162-04,Não Movimentado,Cobre integral,2026-08-20,12,12,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,a5850828,SK3CZA0BC,Mouse Sem Fio Lite,Informática,5,528.4,R3-025-116-11,Movimentado,Cobre integral,2026-09-09,12,12,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,103056b7,SK1VZC7D2,Carregador Turbo Pro,Eletrônicos,5,220.91,R3-053-170-01,Movimentado,Cobre integral,2026-08-31,20,20,0,0.0,0.0,ok
+CAD01,Interno,WH01,f5cb5be4,SKXL685Y8,Luva Térmica Plus,Casa,2,64.55,R3-035-141-02,Movimentado,Cobre integral,2026-09-03,5,5,0,0.0,0.0,ok
+CAD05,Interno,WH01,8336a758,SKEGWJDYV,Fralda Tam G Max,Bebê,3,16.65,R2-007-051-12,Movimentado,Cobre integral,2026-11-18,80,80,0,0.0,0.0,ok
+CAD03,Interno,WH04,11defebf,SK6LRWLVV,Teclado Mecânico Lite,Informática,5,396.73,R2-016-057-12,Movimentado,Cobre integral,2026-09-09,12,12,0,0.0,0.0,ok
+CAD02,Interno,WH01,5bd67d4d,SK2SDXCK4,Mouse Sem Fio Lite,Informática,5,205.62,R0-053-149-10,Não Movimentado,Cobre integral,2026-11-30,12,12,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,a75743f9,SKNV6CJ9H,Banheira Dobrável Lite,Bebê,3,36.82,R0-033-036-08,Movimentado,Cobre integral,2026-10-30,2,2,0,0.0,0.0,ok
+CAD08,Parceiro,WH04,8442906f,SK8WVA0YK,Shampoo 300ml Plus,Beleza,2,5.07,R1-015-106-10,Não Movimentado,Cobre parcial,2026-11-11,2,2,0,0.0,0.0,ok
+CAD05,Parceiro,WH03,01d23a76,SKVEAYZLN,Lenço Umedecido Max,Bebê,3,15.4,R2-040-071-11,Não Movimentado,Cobre integral,2026-08-26,12,12,0,0.0,0.0,ok
+CAD01,Interno,WH02,ac8cdcaf,SKBJAF92N,Furadeira Compacta Max,Ferramentas,3,65.77,R0-036-073-12,Não Movimentado,Cobre integral,2026-08-22,40,40,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,ee01b9e0,SKPAFTUTM,Fralda Tam G Lite,Bebê,3,17.45,R3-050-063-06,Não Movimentado,Cobre parcial,2026-08-16,20,20,0,0.0,0.0,ok
+CAD02,Parceiro,WH03,a237a8c1,SK2HZ3QNU,Carregador Turbo Plus,Eletrônicos,5,200.56,R2-005-142-03,Movimentado,Cobre integral,2026-09-22,20,20,0,0.0,0.0,ok
+CAD02,Interno,WH01,e8f10194,SKG1HJKH4,Mamadeira 260ml Plus,Bebê,3,15.05,R3-040-002-09,Não Movimentado,Cobre integral,2026-10-25,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH01,de67a278,SKKG1TP1E,Organizador Max,Casa,2,72.26,R1-030-031-12,Movimentado,Cobre integral,2026-12-03,40,40,0,0.0,0.0,ok
+CAD03,Parceiro,WH04,cdd8af09,SKJQNE8F3,Mouse Sem Fio Max,Informática,5,144.85,R3-020-065-09,Movimentado,Cobre integral,2026-11-14,80,80,0,0.0,0.0,ok
+CAD04,Interno,WH03,a13ea66d,SKD1JNU3M,Smartwatch Pro,Eletrônicos,5,97.95,R2-023-084-11,Movimentado,Cobre integral,2026-08-13,40,40,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,bfb8abb9,SKXVTXLMU,Chave Elétrica Max,Ferramentas,3,27.83,R2-010-078-01,Movimentado,Cobre parcial,2026-11-17,1,1,0,0.0,0.0,ok
+CAD04,Parceiro,WH04,9e5f8273,SKM81CNFU,Fone Bluetooth Plus,Eletrônicos,5,110.76,R2-052-113-12,Movimentado,Cobre integral,2026-09-03,3,3,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,1947ea42,SKBXPSXWB,Café Torrado Pro,Alimentos,4,2.72,R0-030-164-01,Movimentado,Cobre parcial,2026-10-12,8,8,0,0.0,0.0,ok
+CAD08,Interno,WH03,27f6a2ac,SKENVH3DP,Kit Chaves Pro,Ferramentas,3,25.33,R3-053-177-12,Não Movimentado,Cobre integral,2026-09-13,80,80,0,0.0,0.0,ok
+CAD01,Parceiro,WH04,1417182a,SK27M5Q7E,Lenço Umedecido Pro,Bebê,3,7.06,R0-021-139-10,Movimentado,Cobre integral,2026-11-15,2,2,0,0.0,0.0,ok
+CAD05,Interno,WH04,7213e7cc,SK1VDQ2FM,Smartwatch Pro,Eletrônicos,5,274.35,R3-033-112-12,Não Movimentado,Cobre integral,2026-11-09,2,2,0,0.0,0.0,ok
+CAD06,Parceiro,WH04,9db1f7f9,SK9TJKQZV,Luva Térmica Max,Casa,2,34.04,R1-021-089-10,Não Movimentado,Cobre integral,2026-10-21,1,1,0,0.0,0.0,ok
+CAD05,Interno,WH02,25545c1a,SKQ7HZF0C,Chave Elétrica Plus,Ferramentas,3,100.02,R2-045-029-05,Movimentado,Cobre integral,2026-09-01,20,20,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,4237692a,SKUX9ZYN6,Chave Elétrica Lite,Ferramentas,3,31.73,R1-051-179-10,Movimentado,Cobre integral,2026-12-03,5,5,0,0.0,0.0,ok
+CAD02,Interno,WH04,e9b1c4a1,SKY5A5YHN,Fone Bluetooth Lite,Eletrônicos,5,164.63,R1-033-118-09,Movimentado,Cobre parcial,2026-10-26,1,1,0,0.0,0.0,ok
+CAD02,Interno,WH02,ba21e269,SKBL98L13,Carregador Turbo Plus,Eletrônicos,5,85.89,R1-002-196-10,Movimentado,Cobre integral,2026-11-05,80,80,0,0.0,0.0,ok
+CAD07,Interno,WH03,f4672866,SK95SMRJP,Shampoo 300ml Max,Beleza,2,31.04,R0-029-117-01,Movimentado,Cobre integral,2026-09-01,3,3,0,0.0,0.0,ok
+CAD02,Interno,WH02,90c40e45,SK55FE2BL,Organizador Lite,Casa,2,7.34,R1-001-160-05,Movimentado,Cobre parcial,2026-09-26,1,1,0,0.0,0.0,ok
+CAD07,Parceiro,WH03,86eced99,SKQHHBV9T,Shampoo 300ml Max,Beleza,2,7.51,R2-034-148-10,Não Movimentado,Cobre integral,2026-10-02,8,8,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,52ecac27,SK2DMPV84,Café Torrado Lite,Alimentos,4,3.56,R0-042-035-08,Movimentado,Cobre parcial,2026-09-27,2,2,0,0.0,0.0,ok
+CAD03,Interno,WH03,4eeb87ff,SKZLBQSJR,Escova Elétrica Plus,Beleza,2,25.02,R2-051-010-04,Movimentado,Cobre integral,2026-10-04,1,1,0,0.0,0.0,ok
+CAD08,Parceiro,WH01,bb8141f0,SK5LM2D9T,Kit Chaves Plus,Ferramentas,3,25.26,R0-001-080-01,Não Movimentado,Cobre integral,2026-08-13,80,80,0,0.0,0.0,ok
+CAD03,Interno,WH03,4ffebdfd,SKA1XHGKU,Smartwatch Pro,Eletrônicos,5,54.69,R2-008-004-10,Movimentado,Cobre integral,2026-10-21,40,40,0,0.0,0.0,ok
+CAD08,Parceiro,WH01,d143e0a2,SKG13C71V,Pen Drive 64GB Max,Informática,5,273.04,R3-031-060-04,Não Movimentado,Cobre integral,2026-08-10,2,2,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,1bd6b03d,SKZW3MXCH,Hidratante Facial Pro,Beleza,2,14.4,R2-025-158-10,Movimentado,Cobre integral,2026-10-25,20,20,0,0.0,0.0,ok
+CAD01,Parceiro,WH03,eb22ec1d,SK8Q9MDA9,Banheira Dobrável Plus,Bebê,3,36.37,R0-001-181-09,Movimentado,Cobre integral,2026-12-01,8,8,0,0.0,0.0,ok
+CAD02,Interno,WH01,5df1bf6f,SKBBSNV8C,Trena 5m Max,Ferramentas,3,38.16,R3-041-190-11,Não Movimentado,Cobre integral,2026-09-21,1,1,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,151f62f9,SKEC2JWKJ,Castanhas 200g Plus,Alimentos,4,18.96,R1-017-180-04,Movimentado,Cobre integral,2026-11-30,20,20,0,0.0,0.0,ok
+CAD01,Parceiro,WH03,ef16d03b,SK341QPY0,Lenço Umedecido Plus,Bebê,3,59.12,R0-004-043-08,Movimentado,Cobre integral,2026-08-30,12,12,0,0.0,0.0,ok
+CAD07,Parceiro,WH03,797eb3e4,SKJUQK3NL,Chave Elétrica Pro,Ferramentas,3,34.17,R2-018-069-02,Não Movimentado,Cobre integral,2026-08-28,5,5,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,c53f4f7e,SKGMZGUY4,Pen Drive 64GB Max,Informática,5,451.96,R2-015-186-05,Movimentado,Cobre integral,2026-11-23,5,5,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,3781d306,SK8X0E5EY,Caixa de Som Pro,Eletrônicos,5,376.32,R3-043-020-11,Não Movimentado,Cobre integral,2026-10-11,20,20,0,0.0,0.0,ok
+CAD02,Parceiro,WH04,41e0cfaf,SKFC2PMC8,Teclado Mecânico Plus,Informática,5,543.0,R1-040-101-03,Movimentado,Cobre integral,2026-10-10,20,20,0,0.0,0.0,ok
+CAD05,Interno,WH04,b72479b7,SKJBC02AS,Shampoo 300ml Pro,Beleza,2,25.72,R2-058-101-10,Movimentado,Cobre parcial,2026-10-03,1,1,0,0.0,0.0,ok
+CAD07,Interno,WH03,cff14c0e,SK2UA83SV,Tapete Higiênico Lite,Casa,2,37.14,R0-024-137-06,Não Movimentado,Cobre parcial,2026-10-28,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH02,62588ce9,SKYLPDZS6,SSD 480GB Plus,Informática,5,129.84,R0-047-152-04,Movimentado,Cobre parcial,2026-09-13,20,20,0,0.0,0.0,ok
+CAD02,Interno,WH02,7305cd23,SK8AMM0PH,Banheira Dobrável Plus,Bebê,3,32.48,R1-032-168-01,Não Movimentado,Cobre integral,2026-11-03,20,20,0,0.0,0.0,ok
+CAD01,Interno,WH02,36965c84,SK1WMEEQZ,Kit Chaves Max,Ferramentas,3,23.38,R0-051-162-10,Não Movimentado,Cobre integral,2026-10-03,12,12,0,0.0,0.0,ok
+CAD08,Interno,WH02,191abb3d,SKJQG6CVB,Banheira Dobrável Plus,Bebê,3,17.65,R3-024-035-08,Movimentado,Cobre parcial,2026-11-09,3,3,0,0.0,0.0,ok
+CAD08,Interno,WH04,e44e7cd1,SK7876QB9,Shampoo 300ml Max,Beleza,2,12.17,R3-032-062-02,Não Movimentado,Cobre integral,2026-10-13,40,40,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,c0bd44c0,SKK8U32C5,Pen Drive 64GB Lite,Informática,5,206.41,R2-030-159-01,Movimentado,Cobre integral,2026-09-05,8,8,0,0.0,0.0,ok
+CAD05,Parceiro,WH03,fb334e61,SKMUY115Z,Caixa de Som Lite,Eletrônicos,5,230.89,R2-004-017-06,Movimentado,Cobre integral,2026-08-20,8,8,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,8869372a,SK6RNYZ96,Caixa de Som Max,Eletrônicos,5,196.01,R1-019-020-02,Movimentado,Cobre integral,2026-10-02,2,2,0,0.0,0.0,ok
+CAD08,Interno,WH03,21c7c0f6,SK6L2HNK4,Café Torrado Lite,Alimentos,4,14.61,R1-046-138-05,Não Movimentado,Cobre parcial,2026-09-07,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH03,f9c0fd4d,SKTYL6819,Lenço Umedecido Max,Bebê,3,13.58,R0-009-174-09,Movimentado,Cobre integral,2026-08-19,1,1,0,0.0,0.0,ok
+CAD04,Parceiro,WH04,9bafcc20,SKXVH7KAU,Perfume 50ml Pro,Beleza,2,19.5,R2-039-155-09,Não Movimentado,Cobre integral,2026-11-16,1,1,0,0.0,0.0,ok
+CAD07,Parceiro,WH02,9736bb4f,SK1DP7QU0,Kit Chaves Plus,Ferramentas,3,118.5,R3-003-078-10,Movimentado,Cobre integral,2026-11-06,5,5,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,1e9d095b,SKN0AJVER,Mouse Sem Fio Lite,Informática,5,414.69,R2-027-163-06,Movimentado,Cobre integral,2026-08-07,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH03,c3c2aee6,SKD1U54ZL,Carregador Turbo Pro,Eletrônicos,5,212.84,R1-034-073-06,Movimentado,Cobre parcial,2026-11-14,20,20,0,0.0,0.0,ok
+CAD02,Interno,WH04,303c1503,SK3UZ840Z,Fone Bluetooth Max,Eletrônicos,5,98.88,R1-060-005-08,Movimentado,Cobre integral,2026-08-22,8,8,0,0.0,0.0,ok
+CAD04,Interno,WH02,f859396d,SKM0A3H5E,Filtro de Água Lite,Casa,2,71.62,R0-028-177-02,Movimentado,Cobre integral,2026-10-10,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH04,fc0f94cd,SKLRTSNK0,Shampoo 300ml Lite,Beleza,2,22.03,R2-030-154-12,Não Movimentado,Cobre parcial,2026-11-06,5,5,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,334477eb,SKW9E40K0,Escova Elétrica Max,Beleza,2,5.39,R3-033-072-03,Movimentado,Cobre integral,2026-10-02,20,20,0,0.0,0.0,ok
+CAD08,Interno,WH04,bce05a63,SKBCZ9PZF,Shampoo 300ml Pro,Beleza,2,26.25,R2-043-128-08,Movimentado,Cobre integral,2026-08-16,40,40,0,0.0,0.0,ok
+CAD07,Interno,WH04,fd9f45f4,SKQ7PLNRB,Trena 5m Plus,Ferramentas,3,69.22,R2-046-100-08,Movimentado,Cobre integral,2026-09-25,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,51071545,SKNPV3DYM,Carregador Turbo Plus,Eletrônicos,5,282.94,R1-032-163-02,Movimentado,Cobre integral,2026-10-27,40,40,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,f53ba020,SKD4DMC3S,Kit Chaves Lite,Ferramentas,3,53.03,R3-043-139-06,Movimentado,Cobre integral,2026-09-30,3,3,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,04c32fed,SKXTGSY47,Tapete Higiênico Max,Casa,2,55.04,R3-010-062-03,Não Movimentado,Cobre integral,2026-08-16,5,5,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,69958fd1,SKKKFZJJF,Castanhas 200g Plus,Alimentos,4,22.96,R3-028-166-01,Movimentado,Cobre integral,2026-11-01,3,3,0,0.0,0.0,ok
+CAD02,Parceiro,WH03,a4f0708a,SK48SA5CW,Castanhas 200g Max,Alimentos,4,20.48,R1-016-029-10,Não Movimentado,Cobre integral,2026-08-20,40,40,0,0.0,0.0,ok
+CAD03,Interno,WH02,7f176b55,SK6JE3MVP,Kit Chaves Max,Ferramentas,3,114.36,R1-014-071-08,Movimentado,Cobre integral,2026-10-03,12,12,0,0.0,0.0,ok
+CAD01,Interno,WH01,8bb5f242,SKQZ857N0,Trena 5m Pro,Ferramentas,3,49.97,R2-036-099-05,Não Movimentado,Cobre integral,2026-09-27,8,8,0,0.0,0.0,ok
+CAD08,Interno,WH02,d30bef65,SKFJCQ0UM,Pen Drive 64GB Pro,Informática,5,259.2,R0-026-052-11,Movimentado,Cobre integral,2026-11-14,5,5,0,0.0,0.0,ok
+CAD05,Interno,WH03,a630b287,SK14Z2LS0,Escova Elétrica Plus,Beleza,2,22.11,R0-027-095-03,Não Movimentado,Cobre parcial,2026-08-13,12,12,0,0.0,0.0,ok
+CAD03,Interno,WH03,8efbd22a,SKYX69GZF,Furadeira Compacta Max,Ferramentas,3,33.14,R2-011-146-02,Não Movimentado,Cobre integral,2026-08-09,1,1,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,b6ac1c8e,SKG83K1NQ,Filtro de Água Plus,Casa,2,66.87,R1-027-038-01,Não Movimentado,Cobre integral,2026-10-08,5,5,0,0.0,0.0,ok
+CAD01,Interno,WH01,15f2f85a,SKAELZZ00,Escova Elétrica Pro,Beleza,2,16.68,R2-060-061-08,Não Movimentado,Cobre parcial,2026-08-24,8,8,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,40efa857,SKTN9YE6B,Kit Chaves Lite,Ferramentas,3,87.47,R3-009-023-06,Movimentado,Cobre integral,2026-10-25,40,40,0,0.0,0.0,ok
+CAD03,Parceiro,WH03,054046cc,SK4F2K1YE,Perfume 50ml Max,Beleza,2,38.71,R0-054-095-09,Movimentado,Cobre parcial,2026-10-05,3,3,0,0.0,0.0,ok
+CAD02,Interno,WH03,918b8e18,SKBCBDQDY,Mamadeira 260ml Lite,Bebê,3,51.28,R0-048-170-08,Não Movimentado,Cobre parcial,2026-11-29,2,2,0,0.0,0.0,ok
+CAD05,Interno,WH01,965349ee,SK01R3M73,Caixa de Som Plus,Eletrônicos,5,175.26,R3-035-005-01,Movimentado,Cobre integral,2026-10-04,12,12,0,0.0,0.0,ok
+CAD03,Interno,WH01,be86f5d0,SKWSX9NYZ,Organizador Lite,Casa,2,56.58,R0-013-029-01,Não Movimentado,Cobre integral,2026-09-12,3,3,0,0.0,0.0,ok
+CAD08,Interno,WH04,dbb24c33,SK2GLRSAF,Hidratante Facial Max,Beleza,2,27.04,R3-038-063-04,Movimentado,Cobre parcial,2026-11-28,5,5,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,9e189a98,SKHVS9222,Carregador Turbo Plus,Eletrônicos,5,325.62,R3-054-194-02,Não Movimentado,Cobre integral,2026-08-17,1,1,0,0.0,0.0,ok
+CAD06,Interno,WH03,2ac38bd3,SKX56FKRT,Fone Bluetooth Plus,Eletrônicos,5,332.09,R0-055-052-08,Não Movimentado,Cobre integral,2026-08-20,12,12,0,0.0,0.0,ok
+CAD02,Interno,WH03,a4d546e1,SKGU2YZ62,Furadeira Compacta Plus,Ferramentas,3,111.09,R2-025-186-12,Movimentado,Cobre integral,2026-11-07,2,2,0,0.0,0.0,ok
+CAD06,Parceiro,WH01,c1cdc9a4,SKXA6UJ4L,Smartwatch Pro,Eletrônicos,5,211.99,R2-008-013-11,Movimentado,Cobre integral,2026-12-04,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,efd37a6d,SK66H3SEM,Shampoo 300ml Max,Beleza,2,8.26,R2-051-097-08,Movimentado,Cobre integral,2026-09-14,80,80,0,0.0,0.0,ok
+CAD02,Interno,WH03,ddc8d27b,SK0DXXP6M,Luva Térmica Max,Casa,2,61.89,R0-037-162-12,Movimentado,Cobre integral,2026-09-24,5,5,0,0.0,0.0,ok
+CAD07,Interno,WH03,dc11eb13,SKTND9UKG,Fone Bluetooth Plus,Eletrônicos,5,145.88,R0-040-084-03,Não Movimentado,Cobre integral,2026-11-22,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH02,0f67a174,SK7SW4NMX,Trena 5m Pro,Ferramentas,3,40.4,R0-026-179-02,Não Movimentado,Cobre parcial,2026-08-14,2,2,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,517c5dec,SK68X90KY,Tapete Higiênico Lite,Casa,2,20.02,R0-059-178-03,Movimentado,Cobre integral,2026-12-03,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,47f86de4,SKZ0G3X3H,Organizador Lite,Casa,2,4.71,R1-001-051-11,Movimentado,Cobre integral,2026-10-01,12,12,0,0.0,0.0,ok
+CAD01,Interno,WH01,0889360f,SKN6Z2C3B,Furadeira Compacta Pro,Ferramentas,3,21.98,R2-055-098-07,Movimentado,Cobre integral,2026-08-16,1,1,0,0.0,0.0,ok
+CAD02,Interno,WH01,6248953e,SKRQXDYYA,Trena 5m Plus,Ferramentas,3,96.2,R0-038-050-10,Movimentado,Cobre integral,2026-10-12,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,3d305a07,SKS233NP4,Shampoo 300ml Lite,Beleza,2,28.65,R0-036-030-03,Movimentado,Cobre integral,2026-08-10,5,5,0,0.0,0.0,ok
+CAD01,Interno,WH01,32a4a8a4,SKKHJF4JG,Café Torrado Lite,Alimentos,4,10.28,R3-042-029-06,Movimentado,Cobre integral,2026-08-23,3,3,0,0.0,0.0,ok
+CAD06,Parceiro,WH04,47b2e24d,SK5486HCS,Shampoo 300ml Plus,Beleza,2,15.12,R3-012-083-12,Movimentado,Cobre integral,2026-10-02,8,8,0,0.0,0.0,ok
+CAD05,Interno,WH03,ca665da6,SKVBHG5PL,Organizador Plus,Casa,2,24.39,R1-049-022-05,Movimentado,Cobre integral,2026-11-29,20,20,0,0.0,0.0,ok
+CAD01,Interno,WH04,3036f6b9,SKSM8XLFY,Hidratante Facial Pro,Beleza,2,38.1,R1-005-099-05,Movimentado,Cobre integral,2026-11-26,3,3,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,53a75581,SK5PFDUSC,Filtro de Água Plus,Casa,2,8.37,R3-011-155-10,Movimentado,Cobre integral,2026-09-08,5,5,0,0.0,0.0,ok
+CAD04,Interno,WH02,a8f8687b,SK6PLBA22,Mouse Sem Fio Lite,Informática,5,488.79,R0-027-008-01,Não Movimentado,Cobre integral,2026-11-26,8,8,0,0.0,0.0,ok
+CAD02,Interno,WH04,d4986a31,SKY0BT3LX,Hidratante Facial Max,Beleza,2,38.47,R1-007-092-06,Movimentado,Cobre integral,2026-12-03,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH03,d0a96757,SKKXB6P2S,Luva Térmica Plus,Casa,2,20.17,R3-044-198-12,Movimentado,Cobre integral,2026-08-13,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,11489054,SKMWVPXHV,Pen Drive 64GB Plus,Informática,5,197.6,R1-048-110-04,Movimentado,Cobre integral,2026-10-02,80,80,0,0.0,0.0,ok
+CAD01,Interno,WH03,09b4413c,SKJ09R5EL,Fralda Tam G Max,Bebê,3,16.11,R2-022-063-04,Movimentado,Cobre parcial,2026-11-03,40,40,0,0.0,0.0,ok
+CAD02,Interno,WH02,df69a560,SKNLRA5CG,Café Torrado Plus,Alimentos,4,17.81,R1-016-130-02,Não Movimentado,Cobre integral,2026-09-03,12,12,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,4d980202,SKKRXK2C9,Perfume 50ml Max,Beleza,2,12.06,R3-033-157-12,Não Movimentado,Cobre parcial,2026-08-25,12,12,0,0.0,0.0,ok
+CAD08,Interno,WH04,154ebf91,SK17WF0JR,Organizador Lite,Casa,2,5.51,R2-009-184-08,Movimentado,Cobre integral,2026-12-03,3,3,0,0.0,0.0,ok
+CAD03,Parceiro,WH04,6c8de840,SK1JB3XYZ,Lenço Umedecido Lite,Bebê,3,43.31,R1-039-149-11,Movimentado,Cobre parcial,2026-09-13,2,2,0,0.0,0.0,ok
+CAD02,Interno,WH04,f9619ae2,SK6TGQ4JL,SSD 480GB Lite,Informática,5,550.96,R2-053-037-05,Não Movimentado,Cobre integral,2026-10-26,3,3,0,0.0,0.0,ok
+CAD03,Interno,WH04,18cc8417,SKCZTY0FN,Caixa de Som Plus,Eletrônicos,5,395.0,R3-037-055-03,Movimentado,Cobre integral,2026-08-29,3,3,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,70d3b5f7,SKXX5FKNK,Escova Elétrica Pro,Beleza,2,12.6,R0-001-016-05,Não Movimentado,Cobre parcial,2026-11-29,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH02,9a5d376e,SKT8KS1WM,Carregador Turbo Lite,Eletrônicos,5,96.26,R3-040-015-06,Não Movimentado,Cobre integral,2026-08-15,8,8,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,238c8712,SKAEU81JR,SSD 480GB Max,Informática,5,247.07,R0-041-093-01,Não Movimentado,Cobre integral,2026-10-03,8,8,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,6d8bebc3,SK78SYZDP,Filtro de Água Plus,Casa,2,60.18,R0-020-173-09,Movimentado,Cobre integral,2026-11-20,20,20,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,2ba17f78,SK1YDQ0F7,Organizador Lite,Casa,2,54.36,R0-043-035-09,Movimentado,Cobre integral,2026-08-15,20,20,0,0.0,0.0,ok
+CAD05,Interno,WH02,108e04ac,SKXN01NXV,Perfume 50ml Plus,Beleza,2,37.48,R2-006-029-02,Não Movimentado,Cobre parcial,2026-08-31,8,8,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,2557c82c,SK144BLTZ,Tapete Higiênico Max,Casa,2,55.68,R3-004-086-03,Não Movimentado,Cobre parcial,2026-11-06,3,3,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,015ce9f4,SKU3EEHFV,Fone Bluetooth Pro,Eletrônicos,5,84.56,R1-028-169-01,Movimentado,Cobre parcial,2026-09-29,3,3,0,0.0,0.0,ok
+CAD04,Interno,WH01,93baf4a3,SKSL69WTZ,Castanhas 200g Plus,Alimentos,4,8.75,R2-055-056-03,Movimentado,Cobre integral,2026-10-30,80,80,0,0.0,0.0,ok
+CAD04,Interno,WH02,30afe613,SK610Z1J1,Chave Elétrica Max,Ferramentas,3,86.16,R0-024-035-09,Não Movimentado,Cobre integral,2026-10-17,8,8,0,0.0,0.0,ok
+CAD06,Interno,WH02,c3af3d93,SK2P014E8,Castanhas 200g Plus,Alimentos,4,17.68,R1-004-174-06,Não Movimentado,Cobre integral,2026-10-10,12,12,0,0.0,0.0,ok
+CAD08,Interno,WH02,6dcfcb58,SKJFTJ259,Filtro de Água Max,Casa,2,26.0,R1-013-152-11,Movimentado,Cobre integral,2026-11-30,2,2,0,0.0,0.0,ok
+CAD01,Parceiro,WH04,0485742a,SKWDBPLXH,Mamadeira 260ml Max,Bebê,3,59.47,R0-020-029-05,Movimentado,Cobre integral,2026-10-12,8,8,0,0.0,0.0,ok
+CAD05,Interno,WH03,00231f70,SKB1HS6DG,Perfume 50ml Lite,Beleza,2,14.83,R0-043-004-11,Não Movimentado,Cobre integral,2026-10-19,40,40,0,0.0,0.0,ok
+CAD07,Interno,WH01,3113b13a,SKQ0614VM,Escova Elétrica Max,Beleza,2,22.74,R3-027-135-09,Movimentado,Cobre integral,2026-11-18,1,1,0,0.0,0.0,ok
+CAD05,Interno,WH04,f8f40e49,SKZ1PZ59F,Banheira Dobrável Max,Bebê,3,7.5,R1-001-041-10,Movimentado,Cobre integral,2026-08-08,3,3,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,5e7e00e5,SKM86JE6L,Fone Bluetooth Pro,Eletrônicos,5,264.73,R1-017-005-09,Movimentado,Cobre integral,2026-10-17,80,80,0,0.0,0.0,ok
+CAD03,Parceiro,WH04,d32e4757,SKBUD6QAH,Mouse Sem Fio Max,Informática,5,167.8,R2-015-176-07,Movimentado,Cobre parcial,2026-11-06,1,1,0,0.0,0.0,ok
+CAD05,Interno,WH04,eedf4f78,SK92EFR39,Pen Drive 64GB Pro,Informática,5,481.22,R0-021-033-03,Movimentado,Cobre integral,2026-10-04,12,12,0,0.0,0.0,ok
+CAD07,Interno,WH01,555df8c6,SKE87PUUS,Mouse Sem Fio Max,Informática,5,583.98,R0-016-093-01,Não Movimentado,Cobre integral,2026-09-24,3,3,0,0.0,0.0,ok
+CAD04,Interno,WH02,e94f03ec,SKM453LE5,Organizador Plus,Casa,2,76.78,R1-008-179-12,Movimentado,Cobre integral,2026-10-11,2,2,0,0.0,0.0,ok
+CAD08,Interno,WH02,12e29c2a,SKSWFEEJA,Banheira Dobrável Plus,Bebê,3,7.97,R2-031-106-12,Movimentado,Cobre integral,2026-12-03,8,8,0,0.0,0.0,ok
+CAD07,Interno,WH02,0838f528,SKWFFPQ8R,Mamadeira 260ml Lite,Bebê,3,11.12,R2-006-134-07,Não Movimentado,Cobre integral,2026-11-27,2,2,0,0.0,0.0,ok
+CAD04,Parceiro,WH04,8f2de908,SKWCZSYPN,Shampoo 300ml Lite,Beleza,2,17.51,R0-007-020-06,Não Movimentado,Cobre integral,2026-11-04,80,80,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,98dc4031,SKA6GG7JC,Fralda Tam G Max,Bebê,3,13.95,R0-020-003-06,Não Movimentado,Cobre integral,2026-10-25,5,5,0,0.0,0.0,ok
+CAD05,Interno,WH01,b3e1511b,SKYM6TT2A,Azeite 500ml Max,Alimentos,4,10.98,R1-044-119-02,Não Movimentado,Cobre integral,2026-11-07,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,293a60be,SK9T9WT2R,Café Torrado Lite,Alimentos,4,17.67,R0-058-183-11,Movimentado,Cobre parcial,2026-09-18,12,12,0,0.0,0.0,ok
+CAD06,Interno,WH04,7f5da7f8,SKDA2L536,Smartwatch Pro,Eletrônicos,5,383.84,R2-011-018-05,Movimentado,Cobre integral,2026-11-12,80,80,0,0.0,0.0,ok
+CAD03,Parceiro,WH04,fa7de961,SKJ5YEEVB,Teclado Mecânico Max,Informática,5,465.44,R2-033-160-06,Movimentado,Cobre integral,2026-10-08,8,8,0,0.0,0.0,ok
+CAD03,Interno,WH03,efbbd216,SK329HHA1,Smartwatch Lite,Eletrônicos,5,395.31,R1-005-071-07,Movimentado,Cobre integral,2026-08-15,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH04,2f1fc132,SK4D6M1FM,Organizador Max,Casa,2,43.88,R2-059-178-10,Não Movimentado,Cobre integral,2026-08-12,12,12,0,0.0,0.0,ok
+CAD06,Interno,WH04,9dd3c15a,SKEY3040A,Furadeira Compacta Plus,Ferramentas,3,30.24,R3-017-134-12,Não Movimentado,Cobre parcial,2026-08-17,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH01,18f23999,SKB1GZ2WH,Hidratante Facial Plus,Beleza,2,26.47,R0-020-079-09,Não Movimentado,Cobre integral,2026-10-07,1,1,0,0.0,0.0,ok
+CAD07,Parceiro,WH03,6d0473e7,SKT2DFQGW,Organizador Max,Casa,2,35.19,R0-006-027-02,Movimentado,Cobre integral,2026-10-02,1,1,0,0.0,0.0,ok
+CAD08,Interno,WH02,a22eb45b,SKRVBKQHR,SSD 480GB Pro,Informática,5,453.52,R2-051-119-07,Movimentado,Cobre integral,2026-11-06,12,12,0,0.0,0.0,ok
+CAD06,Interno,WH03,4eb18c88,SK43QJ6QA,Kit Chaves Lite,Ferramentas,3,39.76,R3-016-143-07,Movimentado,Cobre integral,2026-11-28,3,3,0,0.0,0.0,ok
+CAD05,Interno,WH04,a2e2d1ca,SKP0PLFH0,Café Torrado Pro,Alimentos,4,23.43,R2-014-024-02,Movimentado,Cobre integral,2026-09-20,1,1,0,0.0,0.0,ok
+CAD04,Interno,WH03,f8ef32ee,SKCP1ERXN,Hidratante Facial Plus,Beleza,2,4.03,R3-050-067-11,Movimentado,Cobre parcial,2026-09-15,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH04,1c66021e,SKRWDK6DS,Carregador Turbo Plus,Eletrônicos,5,260.78,R0-027-019-08,Movimentado,Cobre integral,2026-08-13,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,2e07cb63,SKL6YX5DM,Mamadeira 260ml Max,Bebê,3,39.85,R0-013-156-01,Movimentado,Cobre integral,2026-11-15,40,40,0,0.0,0.0,ok
+CAD07,Parceiro,WH01,c435fe28,SKVFG0QRW,Mamadeira 260ml Lite,Bebê,3,57.9,R1-037-091-06,Movimentado,Cobre parcial,2026-09-30,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH04,e61415dd,SKHCKHHV0,Fralda Tam G Max,Bebê,3,16.76,R1-013-013-08,Movimentado,Cobre integral,2026-11-19,20,20,0,0.0,0.0,ok
+CAD03,Interno,WH03,0143d636,SK75J2D8C,Barra Proteica Max,Alimentos,4,10.48,R3-008-033-06,Não Movimentado,Cobre parcial,2026-08-12,2,2,0,0.0,0.0,ok
+CAD06,Parceiro,WH02,d06200e3,SKWT51LRF,Luva Térmica Plus,Casa,2,18.28,R3-056-159-09,Não Movimentado,Cobre integral,2026-10-30,3,3,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,2aa946d4,SKG6EASMG,Teclado Mecânico Pro,Informática,5,150.79,R3-038-001-08,Movimentado,Cobre integral,2026-12-02,3,3,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,86780a98,SKT12D3MS,Trena 5m Lite,Ferramentas,3,84.17,R3-001-091-05,Não Movimentado,Cobre parcial,2026-08-17,8,8,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,fcc1c48c,SK8TKZ6PQ,Teclado Mecânico Lite,Informática,5,410.49,R0-028-117-10,Movimentado,Cobre parcial,2026-10-02,8,8,0,0.0,0.0,ok
+CAD08,Parceiro,WH01,c4d5ac13,SKV80E0Q7,Mamadeira 260ml Plus,Bebê,3,48.19,R1-052-174-11,Movimentado,Cobre parcial,2026-11-22,12,12,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,77e7ad81,SKNR8R7A2,Fralda Tam G Plus,Bebê,3,32.71,R1-040-140-10,Movimentado,Cobre parcial,2026-11-18,5,5,0,0.0,0.0,ok
+CAD01,Interno,WH03,dffa28ae,SKT4CK9DW,Tapete Higiênico Max,Casa,2,54.93,R0-045-053-09,Movimentado,Cobre parcial,2026-11-17,2,2,0,0.0,0.0,ok
+CAD07,Interno,WH03,b4cb22f4,SKTTFFYVR,Café Torrado Lite,Alimentos,4,21.8,R3-025-121-10,Movimentado,Cobre parcial,2026-08-27,2,2,0,0.0,0.0,ok
+CAD08,Parceiro,WH04,96bf02dd,SK8MWPB4F,Pen Drive 64GB Pro,Informática,5,320.01,R1-050-188-04,Não Movimentado,Cobre integral,2026-08-12,1,1,0,0.0,0.0,ok
+CAD08,Parceiro,WH01,0fda6ca4,SKWD4C1W4,Filtro de Água Lite,Casa,2,61.44,R1-041-147-09,Movimentado,Cobre integral,2026-09-09,3,3,0,0.0,0.0,ok
+CAD07,Interno,WH01,ec96af27,SK17CS3VW,Shampoo 300ml Lite,Beleza,2,10.56,R3-009-070-12,Movimentado,Cobre integral,2026-11-06,1,1,0,0.0,0.0,ok
+CAD01,Parceiro,WH04,d98eb024,SK5H7A2GW,SSD 480GB Pro,Informática,5,216.65,R3-045-033-07,Movimentado,Cobre integral,2026-11-19,12,12,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,7a8c2c36,SKYYC7GZ3,Hidratante Facial Max,Beleza,2,39.93,R1-034-069-06,Movimentado,Cobre integral,2026-08-11,40,40,0,0.0,0.0,ok
+CAD03,Parceiro,WH03,edb68854,SK1BDP0Z5,Furadeira Compacta Max,Ferramentas,3,56.62,R3-048-061-03,Movimentado,Cobre integral,2026-10-30,1,1,0,0.0,0.0,ok
+CAD07,Interno,WH02,c8914d99,SKVMH4B0N,Fralda Tam G Pro,Bebê,3,33.09,R0-039-121-11,Movimentado,Cobre integral,2026-11-10,40,40,0,0.0,0.0,ok
+CAD03,Interno,WH03,3b759faa,SKLMV6V4Q,Teclado Mecânico Max,Informática,5,356.97,R0-053-189-12,Movimentado,Cobre integral,2026-08-14,3,3,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,d51f03b1,SK3NK8QRE,Furadeira Compacta Lite,Ferramentas,3,68.25,R3-032-068-02,Não Movimentado,Cobre integral,2026-11-20,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH04,ba345e82,SKCFMR1YC,Mamadeira 260ml Pro,Bebê,3,49.2,R1-054-143-11,Não Movimentado,Cobre integral,2026-11-03,1,1,0,0.0,0.0,ok
+CAD05,Interno,WH04,7bf6b2ad,SKU8545YS,Organizador Lite,Casa,2,51.96,R1-008-194-05,Não Movimentado,Cobre integral,2026-09-11,12,12,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,a91decb2,SKDZZ2S3S,Organizador Plus,Casa,2,12.8,R1-057-105-01,Não Movimentado,Cobre integral,2026-10-25,40,40,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,a1ad9f14,SK2JKE2YE,Carregador Turbo Pro,Eletrônicos,5,75.42,R0-001-191-09,Não Movimentado,Cobre integral,2026-09-20,80,80,0,0.0,0.0,ok
+CAD07,Interno,WH03,4febaa0e,SK2Q1LRD8,Azeite 500ml Max,Alimentos,4,11.0,R1-027-144-05,Movimentado,Cobre integral,2026-10-01,20,20,0,0.0,0.0,ok
+CAD06,Parceiro,WH01,d68bc80f,SKS0VH2JL,Trena 5m Plus,Ferramentas,3,36.0,R0-018-177-04,Não Movimentado,Cobre integral,2026-10-25,40,40,0,0.0,0.0,ok
+CAD03,Interno,WH01,83b1c1ec,SKU107QCE,Pen Drive 64GB Plus,Informática,5,149.09,R3-056-030-01,Movimentado,Cobre integral,2026-09-28,12,12,0,0.0,0.0,ok
+CAD03,Interno,WH01,ed8982c2,SKGK6Q0N2,Trena 5m Plus,Ferramentas,3,106.93,R1-018-046-05,Movimentado,Cobre parcial,2026-09-20,80,80,0,0.0,0.0,ok
+CAD03,Interno,WH01,da786fca,SKWK35YSF,Mouse Sem Fio Plus,Informática,5,461.97,R1-031-001-06,Não Movimentado,Cobre integral,2026-09-30,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,4d747649,SKTDVNPSL,Barra Proteica Pro,Alimentos,4,12.11,R1-054-112-09,Movimentado,Cobre parcial,2026-09-08,20,20,0,0.0,0.0,ok
+CAD08,Parceiro,WH04,9b559178,SKKYXP9ZK,Fralda Tam G Pro,Bebê,3,55.37,R1-031-192-11,Não Movimentado,Cobre integral,2026-12-01,40,40,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,2d49d235,SK5EQ4BXC,Chave Elétrica Lite,Ferramentas,3,108.16,R2-058-182-03,Não Movimentado,Cobre integral,2026-12-03,80,80,0,0.0,0.0,ok
+CAD08,Interno,WH03,39d88a14,SK4KG9JQD,Escova Elétrica Lite,Beleza,2,13.32,R0-054-150-07,Movimentado,Cobre integral,2026-09-06,2,2,0,0.0,0.0,ok
+CAD05,Interno,WH04,49e785c7,SKHZT43D2,Tapete Higiênico Plus,Casa,2,30.37,R0-034-169-11,Movimentado,Cobre integral,2026-10-24,2,2,0,0.0,0.0,ok
+CAD05,Interno,WH03,08aa6127,SKLDN6FSM,Fralda Tam G Plus,Bebê,3,36.01,R3-035-048-01,Não Movimentado,Cobre integral,2026-09-22,20,20,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,3e5bd4af,SKJNMZL95,Pen Drive 64GB Max,Informática,5,266.63,R0-011-132-03,Não Movimentado,Cobre parcial,2026-09-28,5,5,0,0.0,0.0,ok
+CAD01,Interno,WH04,21408672,SKY2BD2EM,Perfume 50ml Plus,Beleza,2,38.21,R1-057-045-05,Movimentado,Cobre integral,2026-11-08,5,5,0,0.0,0.0,ok
+CAD04,Interno,WH04,8e2b4d2c,SK4NSMSZZ,Organizador Max,Casa,2,10.85,R3-009-082-03,Não Movimentado,Cobre parcial,2026-08-22,12,12,0,0.0,0.0,ok
+CAD06,Interno,WH01,26976497,SKKP3B8QF,Fone Bluetooth Max,Eletrônicos,5,145.74,R3-052-004-03,Movimentado,Cobre integral,2026-09-08,8,8,0,0.0,0.0,ok
+CAD06,Interno,WH03,66d6089e,SKQBQ1D36,Tapete Higiênico Max,Casa,2,4.88,R1-028-137-07,Movimentado,Cobre integral,2026-08-07,1,1,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,faf2be80,SK0MXLPG1,Pen Drive 64GB Max,Informática,5,489.36,R2-040-132-09,Não Movimentado,Cobre integral,2026-09-22,3,3,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,10501d65,SKW0WRQWU,Perfume 50ml Pro,Beleza,2,11.32,R2-053-114-03,Não Movimentado,Cobre integral,2026-09-27,20,20,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,08429e20,SKYVCS9C1,Teclado Mecânico Lite,Informática,5,110.31,R3-002-040-10,Movimentado,Cobre integral,2026-10-10,80,80,0,0.0,0.0,ok
+CAD04,Interno,WH02,48acdcf8,SKUSH7EW4,Luva Térmica Max,Casa,2,79.68,R2-012-041-12,Movimentado,Cobre integral,2026-11-07,12,12,0,0.0,0.0,ok
+CAD08,Parceiro,WH04,5cf90400,SKXYZXXTU,Filtro de Água Max,Casa,2,72.43,R3-011-046-07,Movimentado,Cobre parcial,2026-08-29,5,5,0,0.0,0.0,ok
+CAD06,Interno,WH01,6223733d,SKVQQGAHW,Luva Térmica Max,Casa,2,53.87,R1-037-161-08,Não Movimentado,Cobre integral,2026-09-19,1,1,0,0.0,0.0,ok
+CAD02,Interno,WH03,316a8466,SK4FN5F77,Barra Proteica Plus,Alimentos,4,17.04,R1-037-119-08,Não Movimentado,Cobre integral,2026-11-04,3,3,0,0.0,0.0,ok
+CAD07,Interno,WH04,1c74cdfd,SK3456J0C,Castanhas 200g Max,Alimentos,4,6.07,R3-017-184-09,Não Movimentado,Cobre integral,2026-09-27,1,1,0,0.0,0.0,ok
+CAD02,Interno,WH01,0f4e2726,SKKP32N0T,SSD 480GB Max,Informática,5,23.99,R2-049-149-02,Movimentado,Cobre integral,2026-11-16,2,2,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,547c9030,SKXC6SJJL,Perfume 50ml Lite,Beleza,2,32.44,R0-049-036-03,Movimentado,Cobre integral,2026-10-18,40,40,0,0.0,0.0,ok
+CAD05,Interno,WH04,b74112a5,SKFXSQL1Z,Kit Chaves Lite,Ferramentas,3,48.63,R0-055-055-10,Movimentado,Cobre integral,2026-10-19,5,5,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,725687c2,SKVJJ1ZYJ,Furadeira Compacta Plus,Ferramentas,3,105.73,R0-048-049-12,Não Movimentado,Cobre integral,2026-10-27,1,1,0,0.0,0.0,ok
+CAD04,Interno,WH04,94ce23b7,SKSD5B2CS,Smartwatch Pro,Eletrônicos,5,94.98,R1-039-125-05,Movimentado,Cobre integral,2026-08-11,80,80,0,0.0,0.0,ok
+CAD06,Interno,WH04,2ea35df6,SKSL9RFCQ,Teclado Mecânico Pro,Informática,5,269.63,R1-050-028-04,Movimentado,Cobre integral,2026-08-28,3,3,0,0.0,0.0,ok
+CAD01,Interno,WH03,6ce052ef,SKV1A7BPX,Lenço Umedecido Max,Bebê,3,50.61,R1-043-184-05,Não Movimentado,Cobre integral,2026-10-11,5,5,0,0.0,0.0,ok
+CAD08,Interno,WH01,78ca903b,SKE1M2QFF,Trena 5m Plus,Ferramentas,3,49.38,R2-037-140-11,Movimentado,Cobre parcial,2026-09-07,5,5,0,0.0,0.0,ok
+CAD02,Interno,WH03,92ecc3bd,SK7W912QK,Perfume 50ml Plus,Beleza,2,32.55,R2-030-136-12,Não Movimentado,Cobre integral,2026-10-28,12,12,0,0.0,0.0,ok
+CAD04,Interno,WH02,39a8ab5e,SKLF5V2UY,Caixa de Som Lite,Eletrônicos,5,255.12,R1-020-047-02,Movimentado,Cobre parcial,2026-11-29,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,53d47caf,SK57YGF9H,Café Torrado Lite,Alimentos,4,4.93,R0-054-097-01,Não Movimentado,Cobre parcial,2026-11-08,20,20,0,0.0,0.0,ok
+CAD08,Parceiro,WH01,34a450e3,SK2WE8TVT,Filtro de Água Plus,Casa,2,7.74,R2-027-049-04,Não Movimentado,Cobre integral,2026-11-02,1,1,0,0.0,0.0,ok
+CAD07,Parceiro,WH01,614996d1,SK3P5N84Q,Trena 5m Plus,Ferramentas,3,20.54,R0-018-187-11,Movimentado,Cobre parcial,2026-11-12,8,8,0,0.0,0.0,ok
+CAD02,Interno,WH02,074a588f,SK2M6B57B,Banheira Dobrável Plus,Bebê,3,54.99,R2-058-058-02,Não Movimentado,Cobre integral,2026-10-05,12,12,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,3ce26218,SKFLVSMX3,Smartwatch Max,Eletrônicos,5,70.04,R3-008-191-05,Não Movimentado,Cobre integral,2026-08-12,40,40,0,0.0,0.0,ok
+CAD03,Interno,WH03,ddf194d4,SK9G36TEZ,Luva Térmica Plus,Casa,2,46.05,R2-035-059-12,Movimentado,Cobre integral,2026-09-08,40,40,0,0.0,0.0,ok
+CAD02,Interno,WH02,0a7d1de0,SKN6DRV5Z,SSD 480GB Lite,Informática,5,211.41,R2-016-171-08,Movimentado,Cobre integral,2026-08-16,12,12,0,0.0,0.0,ok
+CAD04,Parceiro,WH04,e79c797d,SKJTQ49CD,Azeite 500ml Plus,Alimentos,4,8.44,R2-007-200-12,Movimentado,Cobre parcial,2026-10-17,20,20,0,0.0,0.0,ok
+CAD01,Parceiro,WH04,0ac7256b,SKWW28VD1,Trena 5m Max,Ferramentas,3,66.12,R3-055-118-10,Movimentado,Cobre integral,2026-08-23,40,40,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,06906169,SKHGXMKQA,SSD 480GB Lite,Informática,5,449.19,R1-018-115-01,Movimentado,Cobre parcial,2026-11-01,8,8,0,0.0,0.0,ok
+CAD06,Parceiro,WH02,dd0d3739,SKULPM345,Barra Proteica Lite,Alimentos,4,20.25,R0-059-185-02,Movimentado,Cobre integral,2026-11-11,12,12,0,0.0,0.0,ok
+CAD07,Interno,WH02,7c45d65d,SKM3618LD,Barra Proteica Lite,Alimentos,4,10.8,R1-006-024-12,Não Movimentado,Cobre integral,2026-08-17,80,80,0,0.0,0.0,ok
+CAD07,Parceiro,WH02,cfc01fbc,SKHAJAW4Q,Hidratante Facial Max,Beleza,2,12.08,R2-046-094-05,Movimentado,Cobre parcial,2026-08-07,12,12,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,b1757e7d,SKE59JUE9,Perfume 50ml Lite,Beleza,2,14.85,R1-030-069-10,Movimentado,Cobre integral,2026-09-20,1,1,0,0.0,0.0,ok
+CAD08,Parceiro,WH01,8f59748b,SKRY6S0CN,Tapete Higiênico Lite,Casa,2,8.91,R1-026-056-11,Movimentado,Cobre integral,2026-10-27,20,20,0,0.0,0.0,ok
+CAD03,Interno,WH03,1e978ef7,SKMDPZZ3N,Perfume 50ml Plus,Beleza,2,4.09,R2-023-046-12,Não Movimentado,Cobre integral,2026-11-11,12,12,0,0.0,0.0,ok
+CAD03,Interno,WH01,a5b08e26,SKXM1TAW9,Fralda Tam G Lite,Bebê,3,27.08,R0-001-084-07,Movimentado,Cobre parcial,2026-09-23,5,5,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,a2f077e3,SKXGHM57W,Lenço Umedecido Max,Bebê,3,52.26,R0-040-010-09,Não Movimentado,Cobre integral,2026-10-28,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,2ad9c360,SK6SW9777,Smartwatch Max,Eletrônicos,5,149.39,R1-024-037-04,Movimentado,Cobre integral,2026-10-20,20,20,0,0.0,0.0,ok
+CAD06,Interno,WH03,d7f64255,SK604DTYL,Smartwatch Plus,Eletrônicos,5,367.9,R3-049-051-05,Movimentado,Cobre integral,2026-10-03,12,12,0,0.0,0.0,ok
+CAD03,Interno,WH02,3d8a0701,SKY7MGPH7,SSD 480GB Pro,Informática,5,78.64,R2-057-109-11,Não Movimentado,Cobre parcial,2026-10-26,80,80,0,0.0,0.0,ok
+CAD01,Parceiro,WH04,45ca17af,SKPA4N4G2,Escova Elétrica Pro,Beleza,2,37.79,R1-043-177-04,Movimentado,Cobre integral,2026-08-11,1,1,0,0.0,0.0,ok
+CAD06,Interno,WH02,2f39f8c8,SKCZCQN1R,Fone Bluetooth Plus,Eletrônicos,5,57.89,R0-010-088-05,Movimentado,Cobre integral,2026-09-13,2,2,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,816ea5c2,SKCGGYQ5C,Caixa de Som Lite,Eletrônicos,5,165.66,R0-008-176-02,Movimentado,Cobre integral,2026-09-03,12,12,0,0.0,0.0,ok
+CAD07,Interno,WH03,a0624c48,SKN8QQ0RP,Barra Proteica Lite,Alimentos,4,7.22,R1-016-056-12,Movimentado,Cobre parcial,2026-09-02,3,3,0,0.0,0.0,ok
+CAD04,Interno,WH04,2c1e86bb,SKK1VFP2G,Smartwatch Lite,Eletrônicos,5,282.18,R3-021-157-10,Não Movimentado,Cobre parcial,2026-09-09,40,40,0,0.0,0.0,ok
+CAD08,Interno,WH02,1e521d48,SKUXFUR9Z,Hidratante Facial Pro,Beleza,2,36.33,R0-009-098-08,Movimentado,Cobre parcial,2026-09-20,12,12,0,0.0,0.0,ok
+CAD03,Interno,WH01,95bb6e09,SKVRASYMM,Pen Drive 64GB Lite,Informática,5,592.79,R2-044-101-03,Não Movimentado,Cobre parcial,2026-09-10,1,1,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,caf3c094,SK8CW3A6Q,Hidratante Facial Lite,Beleza,2,38.58,R0-032-082-03,Movimentado,Cobre integral,2026-11-01,1,1,0,0.0,0.0,ok
+CAD07,Interno,WH03,bfffd800,SK9YYMB57,Luva Térmica Pro,Casa,2,79.71,R3-025-100-01,Não Movimentado,Cobre integral,2026-08-24,5,5,0,0.0,0.0,ok
+CAD01,Interno,WH01,b510561a,SKM80USK7,Chave Elétrica Lite,Ferramentas,3,103.61,R0-016-020-03,Movimentado,Cobre integral,2026-11-04,8,8,0,0.0,0.0,ok
+CAD01,Parceiro,WH03,b78bf29d,SKCLTSG9W,Filtro de Água Max,Casa,2,64.16,R1-033-002-02,Não Movimentado,Cobre integral,2026-08-14,2,2,0,0.0,0.0,ok
+CAD06,Parceiro,WH01,10128b96,SKS6C1QY6,Banheira Dobrável Pro,Bebê,3,20.48,R0-037-068-12,Movimentado,Cobre integral,2026-10-04,8,8,0,0.0,0.0,ok
+CAD03,Parceiro,WH04,6640464a,SKNQ36F8H,Fralda Tam G Max,Bebê,3,25.98,R2-013-006-08,Movimentado,Cobre parcial,2026-08-17,12,12,0,0.0,0.0,ok
+CAD03,Interno,WH03,b9465130,SKSQ4SYND,Trena 5m Max,Ferramentas,3,39.1,R3-052-056-07,Movimentado,Cobre integral,2026-11-14,20,20,0,0.0,0.0,ok
+CAD08,Interno,WH04,cb37a85d,SKMGELX9H,Filtro de Água Plus,Casa,2,63.8,R2-033-025-07,Movimentado,Cobre integral,2026-10-03,2,2,0,0.0,0.0,ok
+CAD04,Interno,WH02,ba52dbf2,SKKR22KE4,Luva Térmica Max,Casa,2,49.8,R2-023-159-08,Movimentado,Cobre integral,2026-10-25,40,40,0,0.0,0.0,ok
+CAD07,Parceiro,WH02,333705f9,SK4X8WE01,Filtro de Água Lite,Casa,2,78.88,R0-020-067-04,Movimentado,Cobre integral,2026-09-13,2,2,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,e8e91639,SK9RNFRL7,Azeite 500ml Lite,Alimentos,4,11.69,R1-038-033-06,Movimentado,Cobre parcial,2026-09-25,1,1,0,0.0,0.0,ok
+CAD08,Interno,WH02,569186b9,SKCMCPCQ2,Hidratante Facial Pro,Beleza,2,6.4,R0-049-067-04,Movimentado,Cobre integral,2026-12-01,3,3,0,0.0,0.0,ok
+CAD08,Interno,WH03,0ada634b,SKB188ELP,Smartwatch Pro,Eletrônicos,5,262.52,R3-036-018-01,Movimentado,Cobre integral,2026-09-21,3,3,0,0.0,0.0,ok
+CAD07,Interno,WH03,e1b39d64,SKN6FHU71,Tapete Higiênico Lite,Casa,2,4.54,R1-049-156-05,Movimentado,Cobre parcial,2026-10-15,8,8,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,9a7650dd,SK8Y2GDPD,Caixa de Som Plus,Eletrônicos,5,265.43,R2-030-014-11,Movimentado,Cobre parcial,2026-11-02,3,3,0,0.0,0.0,ok
+CAD05,Interno,WH04,d45fd39a,SKGMS00RP,Hidratante Facial Max,Beleza,2,21.91,R0-040-028-01,Movimentado,Cobre parcial,2026-10-30,1,1,0,0.0,0.0,ok
+CAD08,Interno,WH02,a8179850,SKC2KKS3A,Escova Elétrica Plus,Beleza,2,39.0,R0-056-145-07,Não Movimentado,Cobre integral,2026-11-05,40,40,0,0.0,0.0,ok
+CAD07,Interno,WH03,16a26e58,SKWRSFYNU,Mouse Sem Fio Lite,Informática,5,510.59,R3-024-120-06,Movimentado,Cobre integral,2026-08-13,5,5,0,0.0,0.0,ok
+CAD03,Parceiro,WH03,6e84a24b,SKCJE7XRU,Filtro de Água Pro,Casa,2,55.35,R1-055-147-03,Não Movimentado,Cobre integral,2026-08-21,3,3,0,0.0,0.0,ok
+CAD06,Parceiro,WH01,0abf1903,SKTVJU81Z,Tapete Higiênico Max,Casa,2,70.93,R3-034-169-07,Movimentado,Cobre integral,2026-09-07,3,3,0,0.0,0.0,ok
+CAD05,Interno,WH01,7422acb0,SKFZ10683,Azeite 500ml Plus,Alimentos,4,24.72,R3-020-054-09,Não Movimentado,Cobre integral,2026-12-02,1,1,0,0.0,0.0,ok
+CAD06,Interno,WH04,c6ac61e7,SKZCRE8YA,Carregador Turbo Lite,Eletrônicos,5,128.88,R2-028-159-10,Movimentado,Cobre integral,2026-09-09,20,20,0,0.0,0.0,ok
+CAD07,Interno,WH01,07f2422d,SKJS312QV,Tapete Higiênico Max,Casa,2,78.25,R3-049-023-08,Movimentado,Cobre integral,2026-09-03,5,5,0,0.0,0.0,ok
+CAD01,Interno,WH01,613dec3a,SK1J9BL25,Café Torrado Max,Alimentos,4,18.46,R0-060-130-08,Movimentado,Cobre integral,2026-09-06,1,1,0,0.0,0.0,ok
+CAD02,Interno,WH04,b96dc079,SKBVZS6KF,Trena 5m Lite,Ferramentas,3,51.48,R0-013-124-08,Movimentado,Cobre parcial,2026-08-23,3,3,0,0.0,0.0,ok
+CAD02,Interno,WH02,0895df3c,SKKUQCJ8N,Banheira Dobrável Plus,Bebê,3,39.92,R1-006-147-03,Movimentado,Cobre parcial,2026-10-18,3,3,0,0.0,0.0,ok
+CAD07,Interno,WH04,0afc13fb,SK52AY7PW,Café Torrado Plus,Alimentos,4,8.04,R1-039-134-05,Não Movimentado,Cobre integral,2026-12-01,20,20,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,c6ec9e60,SKEXNPR37,Tapete Higiênico Lite,Casa,2,9.04,R3-049-177-10,Não Movimentado,Cobre integral,2026-09-11,40,40,0,0.0,0.0,ok
+CAD03,Interno,WH04,9cf116dc,SK6E2LZNU,Trena 5m Plus,Ferramentas,3,55.47,R2-041-064-04,Não Movimentado,Cobre parcial,2026-11-11,80,80,0,0.0,0.0,ok
+CAD06,Interno,WH01,b835de28,SKKQHXVKU,Caixa de Som Plus,Eletrônicos,5,18.79,R1-052-099-04,Movimentado,Cobre parcial,2026-11-23,40,40,0,0.0,0.0,ok
+CAD01,Parceiro,WH03,bd39e09d,SK641A2GY,Smartwatch Lite,Eletrônicos,5,172.29,R3-054-114-10,Movimentado,Cobre integral,2026-09-19,3,3,0,0.0,0.0,ok
+CAD06,Interno,WH04,59259acd,SKHN9SF5X,Filtro de Água Pro,Casa,2,73.1,R1-006-182-03,Movimentado,Cobre integral,2026-11-02,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,4b0c100c,SKEQ5GPFC,Fone Bluetooth Pro,Eletrônicos,5,217.22,R3-058-043-04,Não Movimentado,Cobre integral,2026-09-04,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH03,c87c1935,SKGER10F7,Caixa de Som Pro,Eletrônicos,5,40.94,R0-033-130-01,Movimentado,Cobre integral,2026-11-15,12,12,0,0.0,0.0,ok
+CAD03,Interno,WH04,5e003828,SKVKJFDJX,Castanhas 200g Pro,Alimentos,4,5.04,R2-030-136-08,Movimentado,Cobre integral,2026-08-13,12,12,0,0.0,0.0,ok
+CAD03,Interno,WH02,041b4c79,SKH21RW1E,Mamadeira 260ml Max,Bebê,3,6.31,R1-058-113-05,Movimentado,Cobre integral,2026-10-18,20,20,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,3ed04e68,SK867LBRP,Perfume 50ml Pro,Beleza,2,20.14,R0-060-123-02,Movimentado,Cobre integral,2026-10-01,8,8,0,0.0,0.0,ok
+CAD05,Parceiro,WH03,b60afa9c,SKVCTXNRM,Perfume 50ml Lite,Beleza,2,3.41,R0-052-133-10,Não Movimentado,Cobre parcial,2026-10-10,1,1,0,0.0,0.0,ok
+CAD04,Interno,WH02,ba89c0b8,SK1T9F4M0,Barra Proteica Plus,Alimentos,4,13.82,R3-018-101-04,Movimentado,Cobre integral,2026-11-17,1,1,0,0.0,0.0,ok
+CAD02,Interno,WH04,d36fa1c9,SK6QV9H9F,Shampoo 300ml Lite,Beleza,2,18.48,R3-059-043-11,Movimentado,Cobre integral,2026-08-23,20,20,0,0.0,0.0,ok
+CAD07,Parceiro,WH04,41f4d834,SKDFH25J6,Fone Bluetooth Lite,Eletrônicos,5,381.56,R2-020-021-04,Movimentado,Cobre parcial,2026-09-11,2,2,0,0.0,0.0,ok
+CAD08,Interno,WH01,19c4d7d6,SKC3AUSD8,Kit Chaves Pro,Ferramentas,3,44.64,R0-009-075-06,Não Movimentado,Cobre integral,2026-11-13,8,8,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,08335cee,SKPMFSR8L,Smartwatch Max,Eletrônicos,5,206.12,R1-016-119-03,Movimentado,Cobre integral,2026-08-14,2,2,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,a8884750,SK825R310,Mamadeira 260ml Plus,Bebê,3,26.43,R3-006-125-06,Movimentado,Cobre integral,2026-09-30,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH03,1d05ddbf,SK2MT4UTS,Barra Proteica Pro,Alimentos,4,19.44,R1-025-049-09,Não Movimentado,Cobre parcial,2026-09-16,5,5,0,0.0,0.0,ok
+CAD07,Parceiro,WH03,103d24cf,SKFMTZG91,Barra Proteica Pro,Alimentos,4,24.3,R0-052-132-07,Movimentado,Cobre integral,2026-10-04,3,3,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,fe36b4bf,SK1472URL,Barra Proteica Plus,Alimentos,4,15.49,R1-001-147-06,Não Movimentado,Cobre parcial,2026-09-12,1,1,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,50aefe0d,SK5C4WVDE,Banheira Dobrável Lite,Bebê,3,27.85,R1-020-138-07,Movimentado,Cobre integral,2026-10-27,5,5,0,0.0,0.0,ok
+CAD01,Interno,WH04,d0d14782,SKNFMQCUC,Teclado Mecânico Lite,Informática,5,578.81,R2-021-048-12,Não Movimentado,Cobre parcial,2026-09-18,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH02,1825068b,SK8WDSRNU,Mamadeira 260ml Plus,Bebê,3,19.8,R1-012-167-10,Movimentado,Cobre integral,2026-11-07,1,1,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,d27a1a33,SK5T9ATK3,Mouse Sem Fio Max,Informática,5,427.82,R1-040-171-07,Não Movimentado,Cobre integral,2026-11-17,3,3,0,0.0,0.0,ok
+CAD05,Interno,WH02,49a4443e,SKKW60JWA,Luva Térmica Max,Casa,2,78.0,R1-053-165-10,Não Movimentado,Cobre integral,2026-09-04,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH04,bb335cf7,SKCP8KDAH,Fone Bluetooth Pro,Eletrônicos,5,103.88,R1-029-037-03,Não Movimentado,Cobre integral,2026-10-13,1,1,0,0.0,0.0,ok
+CAD07,Interno,WH03,a9c2371e,SKGXHN55Y,Organizador Max,Casa,2,54.12,R2-001-111-08,Movimentado,Cobre parcial,2026-11-27,2,2,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,1c444135,SK5EKQA2U,SSD 480GB Lite,Informática,5,280.66,R1-045-071-08,Movimentado,Cobre integral,2026-10-09,12,12,0,0.0,0.0,ok
+CAD06,Parceiro,WH02,9a00a4e2,SKVNNX6M5,Escova Elétrica Max,Beleza,2,26.27,R1-028-144-01,Movimentado,Cobre parcial,2026-11-05,1,1,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,88f47eed,SK9CZ9RE1,Filtro de Água Lite,Casa,2,69.86,R0-059-151-07,Não Movimentado,Cobre integral,2026-08-13,1,1,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,3c98fe89,SKWDJW17J,Organizador Lite,Casa,2,71.88,R1-051-106-06,Movimentado,Cobre integral,2026-08-08,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH02,ef4589fb,SKNRZADXA,Trena 5m Plus,Ferramentas,3,39.1,R0-047-046-04,Movimentado,Cobre integral,2026-11-27,3,3,0,0.0,0.0,ok
+CAD08,Parceiro,WH01,67e39166,SKL2RDV3E,Pen Drive 64GB Plus,Informática,5,481.0,R1-004-133-03,Não Movimentado,Cobre parcial,2026-11-04,40,40,0,0.0,0.0,ok
+CAD08,Interno,WH04,12fcff49,SKJUMUJME,Caixa de Som Pro,Eletrônicos,5,210.74,R1-052-057-12,Movimentado,Cobre integral,2026-11-25,1,1,0,0.0,0.0,ok
+CAD06,Interno,WH01,c298823a,SKLFK4B22,Luva Térmica Pro,Casa,2,58.79,R0-006-177-04,Não Movimentado,Cobre integral,2026-08-26,20,20,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,49fa68d6,SKT2LRTRB,Castanhas 200g Pro,Alimentos,4,3.76,R2-041-088-02,Não Movimentado,Cobre integral,2026-11-15,8,8,0,0.0,0.0,ok
+CAD08,Interno,WH01,2636c245,SK3T9NBLF,Organizador Pro,Casa,2,32.71,R3-014-062-07,Não Movimentado,Cobre integral,2026-09-16,80,80,0,0.0,0.0,ok
+CAD02,Interno,WH03,c7533bff,SKX77GCKB,Fralda Tam G Max,Bebê,3,48.26,R2-041-188-05,Movimentado,Cobre integral,2026-08-14,2,2,0,0.0,0.0,ok
+CAD07,Parceiro,WH03,300c0f07,SKTCKFCZX,Escova Elétrica Plus,Beleza,2,22.08,R1-002-063-07,Movimentado,Cobre integral,2026-09-28,2,2,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,40793ca3,SKC53K9PN,Tapete Higiênico Lite,Casa,2,20.25,R1-047-173-06,Movimentado,Cobre integral,2026-11-10,8,8,0,0.0,0.0,ok
+CAD06,Interno,WH01,7846e9c5,SKNPKKV3T,Castanhas 200g Plus,Alimentos,4,22.96,R1-054-071-06,Movimentado,Cobre parcial,2026-11-27,2,2,0,0.0,0.0,ok
+CAD07,Interno,WH01,a39ad4df,SKB5J7H2N,Teclado Mecânico Lite,Informática,5,416.07,R1-052-027-02,Não Movimentado,Cobre integral,2026-10-06,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH04,9b40bb90,SK9JDZSEX,Mouse Sem Fio Pro,Informática,5,528.37,R0-059-193-10,Movimentado,Cobre parcial,2026-10-16,40,40,0,0.0,0.0,ok
+CAD07,Interno,WH03,c766dd63,SKU56AG39,Fone Bluetooth Pro,Eletrônicos,5,192.76,R1-054-153-09,Movimentado,Cobre integral,2026-10-05,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH02,d2b2cf4b,SK9E0QAXH,Teclado Mecânico Lite,Informática,5,424.67,R2-039-019-02,Movimentado,Cobre integral,2026-11-21,40,40,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,7a3367d0,SKMAE9G3F,Kit Chaves Plus,Ferramentas,3,40.73,R2-022-087-07,Movimentado,Cobre parcial,2026-09-06,1,1,0,0.0,0.0,ok
+CAD08,Interno,WH01,8fb6002d,SKXEHTJ1B,Filtro de Água Lite,Casa,2,51.6,R2-020-061-08,Não Movimentado,Cobre integral,2026-10-13,40,40,0,0.0,0.0,ok
+CAD03,Interno,WH03,b94eb6f8,SKEDNZA3T,Fone Bluetooth Lite,Eletrônicos,5,96.6,R3-017-150-03,Não Movimentado,Cobre integral,2026-09-16,12,12,0,0.0,0.0,ok
+CAD07,Interno,WH04,cad413f4,SK9GFGG23,Barra Proteica Plus,Alimentos,4,13.51,R3-040-180-01,Movimentado,Cobre integral,2026-11-19,40,40,0,0.0,0.0,ok
+CAD01,Interno,WH01,924e48b4,SKM7E42PF,Escova Elétrica Lite,Beleza,2,31.36,R3-049-058-01,Não Movimentado,Cobre integral,2026-09-19,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH01,abe07080,SKEEA31SX,Perfume 50ml Max,Beleza,2,29.86,R2-002-102-09,Movimentado,Cobre parcial,2026-11-09,40,40,0,0.0,0.0,ok
+CAD04,Interno,WH01,f4460236,SK7N7G7PR,Shampoo 300ml Max,Beleza,2,19.79,R0-006-155-03,Movimentado,Cobre integral,2026-10-11,1,1,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,a2fb8131,SKQZ9RZP7,Filtro de Água Max,Casa,2,63.71,R0-025-139-03,Não Movimentado,Cobre integral,2026-11-06,1,1,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,44bd8fcd,SKHXU258E,Fone Bluetooth Lite,Eletrônicos,5,229.65,R2-033-075-11,Movimentado,Cobre integral,2026-08-18,2,2,0,0.0,0.0,ok
+CAD03,Interno,WH03,a5b38959,SKCMXT81B,SSD 480GB Pro,Informática,5,369.74,R3-029-100-08,Movimentado,Cobre parcial,2026-11-11,3,3,0,0.0,0.0,ok
+CAD03,Interno,WH04,c7be5406,SKCW0YRWS,Caixa de Som Max,Eletrônicos,5,374.55,R2-034-148-04,Não Movimentado,Cobre integral,2026-09-13,20,20,0,0.0,0.0,ok
+CAD06,Interno,WH03,567fd2e9,SK07G8P8F,Mouse Sem Fio Plus,Informática,5,550.44,R1-056-130-02,Não Movimentado,Cobre integral,2026-12-01,40,40,0,0.0,0.0,ok
+CAD02,Interno,WH03,f3177bab,SK4MW12KJ,Pen Drive 64GB Plus,Informática,5,298.88,R0-059-124-10,Movimentado,Cobre integral,2026-08-20,20,20,0,0.0,0.0,ok
+CAD07,Interno,WH04,44087b43,SK8F53K2C,Barra Proteica Plus,Alimentos,4,9.3,R3-036-016-10,Não Movimentado,Cobre integral,2026-10-19,2,2,0,0.0,0.0,ok
+CAD07,Parceiro,WH03,db408797,SK2P67U72,Perfume 50ml Pro,Beleza,2,11.7,R3-018-077-03,Movimentado,Cobre integral,2026-10-22,2,2,0,0.0,0.0,ok
+CAD06,Parceiro,WH01,129f9fa5,SK8E56435,Pen Drive 64GB Plus,Informática,5,145.45,R3-003-134-04,Movimentado,Cobre integral,2026-11-22,12,12,0,0.0,0.0,ok
+CAD08,Parceiro,WH04,9dedb853,SKPV9SS49,Lenço Umedecido Max,Bebê,3,21.68,R3-010-192-01,Movimentado,Cobre integral,2026-09-01,2,2,0,0.0,0.0,ok
+CAD01,Interno,WH04,534fa89b,SKED351PY,Filtro de Água Pro,Casa,2,15.76,R3-008-166-08,Movimentado,Cobre integral,2026-11-09,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH02,9082140a,SKY887MFV,Filtro de Água Max,Casa,2,63.83,R2-043-150-02,Movimentado,Cobre integral,2026-11-04,5,5,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,3e98f09d,SK25UL7KE,Perfume 50ml Max,Beleza,2,15.03,R2-016-006-10,Movimentado,Cobre integral,2026-08-23,8,8,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,2e32a832,SK6W4VAVQ,Café Torrado Pro,Alimentos,4,13.46,R3-047-029-04,Não Movimentado,Cobre parcial,2026-11-17,20,20,0,0.0,0.0,ok
+CAD01,Interno,WH02,3e3707dc,SKEAY9EN0,Chave Elétrica Plus,Ferramentas,3,114.54,R2-049-142-08,Não Movimentado,Cobre integral,2026-10-06,80,80,0,0.0,0.0,ok
+CAD04,Interno,WH01,596c9252,SKZZ05YNJ,Furadeira Compacta Pro,Ferramentas,3,64.39,R2-020-061-07,Não Movimentado,Cobre parcial,2026-09-22,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH02,35dde534,SKZSWDPX0,Fone Bluetooth Plus,Eletrônicos,5,236.97,R3-030-193-11,Movimentado,Cobre integral,2026-08-31,2,2,0,0.0,0.0,ok
+CAD04,Interno,WH02,1ac0dff3,SKEGE0R0Y,SSD 480GB Plus,Informática,5,62.65,R2-037-050-07,Movimentado,Cobre integral,2026-09-11,12,12,0,0.0,0.0,ok
+CAD05,Interno,WH03,6e648ec8,SKQWQE5U8,Fone Bluetooth Lite,Eletrônicos,5,185.6,R0-015-180-12,Movimentado,Cobre integral,2026-12-02,5,5,0,0.0,0.0,ok
+CAD05,Interno,WH04,1e56a4fb,SK3TBA62U,Fone Bluetooth Max,Eletrônicos,5,57.57,R3-011-109-09,Movimentado,Cobre integral,2026-08-23,1,1,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,97be4ad9,SKB09ZRGB,SSD 480GB Pro,Informática,5,405.41,R1-022-021-01,Movimentado,Cobre integral,2026-10-30,5,5,0,0.0,0.0,ok
+CAD08,Interno,WH03,1d3c9859,SKZAVGUTN,Organizador Max,Casa,2,26.82,R1-008-144-01,Movimentado,Cobre integral,2026-08-15,8,8,0,0.0,0.0,ok
+CAD01,Parceiro,WH03,1dd19a42,SKBWYEJAY,Mouse Sem Fio Pro,Informática,5,357.7,R1-043-182-02,Não Movimentado,Cobre integral,2026-09-17,8,8,0,0.0,0.0,ok
+CAD01,Interno,WH04,7c2a5ca2,SKSKHFLG1,Escova Elétrica Pro,Beleza,2,11.0,R2-011-111-11,Movimentado,Cobre integral,2026-09-30,2,2,0,0.0,0.0,ok
+CAD06,Parceiro,WH02,1b0e93e1,SKDBFYA3X,Luva Térmica Pro,Casa,2,66.31,R1-058-029-02,Não Movimentado,Cobre integral,2026-09-27,20,20,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,6b35a9b9,SKSSD44NC,Smartwatch Pro,Eletrônicos,5,327.57,R2-051-043-10,Movimentado,Cobre integral,2026-10-06,12,12,0,0.0,0.0,ok
+CAD07,Parceiro,WH01,b90db373,SKND7V5YX,Café Torrado Lite,Alimentos,4,17.89,R3-025-140-04,Não Movimentado,Cobre integral,2026-10-31,5,5,0,0.0,0.0,ok
+CAD01,Interno,WH02,02f93785,SKFMPF7VJ,Organizador Lite,Casa,2,42.89,R2-035-103-09,Movimentado,Cobre integral,2026-10-10,40,40,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,fd97a595,SK9TWCA4D,Shampoo 300ml Plus,Beleza,2,39.45,R1-053-053-12,Movimentado,Cobre integral,2026-09-03,12,12,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,91354949,SKQ4R167C,Hidratante Facial Lite,Beleza,2,28.79,R3-054-142-03,Movimentado,Cobre integral,2026-10-13,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,d6f8d94c,SKMGPNKQY,Kit Chaves Max,Ferramentas,3,102.95,R2-045-024-06,Movimentado,Cobre parcial,2026-08-24,8,8,0,0.0,0.0,ok
+CAD01,Interno,WH01,507bbb8e,SKJ9YDVMW,Azeite 500ml Max,Alimentos,4,14.77,R2-052-035-05,Não Movimentado,Cobre integral,2026-11-28,40,40,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,dd7cb15a,SKK65WQPM,Banheira Dobrável Lite,Bebê,3,55.63,R2-028-094-08,Movimentado,Cobre parcial,2026-09-22,20,20,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,f6fa5eb6,SKH23AE5N,Organizador Max,Casa,2,63.47,R2-045-075-01,Movimentado,Cobre integral,2026-09-18,1,1,0,0.0,0.0,ok
+CAD07,Parceiro,WH04,e924e01a,SK9T8UTPC,Fralda Tam G Pro,Bebê,3,44.0,R3-036-033-04,Movimentado,Cobre integral,2026-10-20,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH03,76117bbd,SKU9XNKTL,Pen Drive 64GB Plus,Informática,5,237.66,R2-004-009-11,Movimentado,Cobre integral,2026-10-29,12,12,0,0.0,0.0,ok
+CAD08,Parceiro,WH04,3262188f,SK4CEG79K,SSD 480GB Pro,Informática,5,285.66,R1-016-171-05,Movimentado,Cobre integral,2026-08-15,2,2,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,d1d46f58,SKCS0YC4W,Azeite 500ml Plus,Alimentos,4,14.77,R1-003-099-10,Movimentado,Cobre integral,2026-08-20,3,3,0,0.0,0.0,ok
+CAD04,Interno,WH03,881fea11,SKHUNCWHZ,Fralda Tam G Pro,Bebê,3,19.39,R1-035-117-09,Não Movimentado,Cobre parcial,2026-09-01,40,40,0,0.0,0.0,ok
+CAD08,Interno,WH02,fcf8d6f8,SKVTF6ZC9,Tapete Higiênico Max,Casa,2,65.1,R2-054-116-11,Movimentado,Cobre integral,2026-08-23,2,2,0,0.0,0.0,ok
+CAD04,Interno,WH02,bf693365,SK80FEGUH,Smartwatch Plus,Eletrônicos,5,346.81,R1-008-166-11,Movimentado,Cobre integral,2026-08-22,40,40,0,0.0,0.0,ok
+CAD04,Interno,WH02,2c22919c,SKTTBV7FE,Shampoo 300ml Pro,Beleza,2,37.92,R0-002-017-12,Movimentado,Cobre integral,2026-11-20,40,40,0,0.0,0.0,ok
+CAD07,Interno,WH03,98cc3e26,SKYU3SPAC,Carregador Turbo Plus,Eletrônicos,5,365.37,R2-004-186-04,Movimentado,Cobre integral,2026-11-03,40,40,0,0.0,0.0,ok
+CAD02,Interno,WH03,5455213b,SK8WQCAZQ,Smartwatch Max,Eletrônicos,5,157.47,R0-058-166-07,Movimentado,Cobre integral,2026-11-23,8,8,0,0.0,0.0,ok
+CAD06,Interno,WH01,fc9db77e,SKK3UDW7W,SSD 480GB Pro,Informática,5,506.03,R3-027-141-04,Movimentado,Cobre integral,2026-09-03,5,5,0,0.0,0.0,ok
+CAD06,Interno,WH01,9b5ffa2d,SKRAHQU6V,Furadeira Compacta Max,Ferramentas,3,71.24,R2-052-152-07,Movimentado,Cobre parcial,2026-09-23,2,2,0,0.0,0.0,ok
+CAD05,Interno,WH01,3c9b7cd1,SKE8E51N4,Filtro de Água Max,Casa,2,72.16,R0-049-147-06,Não Movimentado,Cobre parcial,2026-10-19,2,2,0,0.0,0.0,ok
+CAD05,Interno,WH02,75e7f531,SKSKD1SPG,Fralda Tam G Pro,Bebê,3,33.08,R3-009-112-05,Movimentado,Cobre integral,2026-10-04,2,2,0,0.0,0.0,ok
+CAD03,Interno,WH04,b5d6a793,SKV7BXHZM,Barra Proteica Pro,Alimentos,4,22.0,R1-018-121-03,Movimentado,Cobre integral,2026-10-24,40,40,0,0.0,0.0,ok
+CAD02,Parceiro,WH04,16c60b3d,SKSY7TFJR,Pen Drive 64GB Plus,Informática,5,532.43,R2-001-124-02,Não Movimentado,Cobre parcial,2026-09-13,1,1,0,0.0,0.0,ok
+CAD04,Interno,WH01,c417fe56,SKD4CX079,Hidratante Facial Lite,Beleza,2,25.02,R0-017-086-01,Movimentado,Cobre integral,2026-09-17,2,2,0,0.0,0.0,ok
+CAD07,Interno,WH02,e47472d0,SKL920QT5,Filtro de Água Lite,Casa,2,20.86,R3-056-070-09,Movimentado,Cobre integral,2026-11-10,12,12,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,4059d846,SK67TU8LH,Trena 5m Max,Ferramentas,3,69.37,R2-004-115-08,Não Movimentado,Cobre integral,2026-10-08,5,5,0,0.0,0.0,ok
+CAD07,Parceiro,WH01,99dce819,SK9AML8ZB,Filtro de Água Plus,Casa,2,63.2,R1-021-069-12,Não Movimentado,Cobre parcial,2026-08-12,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH03,5051b949,SK26N8A51,Fone Bluetooth Pro,Eletrônicos,5,271.74,R1-056-185-03,Não Movimentado,Cobre integral,2026-09-08,8,8,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,031fdae1,SKG6EKEBH,Chave Elétrica Lite,Ferramentas,3,32.22,R0-015-168-06,Movimentado,Cobre integral,2026-09-26,80,80,0,0.0,0.0,ok
+CAD07,Interno,WH04,5fb15849,SKZMBPBPS,Fralda Tam G Pro,Bebê,3,24.04,R0-035-100-12,Movimentado,Cobre integral,2026-09-06,20,20,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,ae22c5bb,SKE6HG4LZ,Escova Elétrica Plus,Beleza,2,39.86,R3-030-097-03,Movimentado,Cobre integral,2026-09-14,8,8,0,0.0,0.0,ok
+CAD04,Interno,WH02,fc411721,SKNJ6GDUG,Fralda Tam G Plus,Bebê,3,50.56,R2-022-025-02,Não Movimentado,Cobre integral,2026-11-29,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH02,417e5edc,SKRRAWARD,Tapete Higiênico Plus,Casa,2,32.12,R1-028-180-03,Movimentado,Cobre integral,2026-09-11,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH02,c92215cd,SKEVSANDD,Shampoo 300ml Max,Beleza,2,5.5,R0-047-151-06,Não Movimentado,Cobre integral,2026-10-05,80,80,0,0.0,0.0,ok
+CAD03,Parceiro,WH04,844aa5c9,SKBB9MJU3,Hidratante Facial Pro,Beleza,2,29.05,R1-052-131-05,Não Movimentado,Cobre integral,2026-11-28,8,8,0,0.0,0.0,ok
+CAD04,Interno,WH01,6be4d062,SK98V0ZY1,Pen Drive 64GB Plus,Informática,5,517.55,R2-060-183-12,Movimentado,Cobre integral,2026-09-04,2,2,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,b2092e71,SK5J0B2ED,Tapete Higiênico Pro,Casa,2,41.85,R1-001-175-01,Não Movimentado,Cobre integral,2026-08-07,8,8,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,9ac1b7f0,SKNREFE5D,Trena 5m Plus,Ferramentas,3,54.69,R1-059-190-06,Não Movimentado,Cobre integral,2026-11-15,40,40,0,0.0,0.0,ok
+CAD05,Interno,WH02,e2e387c2,SK8US98X1,Smartwatch Plus,Eletrônicos,5,276.48,R3-017-057-04,Movimentado,Cobre integral,2026-11-17,40,40,0,0.0,0.0,ok
+CAD02,Interno,WH02,75ffb57f,SK9GNBUHJ,Mouse Sem Fio Pro,Informática,5,579.76,R2-055-172-09,Movimentado,Cobre integral,2026-09-03,20,20,0,0.0,0.0,ok
+CAD01,Parceiro,WH03,0377c428,SKR9EN09K,Organizador Pro,Casa,2,17.81,R1-016-041-07,Movimentado,Cobre integral,2026-10-26,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH03,69a3618b,SKH2H8ZAU,Shampoo 300ml Max,Beleza,2,29.58,R0-006-095-12,Movimentado,Cobre parcial,2026-09-24,40,40,0,0.0,0.0,ok
+CAD08,Interno,WH01,f82e98dc,SKY1F6TRK,Banheira Dobrável Pro,Bebê,3,22.51,R1-056-166-11,Não Movimentado,Cobre integral,2026-10-22,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH03,767a004b,SKRVPMGRD,Pen Drive 64GB Pro,Informática,5,494.01,R0-002-095-06,Não Movimentado,Cobre integral,2026-12-01,40,40,0,0.0,0.0,ok
+CAD07,Interno,WH02,20c6270a,SKCGR4GQW,Hidratante Facial Pro,Beleza,2,20.9,R3-011-009-04,Movimentado,Cobre integral,2026-10-21,1,1,0,0.0,0.0,ok
+CAD04,Interno,WH02,e80f58fb,SK0WG052M,Teclado Mecânico Lite,Informática,5,100.96,R1-010-164-12,Movimentado,Cobre integral,2026-08-12,20,20,0,0.0,0.0,ok
+CAD06,Interno,WH01,5d144588,SK4Z42HNE,Furadeira Compacta Max,Ferramentas,3,75.58,R3-026-024-01,Não Movimentado,Cobre integral,2026-11-11,40,40,0,0.0,0.0,ok
+CAD04,Interno,WH04,5a8ea2f5,SKPN3X9HY,SSD 480GB Plus,Informática,5,517.54,R0-035-015-05,Não Movimentado,Cobre integral,2026-11-21,12,12,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,79e49119,SKBLV37YN,Organizador Lite,Casa,2,8.81,R2-028-070-01,Não Movimentado,Cobre integral,2026-09-03,80,80,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,736b8385,SKUNGSAEJ,Organizador Plus,Casa,2,49.02,R0-009-187-11,Movimentado,Cobre integral,2026-11-09,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,f6bddf6e,SKUXYQJXH,Carregador Turbo Plus,Eletrônicos,5,192.25,R2-020-049-01,Não Movimentado,Cobre parcial,2026-09-14,40,40,0,0.0,0.0,ok
+CAD01,Interno,WH03,72a4bac6,SKW76D3PM,Castanhas 200g Lite,Alimentos,4,12.01,R3-016-091-06,Movimentado,Cobre integral,2026-09-01,3,3,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,2fbc9834,SK8RDXYEZ,Filtro de Água Lite,Casa,2,78.1,R3-047-003-03,Movimentado,Cobre integral,2026-11-14,8,8,0,0.0,0.0,ok
+CAD05,Interno,WH04,12afbaeb,SK2LEVWJW,Teclado Mecânico Lite,Informática,5,140.63,R2-057-105-05,Movimentado,Cobre integral,2026-09-11,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH02,97e3e23f,SKMQWS79Y,Teclado Mecânico Pro,Informática,5,341.2,R0-058-195-10,Movimentado,Cobre integral,2026-11-20,20,20,0,0.0,0.0,ok
+CAD04,Interno,WH01,4d25d614,SK6TGX2NS,Café Torrado Plus,Alimentos,4,13.01,R0-020-072-10,Não Movimentado,Cobre integral,2026-11-26,12,12,0,0.0,0.0,ok
+CAD07,Interno,WH03,d2ad8a48,SKA65D2G5,Escova Elétrica Max,Beleza,2,29.77,R2-038-087-11,Não Movimentado,Cobre integral,2026-10-10,20,20,0,0.0,0.0,ok
+CAD03,Interno,WH04,eafb7b2c,SK8EELC9V,Shampoo 300ml Pro,Beleza,2,11.69,R1-019-014-06,Movimentado,Cobre parcial,2026-10-13,1,1,0,0.0,0.0,ok
+CAD01,Parceiro,WH03,baca2a87,SK2D7XZLJ,Castanhas 200g Plus,Alimentos,4,7.96,R2-041-139-04,Não Movimentado,Cobre integral,2026-08-26,40,40,0,0.0,0.0,ok
+CAD01,Parceiro,WH04,0c11c74d,SKERTJMZQ,Shampoo 300ml Pro,Beleza,2,6.69,R2-045-010-11,Movimentado,Cobre integral,2026-09-20,3,3,0,0.0,0.0,ok
+CAD04,Parceiro,WH02,99222b37,SKL61SFES,Furadeira Compacta Lite,Ferramentas,3,77.13,R1-011-006-06,Movimentado,Cobre integral,2026-11-12,5,5,0,0.0,0.0,ok
+CAD02,Interno,WH01,31ccd55c,SKGDY1BKU,Caixa de Som Plus,Eletrônicos,5,263.83,R1-007-045-02,Não Movimentado,Cobre integral,2026-08-10,8,8,0,0.0,0.0,ok
+CAD08,Parceiro,WH01,04612c71,SKLCKWU3D,Azeite 500ml Pro,Alimentos,4,5.33,R1-053-195-07,Movimentado,Cobre parcial,2026-10-30,80,80,0,0.0,0.0,ok
+CAD01,Parceiro,WH01,8381023f,SKZDUB5QA,Kit Chaves Pro,Ferramentas,3,85.35,R1-048-042-09,Movimentado,Cobre integral,2026-08-15,8,8,0,0.0,0.0,ok
+CAD01,Interno,WH02,cf42ce0a,SKGJUH07U,Caixa de Som Max,Eletrônicos,5,16.48,R3-026-137-12,Movimentado,Cobre integral,2026-10-10,12,12,0,0.0,0.0,ok
+CAD06,Interno,WH01,fe318a9e,SK65T6Y6G,Perfume 50ml Max,Beleza,2,34.74,R3-012-102-08,Movimentado,Cobre integral,2026-08-27,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,a10ff3db,SK04FX7T5,Tapete Higiênico Plus,Casa,2,11.22,R3-027-030-08,Não Movimentado,Cobre integral,2026-09-20,40,40,0,0.0,0.0,ok
+CAD07,Parceiro,WH03,8a802429,SKZMS0A00,Organizador Max,Casa,2,48.05,R1-040-091-10,Movimentado,Cobre integral,2026-10-26,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,299a19fb,SKMHKQX11,Kit Chaves Pro,Ferramentas,3,64.81,R1-049-159-07,Movimentado,Cobre parcial,2026-11-26,12,12,0,0.0,0.0,ok
+CAD02,Interno,WH03,058729f3,SKVUWLZJM,Barra Proteica Max,Alimentos,4,12.07,R2-008-106-08,Movimentado,Cobre integral,2026-09-15,3,3,0,0.0,0.0,ok
+CAD06,Interno,WH01,03bac96e,SKF827BHZ,Furadeira Compacta Max,Ferramentas,3,46.93,R0-059-092-07,Movimentado,Cobre integral,2026-09-23,5,5,0,0.0,0.0,ok
+CAD07,Interno,WH02,d83c575c,SK6LRB177,Shampoo 300ml Max,Beleza,2,33.54,R0-008-162-04,Movimentado,Cobre integral,2026-11-28,12,12,0,0.0,0.0,ok
+CAD05,Interno,WH02,f80bba34,SKJW7PKMQ,Perfume 50ml Lite,Beleza,2,13.04,R3-010-200-03,Movimentado,Cobre integral,2026-09-19,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,6ceb9d92,SK2G5EAJ7,Tapete Higiênico Max,Casa,2,70.29,R2-031-100-05,Movimentado,Cobre parcial,2026-10-18,40,40,0,0.0,0.0,ok
+CAD02,Interno,WH02,18acf173,SK43ULSCE,Trena 5m Lite,Ferramentas,3,32.96,R0-001-190-04,Movimentado,Cobre integral,2026-11-23,12,12,0,0.0,0.0,ok
+CAD05,Interno,WH03,876796d9,SK05L44EV,Banheira Dobrável Plus,Bebê,3,47.48,R0-022-060-08,Movimentado,Cobre integral,2026-11-19,40,40,0,0.0,0.0,ok
+CAD06,Interno,WH01,1192e4dc,SKZJX79QB,Furadeira Compacta Plus,Ferramentas,3,32.39,R3-035-122-04,Movimentado,Cobre integral,2026-11-11,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH01,71f6aee9,SKZP4HMH3,Fralda Tam G Pro,Bebê,3,42.63,R3-013-075-05,Movimentado,Cobre integral,2026-10-09,12,12,0,0.0,0.0,ok
+CAD07,Parceiro,WH03,d52939e5,SK70FZUPT,Escova Elétrica Plus,Beleza,2,24.37,R2-040-193-11,Não Movimentado,Cobre integral,2026-10-09,80,80,0,0.0,0.0,ok
+CAD02,Parceiro,WH02,c66ef0cd,SK6M0MT81,Shampoo 300ml Plus,Beleza,2,23.76,R3-047-138-10,Não Movimentado,Cobre integral,2026-09-26,1,1,0,0.0,0.0,ok
+CAD07,Parceiro,WH02,e61219b5,SKCAMVL87,Shampoo 300ml Lite,Beleza,2,26.65,R1-034-101-09,Movimentado,Cobre integral,2026-09-14,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH01,6f35fae2,SK4DCJ9SU,Carregador Turbo Lite,Eletrônicos,5,95.82,R0-029-120-10,Movimentado,Cobre integral,2026-08-16,1,1,0,0.0,0.0,ok
+CAD02,Interno,WH03,f4a3ee30,SKKYCMPNV,Café Torrado Lite,Alimentos,4,24.33,R3-019-064-07,Movimentado,Cobre integral,2026-09-30,80,80,0,0.0,0.0,ok
+CAD01,Interno,WH02,e442c26c,SKGU37PK9,Pen Drive 64GB Pro,Informática,5,282.48,R3-014-003-05,Movimentado,Cobre integral,2026-11-17,2,2,0,0.0,0.0,ok
+CAD04,Interno,WH04,ec70d93a,SKE1URV1S,SSD 480GB Lite,Informática,5,373.51,R1-024-021-08,Não Movimentado,Cobre integral,2026-12-03,5,5,0,0.0,0.0,ok
+CAD01,Parceiro,WH02,36c7b748,SKFDUXBLT,Fralda Tam G Max,Bebê,3,50.78,R0-010-140-07,Não Movimentado,Cobre integral,2026-08-07,20,20,0,0.0,0.0,ok
+CAD02,Parceiro,WH04,375816cf,SKWD1BRFD,Furadeira Compacta Pro,Ferramentas,3,116.16,R3-010-048-02,Não Movimentado,Cobre integral,2026-08-15,1,1,0,0.0,0.0,ok
+CAD07,Interno,WH02,1ca3d15a,SK9DF38SA,Teclado Mecânico Lite,Informática,5,466.35,R1-053-058-05,Não Movimentado,Cobre parcial,2026-11-18,5,5,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,03f10ab7,SKEG6KC87,Shampoo 300ml Lite,Beleza,2,16.34,R1-025-158-01,Não Movimentado,Cobre integral,2026-09-15,3,3,0,0.0,0.0,ok
+CAD06,Interno,WH03,7867340f,SKPYWLU8Z,Mamadeira 260ml Lite,Bebê,3,22.37,R3-003-034-02,Movimentado,Cobre integral,2026-08-07,1,1,0,0.0,0.0,ok
+CAD05,Interno,WH04,d2242ae5,SKY99DBK4,Lenço Umedecido Pro,Bebê,3,6.3,R0-026-147-12,Não Movimentado,Cobre parcial,2026-11-09,40,40,0,0.0,0.0,ok
+CAD04,Parceiro,WH01,d5672f5d,SKGMHUTK8,Luva Térmica Plus,Casa,2,50.2,R2-018-111-03,Não Movimentado,Cobre integral,2026-11-26,2,2,0,0.0,0.0,ok
+CAD04,Parceiro,WH04,f0553964,SK15NM51A,Shampoo 300ml Pro,Beleza,2,10.37,R3-030-062-10,Movimentado,Cobre integral,2026-09-29,1,1,0,0.0,0.0,ok
+CAD08,Interno,WH02,1f0eb3aa,SKJPAV5DV,Kit Chaves Plus,Ferramentas,3,94.03,R3-048-149-11,Não Movimentado,Cobre integral,2026-10-07,40,40,0,0.0,0.0,ok
+CAD07,Interno,WH03,8ab1e605,SK3MU4C56,SSD 480GB Max,Informática,5,432.65,R0-004-006-10,Movimentado,Cobre integral,2026-11-03,80,80,0,0.0,0.0,ok
+CAD03,Parceiro,WH03,3e8ba891,SK8CD6LYU,Tapete Higiênico Lite,Casa,2,13.02,R1-002-049-11,Não Movimentado,Cobre integral,2026-11-26,5,5,0,0.0,0.0,ok
+CAD08,Interno,WH04,69b20a83,SKPRNVWK6,Mamadeira 260ml Max,Bebê,3,16.19,R0-007-015-09,Movimentado,Cobre integral,2026-12-02,2,2,0,0.0,0.0,ok
+CAD03,Interno,WH04,17733d21,SKZFEHR7K,Castanhas 200g Plus,Alimentos,4,5.2,R2-033-018-08,Não Movimentado,Cobre parcial,2026-10-06,5,5,0,0.0,0.0,ok
+CAD01,Interno,WH01,0f92b3fb,SKRFBQACV,Café Torrado Max,Alimentos,4,22.52,R1-013-033-10,Movimentado,Cobre integral,2026-12-01,12,12,0,0.0,0.0,ok
+CAD01,Parceiro,WH04,5fcf960e,SKA1QM820,Teclado Mecânico Lite,Informática,5,543.63,R1-058-037-08,Não Movimentado,Cobre parcial,2026-10-27,12,12,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,168e8bf6,SKMAS1XG0,Organizador Plus,Casa,2,66.72,R3-006-126-07,Movimentado,Cobre parcial,2026-08-30,40,40,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,ab0dbf11,SK8P9T4ZP,Carregador Turbo Max,Eletrônicos,5,303.54,R0-060-160-08,Não Movimentado,Cobre integral,2026-08-17,12,12,0,0.0,0.0,ok
+CAD05,Interno,WH04,7792a78a,SK4YVXNB9,Castanhas 200g Lite,Alimentos,4,8.2,R1-016-081-05,Movimentado,Cobre integral,2026-10-12,3,3,0,0.0,0.0,ok
+CAD07,Parceiro,WH01,1c474b1c,SKFMX4W1F,Teclado Mecânico Plus,Informática,5,454.8,R2-042-023-02,Não Movimentado,Cobre integral,2026-08-27,1,1,0,0.0,0.0,ok
+CAD07,Interno,WH03,76ae71ce,SKJ5QLMVK,Hidratante Facial Pro,Beleza,2,23.23,R3-026-067-01,Não Movimentado,Cobre parcial,2026-11-29,8,8,0,0.0,0.0,ok
+CAD08,Interno,WH03,983c9686,SKR4X7BDK,Shampoo 300ml Plus,Beleza,2,5.31,R1-007-193-12,Não Movimentado,Cobre integral,2026-10-06,20,20,0,0.0,0.0,ok
+CAD08,Interno,WH02,05cb5465,SKSFT5R1S,Perfume 50ml Pro,Beleza,2,15.49,R3-007-110-01,Não Movimentado,Cobre integral,2026-09-17,40,40,0,0.0,0.0,ok
+CAD04,Parceiro,WH02,8c8df318,SKNM5TAYY,Mamadeira 260ml Plus,Bebê,3,35.09,R1-011-032-07,Movimentado,Cobre parcial,2026-09-18,80,80,0,0.0,0.0,ok
+CAD03,Interno,WH03,74b565f8,SKJYA3ZNQ,Pen Drive 64GB Plus,Informática,5,460.42,R2-004-189-02,Não Movimentado,Cobre parcial,2026-10-16,12,12,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,32978c7d,SKN98Y26F,Caixa de Som Pro,Eletrônicos,5,16.7,R2-033-017-04,Movimentado,Cobre parcial,2026-09-01,1,1,0,0.0,0.0,ok
+CAD06,Parceiro,WH02,6bad2b99,SKJ9S3VQ8,Carregador Turbo Max,Eletrônicos,5,353.98,R0-009-140-02,Não Movimentado,Cobre integral,2026-11-22,20,20,0,0.0,0.0,ok
+CAD07,Interno,WH02,7f6c945f,SKTMJN7BY,Perfume 50ml Plus,Beleza,2,11.67,R1-019-075-07,Não Movimentado,Cobre integral,2026-10-06,8,8,0,0.0,0.0,ok
+CAD04,Parceiro,WH02,114e16d5,SK508HU7S,Filtro de Água Lite,Casa,2,55.92,R3-039-014-07,Não Movimentado,Cobre integral,2026-08-07,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH03,bc9b5872,SKSWR0MF4,Pen Drive 64GB Plus,Informática,5,445.34,R3-014-104-12,Movimentado,Cobre integral,2026-11-27,2,2,0,0.0,0.0,ok
+CAD03,Interno,WH04,7b6de071,SKD144YSW,SSD 480GB Pro,Informática,5,113.88,R2-011-158-09,Movimentado,Cobre integral,2026-09-25,8,8,0,0.0,0.0,ok
+CAD05,Interno,WH03,28efd75b,SKV2QJUU8,Shampoo 300ml Max,Beleza,2,34.55,R1-057-090-10,Não Movimentado,Cobre integral,2026-11-21,80,80,0,0.0,0.0,ok
+CAD01,Parceiro,WH03,4dc0c04c,SKNGSXXNR,Shampoo 300ml Max,Beleza,2,19.78,R3-024-193-07,Movimentado,Cobre integral,2026-09-10,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH03,5fce2980,SK63M9D6H,Escova Elétrica Lite,Beleza,2,16.23,R3-038-130-09,Movimentado,Cobre parcial,2026-09-16,40,40,0,0.0,0.0,ok
+CAD03,Parceiro,WH03,2e49a904,SKPCHSHP8,Trena 5m Max,Ferramentas,3,118.43,R2-025-027-03,Não Movimentado,Cobre integral,2026-10-08,1,1,0,0.0,0.0,ok
+CAD04,Parceiro,WH03,97d4d81b,SKF1UK5KG,Castanhas 200g Pro,Alimentos,4,19.63,R2-001-082-02,Movimentado,Cobre parcial,2026-11-22,5,5,0,0.0,0.0,ok
+CAD03,Interno,WH03,d7607ffe,SKB4SWXJW,Kit Chaves Lite,Ferramentas,3,79.66,R0-033-140-04,Movimentado,Cobre integral,2026-09-06,5,5,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,ed7bd78d,SK8LUSQX4,Kit Chaves Plus,Ferramentas,3,96.62,R2-007-092-10,Movimentado,Cobre integral,2026-09-26,1,1,0,0.0,0.0,ok
+CAD01,Interno,WH03,377a132c,SK5XLN2PU,Kit Chaves Plus,Ferramentas,3,95.24,R1-023-187-11,Movimentado,Cobre parcial,2026-10-27,12,12,0,0.0,0.0,ok
+CAD02,Interno,WH01,d6d21b30,SKBVQGSKB,Lenço Umedecido Pro,Bebê,3,55.52,R1-024-196-04,Movimentado,Cobre integral,2026-10-27,40,40,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,38e1a05d,SKNAB87ES,Castanhas 200g Lite,Alimentos,4,12.66,R0-060-176-12,Não Movimentado,Cobre integral,2026-10-10,12,12,0,0.0,0.0,ok
+CAD04,Interno,WH02,8695b07e,SK0NAMRGQ,Azeite 500ml Max,Alimentos,4,4.99,R1-056-051-07,Movimentado,Cobre parcial,2026-09-16,1,1,0,0.0,0.0,ok
+CAD02,Parceiro,WH01,4ad551ad,SKG9353S5,Castanhas 200g Max,Alimentos,4,17.93,R1-012-077-12,Movimentado,Cobre integral,2026-09-24,2,2,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,13e8b22b,SK2FKQMG4,Escova Elétrica Max,Beleza,2,19.48,R2-050-138-06,Movimentado,Cobre parcial,2026-10-12,3,3,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,386a76b1,SKSCYBSYP,Fone Bluetooth Lite,Eletrônicos,5,336.56,R2-014-118-01,Não Movimentado,Cobre integral,2026-08-30,12,12,0,0.0,0.0,ok
+CAD02,Parceiro,WH03,e0e36d7a,SKQ64E51P,Luva Térmica Lite,Casa,2,68.09,R0-004-039-08,Não Movimentado,Cobre integral,2026-08-19,20,20,0,0.0,0.0,ok
+CAD02,Interno,WH03,d142a871,SKPZ6E7GG,Organizador Max,Casa,2,52.99,R3-033-166-09,Movimentado,Cobre integral,2026-10-23,12,12,0,0.0,0.0,ok
+CAD06,Parceiro,WH01,7881a492,SK1VGZFTX,SSD 480GB Max,Informática,5,362.7,R0-055-172-11,Movimentado,Cobre integral,2026-11-19,5,5,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,891a9b5b,SKZY9C28L,Shampoo 300ml Pro,Beleza,2,4.12,R3-002-098-10,Movimentado,Cobre integral,2026-09-27,2,2,0,0.0,0.0,ok
+CAD02,Parceiro,WH02,9b75459c,SKU8KVT2Y,Filtro de Água Pro,Casa,2,18.43,R0-027-121-09,Movimentado,Cobre integral,2026-09-13,1,1,0,0.0,0.0,ok
+CAD03,Parceiro,WH02,0c44c0fd,SKGTUT68C,Filtro de Água Max,Casa,2,51.94,R1-042-198-05,Não Movimentado,Cobre integral,2026-12-01,5,5,0,0.0,0.0,ok
+CAD02,Parceiro,WH04,81f4d97b,SKY88GXXD,SSD 480GB Pro,Informática,5,511.89,R0-011-121-07,Movimentado,Cobre integral,2026-09-28,12,12,0,0.0,0.0,ok
+CAD07,Interno,WH03,74cf633f,SKB1F7G6J,Escova Elétrica Plus,Beleza,2,34.1,R2-022-134-11,Não Movimentado,Cobre integral,2026-12-03,20,20,0,0.0,0.0,ok
+CAD06,Interno,WH03,c2d3d967,SKRE1JL46,Teclado Mecânico Pro,Informática,5,44.69,R3-017-129-02,Não Movimentado,Cobre parcial,2026-08-27,40,40,0,0.0,0.0,ok
+CAD05,Interno,WH01,876895c2,SKPVEVVS6,Café Torrado Plus,Alimentos,4,12.66,R3-012-043-07,Movimentado,Cobre integral,2026-10-12,80,80,0,0.0,0.0,ok
+CAD03,Interno,WH01,413b0738,SKTB8363D,Café Torrado Plus,Alimentos,4,11.98,R3-001-008-01,Movimentado,Cobre integral,2026-09-11,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH03,8a47055f,SKQMYL1YZ,Trena 5m Pro,Ferramentas,3,60.65,R1-015-087-04,Movimentado,Cobre integral,2026-10-11,1,1,0,0.0,0.0,ok
+CAD03,Interno,WH04,f17a9d8f,SKJ6P7V92,Luva Térmica Lite,Casa,2,50.26,R0-031-169-06,Movimentado,Cobre integral,2026-09-17,3,3,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,9266226b,SKMS1Y08K,Luva Térmica Lite,Casa,2,35.09,R2-008-182-03,Movimentado,Cobre integral,2026-11-10,8,8,0,0.0,0.0,ok
+CAD07,Interno,WH04,309bcc9a,SKLGK9KRU,Chave Elétrica Lite,Ferramentas,3,62.24,R3-048-137-07,Não Movimentado,Cobre integral,2026-11-26,2,2,0,0.0,0.0,ok
+CAD01,Interno,WH01,4fbd4f39,SKLLU99J7,Hidratante Facial Plus,Beleza,2,36.01,R3-026-197-03,Movimentado,Cobre integral,2026-08-21,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH04,a0db05fa,SK91YUAPF,Trena 5m Pro,Ferramentas,3,70.12,R1-056-053-12,Movimentado,Cobre integral,2026-11-09,3,3,0,0.0,0.0,ok
+CAD01,Interno,WH02,4ccb8ee7,SKJA6614S,Smartwatch Pro,Eletrônicos,5,374.03,R0-035-186-12,Não Movimentado,Cobre integral,2026-11-09,5,5,0,0.0,0.0,ok
+CAD07,Interno,WH01,60ea1d9e,SKDMKMBFP,Mouse Sem Fio Pro,Informática,5,515.13,R2-030-176-11,Movimentado,Cobre integral,2026-09-19,2,2,0,0.0,0.0,ok
+CAD03,Parceiro,WH01,6332472c,SK9EPJZV7,Mamadeira 260ml Plus,Bebê,3,28.17,R0-048-137-05,Movimentado,Cobre integral,2026-09-24,1,1,0,0.0,0.0,ok
+CAD08,Parceiro,WH03,0f071c60,SK3JANAJF,Kit Chaves Max,Ferramentas,3,12.91,R1-055-029-10,Não Movimentado,Cobre integral,2026-09-16,2,2,0,0.0,0.0,ok
+CAD03,Interno,WH03,590d674b,SKXTK4KM9,Kit Chaves Plus,Ferramentas,3,21.53,R3-040-127-01,Não Movimentado,Cobre integral,2026-11-04,8,8,0,0.0,0.0,ok
+CAD05,Parceiro,WH02,a282cd49,SK8Q3LBTV,Carregador Turbo Plus,Eletrônicos,5,41.12,R0-014-063-10,Movimentado,Cobre integral,2026-11-27,8,8,0,0.0,0.0,ok
+CAD08,Parceiro,WH02,b6a6d38f,SKWJYRUAZ,Fone Bluetooth Plus,Eletrônicos,5,228.19,R0-035-068-04,Não Movimentado,Cobre integral,2026-11-11,1,1,0,0.0,0.0,ok
+CAD05,Interno,WH03,3decdd27,SKH4E0ZHZ,Hidratante Facial Max,Beleza,2,3.94,R1-056-144-03,Movimentado,Cobre integral,2026-10-15,8,8,0,0.0,0.0,ok
+CAD03,Interno,WH01,dc05fa81,SKWGFSJ7F,Barra Proteica Plus,Alimentos,4,22.6,R1-002-148-02,Não Movimentado,Cobre integral,2026-10-11,5,5,0,0.0,0.0,ok
+CAD06,Interno,WH03,8429fd10,SKKE8SCWF,Chave Elétrica Max,Ferramentas,3,29.16,R2-054-069-12,Movimentado,Cobre integral,2026-08-09,8,8,0,0.0,0.0,ok
+CAD07,Parceiro,WH02,79111299,SK2LB6KY5,Banheira Dobrável Lite,Bebê,3,9.66,R3-009-096-10,Não Movimentado,Cobre integral,2026-11-14,1,1,0,0.0,0.0,ok
+CAD05,Parceiro,WH01,30df7ed0,SK3YN43P8,Carregador Turbo Max,Eletrônicos,5,339.47,R2-021-153-08,Movimentado,Cobre integral,2026-11-07,80,80,0,0.0,0.0,ok
+CAD07,Interno,WH02,afcb7996,SKRK2P6U9,Smartwatch Plus,Eletrônicos,5,304.92,R0-054-140-01,Não Movimentado,Cobre integral,2026-10-16,80,80,0,0.0,0.0,ok
+CAD06,Parceiro,WH03,5b385a6a,SK60ZPKS7,Organizador Lite,Casa,2,14.06,R2-007-045-05,Movimentado,Cobre integral,2026-11-28,20,20,0,0.0,0.0,ok
+CAD01,Interno,WH04,877f226b,SKPUQTHLR,Shampoo 300ml Pro,Beleza,2,32.66,R3-013-012-10,Não Movimentado,Cobre integral,2026-08-09,5,5,0,0.0,0.0,ok
